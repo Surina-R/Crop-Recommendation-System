@@ -14,16 +14,6 @@ import streamlit as st
 if "TABPFN_TOKEN" in st.secrets:
     os.environ["TABPFN_TOKEN"] = str(st.secrets["TABPFN_TOKEN"]).strip()
 
-st.write("TabPFN token loaded:", bool(os.environ.get("TABPFN_TOKEN")))
-
-# TEMPORARY TABPFN AUTHENTICATION CHECK
-try:
-    from tabpfn.browser_auth import ensure_license_accepted
-    ensure_license_accepted("tabpfn_3_5")
-    st.success("TabPFN authentication successful!")
-except Exception as e:
-    st.error("TabPFN authentication check failed:")
-    st.code(str(e))
 
 from recommendation_logic import make_candidate_table_from_scores, prepare_reference
 
@@ -166,7 +156,6 @@ def load_recommender():
             from tabpfn.model_loading import load_fitted_tabpfn_model
 
             fitted_model = load_fitted_tabpfn_model(str(TABPFN_MODEL_FILE), device="auto")
-            st.success("Saved TabPFN model loaded successfully!")
             metrics = json.loads(TABPFN_METRICS_FILE.read_text(encoding="utf-8"))
             return fitted_model, "TabPFN", metrics, None
         except Exception as exc:
