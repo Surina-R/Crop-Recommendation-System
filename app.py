@@ -292,6 +292,8 @@ with section_right:
 
 if model_warning:
     st.warning("The saved TabPFN model could not be loaded. The application is using the Random Forest fallback.")
+    with st.expander("View TabPFN loading details"):
+        st.code(model_warning)
 
 with st.form("crop_recommendation_form"):
     st.markdown("**Field details**")
