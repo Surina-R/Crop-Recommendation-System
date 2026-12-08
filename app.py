@@ -7,8 +7,12 @@ import json
 import pickle
 from pathlib import Path
 
+import os
 import pandas as pd
 import streamlit as st
+
+if "TABPFN_TOKEN" in st.secrets:
+    os.environ["TABPFN_TOKEN"] = st.secrets["TABPFN_TOKEN"]
 
 from recommendation_logic import make_candidate_table_from_scores, prepare_reference
 
