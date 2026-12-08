@@ -16,6 +16,15 @@ if "TABPFN_TOKEN" in st.secrets:
 
 st.write("TabPFN token loaded:", bool(os.environ.get("TABPFN_TOKEN")))
 
+# TEMPORARY TABPFN AUTHENTICATION CHECK
+try:
+    from tabpfn.browser_auth import ensure_license_accepted
+    ensure_license_accepted("tabpfn_3_5")
+    st.success("TabPFN authentication successful!")
+except Exception as e:
+    st.error("TabPFN authentication check failed:")
+    st.code(str(e))
+
 from recommendation_logic import make_candidate_table_from_scores, prepare_reference
 
 HERE = Path(__file__).resolve().parent
