@@ -166,6 +166,7 @@ def load_recommender():
             from tabpfn.model_loading import load_fitted_tabpfn_model
 
             fitted_model = load_fitted_tabpfn_model(str(TABPFN_MODEL_FILE), device="auto")
+            st.success("Saved TabPFN model loaded successfully!")
             metrics = json.loads(TABPFN_METRICS_FILE.read_text(encoding="utf-8"))
             return fitted_model, "TabPFN", metrics, None
         except Exception as exc:
