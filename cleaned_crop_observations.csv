@@ -1,0 +1,2588 @@
+Soil_Type,Season,Rainfall_mm,Crop,Location,Year
+Alluvial,Kharif,2903.1,Coconut,Mangalore,2004
+Alluvial,Kharif,2996.6,Coconut,Mangalore,2004
+Alluvial,Kharif,3522.8,Coconut,Mangalore,2004
+Alluvial,Kharif,3729.8,Coconut,Mangalore,2004
+Alluvial,Kharif,2746.2,Coconut,Mangalore,2004
+Alluvial,Kharif,2746.2,Coconut,Kodagu,2004
+Alluvial,Kharif,3360.0,Coconut,Kodagu,2004
+Alluvial,Kharif,3605.4,Coconut,Kodagu,2004
+Alluvial,Kharif,3512.4,Coconut,Kodagu,2004
+Alluvial,Kharif,3296.0,Coconut,Kodagu,2004
+Alluvial,Kharif,3550.0,Coconut,Kasaragodu,2004
+Alluvial,Kharif,3654.0,Coconut,Kasaragodu,2004
+Alluvial,Kharif,233.0,Coconut,Kasaragodu,2004
+Alluvial,Kharif,234.0,Coconut,Kasaragodu,2004
+Red,Kharif,3105.0,Coconut,Kasaragodu,2004
+Red,Kharif,236.0,Coconut,Raichur,2004
+Red,Kharif,2903.1,Coconut,Raichur,2004
+Red,Rabi,2903.1,Coconut,Raichur,2004
+Red,Rabi,2996.6,Coconut,Raichur,2004
+Red,Rabi,3522.8,Coconut,Raichur,2004
+Red,Rabi,3729.8,Coconut,Raichur,2004
+Red,Rabi,2746.2,Coconut,Raichur,2004
+Red,Rabi,3360.0,Coconut,Raichur,2004
+Red,Rabi,3605.4,Coconut,Gulbarga,2004
+Red,Rabi,3512.4,Coconut,Gulbarga,2004
+Red,Rabi,3296.0,Coconut,Gulbarga,2004
+Black,Rabi,3296.0,Coconut,Gulbarga,2004
+Black,Rabi,3550.0,Coconut,Gulbarga,2004
+Black,Rabi,3654.0,Coconut,Gulbarga,2004
+Black,Zaid,233.0,Coconut,Gulbarga,2004
+Black,Zaid,234.0,Coconut,Gulbarga,2004
+Black,Zaid,3105.0,Coconut,Gulbarga,2004
+Black,Zaid,236.0,Coconut,Gulbarga,2004
+Black,Zaid,2903.1,Coconut,Gulbarga,2004
+Black,Zaid,2996.6,Coconut,Gulbarga,2004
+Black,Zaid,3522.8,Coconut,Gulbarga,2004
+Black,Zaid,3729.8,Coconut,Gulbarga,2004
+Black,Zaid,2746.2,Coconut,Gulbarga,2004
+Loam,Zaid,2746.2,Coconut,Gulbarga,2004
+Loam,Zaid,3360.0,Coconut,Gulbarga,2004
+Loam,Zaid,3605.4,Coconut,Gulbarga,2004
+Loam,Zaid,3512.4,Coconut,Gulbarga,2004
+Loam,Zaid,3296.0,Coconut,Gulbarga,2004
+Loam,Zaid,3550.0,Coconut,Gulbarga,2004
+Loam,Zaid,3654.0,Coconut,Gulbarga,2004
+Loam,Zaid,233.0,Coconut,Gulbarga,2004
+Loam,Zaid,234.0,Coconut,Gulbarga,2004
+Red,Zaid,234.0,Coconut,Gulbarga,2004
+Red,Zaid,3105.0,Coconut,Gulbarga,2004
+Red,Zaid,236.0,Coconut,Gulbarga,2004
+Red,Zaid,321.0,Cocoa,Gulbarga,2013
+Red,Zaid,3654.0,Cocoa,Gulbarga,2014
+Red,Zaid,323.0,Cocoa,Gulbarga,2015
+Red,Zaid,324.0,Cocoa,Gulbarga,2016
+Red,Zaid,3105.0,Cocoa,Gulbarga,2017
+Red,Zaid,326.0,Cocoa,Gulbarga,2018
+Red,Zaid,327.0,Coffee,Gulbarga,2004
+Red,Zaid,328.0,Coffee,Gulbarga,2005
+Red,Zaid,2903.1,Coffee,Gulbarga,2006
+Red,Zaid,2903.1,Coffee,Gulbarga,2007
+Red,Zaid,2903.1,Coffee,Gulbarga,2008
+Red,Zaid,2996.6,Coffee,Gulbarga,2009
+Red,Zaid,2996.6,Coffee,Gulbarga,2010
+Red,Zaid,2996.6,Coffee,Gulbarga,2011
+Red,Zaid,3522.8,Coffee,Gulbarga,2012
+Red,Zaid,3522.8,Coffee,Gulbarga,2013
+Red,Zaid,3522.8,Coffee,Gulbarga,2014
+Red,Zaid,3729.8,Coffee,Gulbarga,2015
+Red,Zaid,3729.8,Coffee,Gulbarga,2016
+Black,Zaid,3729.8,Coffee,Gulbarga,2017
+Black,Zaid,2746.2,Coffee,Gulbarga,2018
+Black,Zaid,2746.2,Cardamom,Gulbarga,2004
+Black,Zaid,2746.2,Cardamom,Gulbarga,2005
+Black,Zaid,3360.0,Cardamom,Gulbarga,2006
+Black,Zaid,3360.0,Cardamom,Gulbarga,2007
+Black,Zaid,3360.0,Cardamom,Gulbarga,2008
+Black,Zaid,3605.4,Cardamom,Gulbarga,2009
+Black,Kharif,3605.4,Cardamom,Gulbarga,2010
+Black,Kharif,3605.4,Cardamom,Gulbarga,2011
+Black,Kharif,3512.4,Cardamom,Gulbarga,2012
+Black,Kharif,3512.4,Cardamom,Gulbarga,2013
+Black,Kharif,3512.4,Cardamom,Gulbarga,2014
+Black,Kharif,3296.0,Cardamom,Gulbarga,2015
+Black,Kharif,3296.0,Cardamom,Gulbarga,2016
+Black,Kharif,3296.0,Cardamom,Gulbarga,2017
+Black,Kharif,3550.0,Cardamom,Gulbarga,2018
+Black,Kharif,3550.0,Pepper,Madikeri,2004
+Black,Kharif,3550.0,Pepper,Madikeri,2005
+Black,Kharif,3654.0,Pepper,Madikeri,2006
+Black,Kharif,3654.0,Pepper,Madikeri,2007
+Black,Kharif,3654.0,Pepper,Madikeri,2008
+Black,Kharif,233.0,Pepper,Madikeri,2009
+Black,Kharif,233.0,Pepper,Madikeri,2010
+Black,Kharif,233.0,Pepper,Madikeri,2011
+Alluvial,Kharif,234.0,Pepper,Madikeri,2012
+Alluvial,Kharif,234.0,Pepper,Madikeri,2013
+Alluvial,Kharif,234.0,Pepper,Madikeri,2014
+Alluvial,Kharif,3105.0,Pepper,Madikeri,2015
+Alluvial,Kharif,3105.0,Pepper,Madikeri,2016
+Alluvial,Kharif,3105.0,Pepper,Madikeri,2017
+Alluvial,Kharif,236.0,Pepper,Madikeri,2018
+Alluvial,Kharif,236.0,Arecanut,Madikeri,2004
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2005
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2006
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2007
+Alluvial,Kharif,2996.6,Arecanut,Madikeri,2008
+Alluvial,Kharif,2996.6,Arecanut,Madikeri,2009
+Alluvial,Kharif,2996.6,Arecanut,Madikeri,2010
+Alluvial,Kharif,3522.8,Arecanut,Madikeri,2011
+Alluvial,Kharif,3522.8,Arecanut,Madikeri,2012
+Alluvial,Kharif,3522.8,Arecanut,Madikeri,2013
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2014
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2015
+Alluvial,Kharif,2903.1,Arecanut,Madikeri,2016
+Alluvial,Kharif,2996.6,Arecanut,Hassan,2017
+Alluvial,Kharif,2996.6,Arecanut,Hassan,2018
+Alluvial,Kharif,2996.6,Ginger,Hassan,2004
+Alluvial,Kharif,3522.8,Ginger,Hassan,2005
+Alluvial,Kharif,3522.8,Ginger,Hassan,2006
+Sandy loam,Kharif,3522.8,Ginger,Hassan,2007
+Sandy loam,Kharif,3729.8,Ginger,Hassan,2008
+Sandy loam,Kharif,3729.8,Ginger,Hassan,2009
+Sandy loam,Kharif,3729.8,Ginger,Hassan,2010
+Sandy loam,Kharif,2746.2,Ginger,Hassan,2011
+Sandy loam,Kharif,2746.2,Ginger,Hassan,2012
+Sandy loam,Kharif,2746.2,Ginger,Hassan,2013
+Sandy loam,Kharif,3360.0,Ginger,Hassan,2014
+Sandy loam,Kharif,3360.0,Ginger,Hassan,2015
+Sandy loam,Kharif,3360.0,Ginger,Hassan,2016
+Sandy loam,Kharif,3605.4,Ginger,Hassan,2017
+Sandy loam,Kharif,3605.4,Ginger,Hassan,2018
+Sandy loam,Kharif,3605.4,Tea,Hassan,2004
+Sandy loam,Kharif,3512.4,Tea,Hassan,2005
+Sandy loam,Kharif,3512.4,Tea,Hassan,2006
+Sandy loam,Kharif,3512.4,Tea,Hassan,2007
+Sandy loam,Kharif,3296.0,Tea,Hassan,2008
+Sandy loam,Kharif,3296.0,Tea,Hassan,2009
+Sandy loam,Kharif,3296.0,Tea,Hassan,2010
+Sandy loam,Kharif,3550.0,Tea,Hassan,2011
+Sandy loam,Kharif,3550.0,Tea,Hassan,2012
+Sandy loam,Kharif,3550.0,Tea,Hassan,2013
+Sandy loam,Kharif,3654.0,Tea,Hassan,2014
+Sandy loam,Kharif,3654.0,Tea,Hassan,2015
+Sandy loam,Kharif,3654.0,Tea,Hassan,2016
+Red laterite,Kharif,233.0,Tea,Hassan,2017
+Red laterite,Kharif,233.0,Tea,Hassan,2018
+Red laterite,Kharif,233.0,Rice,Hassan,2004
+Red laterite,Kharif,234.0,Rice,Hassan,2005
+Red laterite,Kharif,234.0,Rice,Hassan,2006
+Red laterite,Kharif,234.0,Rice,Hassan,2007
+Red laterite,Kharif,3105.0,Rice,Hassan,2008
+Red laterite,Kharif,3105.0,Rice,Hassan,2009
+Red laterite,Kharif,3105.0,Rice,Hassan,2010
+Red laterite,Kharif,236.0,Rice,Hassan,2011
+Red laterite,Kharif,236.0,Rice,Hassan,2012
+Red laterite,Kharif,2903.1,Rice,Hassan,2013
+Red laterite,Kharif,2903.1,Rice,Hassan,2014
+Red laterite,Kharif,2903.1,Rice,Hassan,2015
+Red laterite,Kharif,2996.6,Rice,Hassan,2016
+Red laterite,Kharif,2996.6,Rice,Hassan,2017
+Red laterite,Kharif,2996.6,Rice,Hassan,2018
+Red laterite,Kharif,3522.8,Groundnut,Hassan,2004
+Red laterite,Kharif,3522.8,Groundnut,Hassan,2005
+Red laterite,Kharif,3522.8,Groundnut,Hassan,2006
+Red laterite,Kharif,2903.1,Groundnut,Hassan,2007
+Red laterite,Kharif,2903.1,Groundnut,Hassan,2008
+Red laterite,Kharif,2903.1,Groundnut,Hassan,2009
+Red laterite,Kharif,2996.6,Groundnut,Hassan,2010
+Red laterite,Kharif,2996.6,Groundnut,Hassan,2011
+Black cotton,Kharif,2996.6,Groundnut,Hassan,2012
+Black cotton,Kharif,3522.8,Groundnut,Hassan,2013
+Black cotton,Kharif,3522.8,Groundnut,Hassan,2014
+Black cotton,Kharif,3522.8,Groundnut,Hassan,2015
+Black cotton,Kharif,3729.8,Groundnut,Hassan,2016
+Black cotton,Kharif,3729.8,Groundnut,Hassan,2017
+Black cotton,Kharif,3729.8,Groundnut,Hassan,2018
+Black cotton,Kharif,2746.2,Blackgram,Hassan,2004
+Black cotton,Kharif,2746.2,Blackgram,Hassan,2005
+Black cotton,Kharif,2746.2,Blackgram,Hassan,2006
+Black cotton,Kharif,3360.0,Blackgram,Hassan,2007
+Black cotton,Kharif,3360.0,Blackgram,Hassan,2008
+Black cotton,Kharif,3360.0,Blackgram,Hassan,2009
+Black cotton,Kharif,3605.4,Blackgram,Hassan,2010
+Black cotton,Kharif,3605.4,Blackgram,Hassan,2011
+Black cotton,Kharif,3605.4,Blackgram,Hassan,2012
+Black cotton,Kharif,3512.4,Blackgram,Hassan,2013
+Black cotton,Kharif,3512.4,Blackgram,Hassan,2014
+Black cotton,Kharif,3512.4,Blackgram,Hassan,2015
+Black cotton,Kharif,3296.0,Blackgram,Hassan,2016
+Black cotton,Kharif,3296.0,Blackgram,Hassan,2017
+Black cotton,Kharif,3296.0,Blackgram,Hassan,2018
+Black cotton,Kharif,3550.0,Cashew,Hassan,2004
+Black cotton,Kharif,3550.0,Cashew,Hassan,2005
+Black cotton,Kharif,3550.0,Cashew,Hassan,2006
+Sandy,Kharif,3654.0,Cashew,Hassan,2007
+Sandy,Kharif,3654.0,Cashew,Hassan,2008
+Sandy,Kharif,3654.0,Cashew,Hassan,2009
+Sandy,Kharif,233.0,Cashew,Hassan,2010
+Sandy,Kharif,233.0,Cashew,Hassan,2011
+Sandy,Kharif,233.0,Cashew,Hassan,2012
+Sandy,Kharif,234.0,Cashew,Hassan,2013
+Sandy,Kharif,234.0,Cashew,Hassan,2014
+Sandy,Kharif,234.0,Cashew,Hassan,2015
+Sandy,Kharif,3105.0,Cashew,Hassan,2016
+Sandy,Kharif,3105.0,Cashew,Hassan,2017
+Sandy,Kharif,3105.0,Cashew,Hassan,2018
+Sandy,Kharif,236.0,Coconut,Hassan,2004
+Sandy,Kharif,236.0,Coconut,Hassan,2005
+Sandy,Kharif,2903.1,Coconut,Hassan,2006
+Sandy,Kharif,2903.1,Coconut,Hassan,2007
+Sandy,Kharif,2903.1,Coconut,Hassan,2008
+Sandy,Kharif,2996.6,Coconut,Hassan,2009
+Sandy,Kharif,2996.6,Coconut,Hassan,2010
+Sandy,Kharif,2996.6,Coconut,Hassan,2011
+Sandy,Kharif,3522.8,Coconut,Hassan,2012
+Sandy,Kharif,3522.8,Coconut,Hassan,2013
+Sandy,Kharif,3522.8,Coconut,Hassan,2014
+Sandy,Kharif,2903.1,Coconut,Hassan,2015
+Sandy,Kharif,2903.1,Coconut,Hassan,2016
+Laterite,Kharif,2903.1,Coconut,Hassan,2017
+Laterite,Kharif,2996.6,Coconut,Hassan,2018
+Laterite,Kharif,2996.6,Coconut,Hassan,2019
+Laterite,Kharif,2996.6,Ginger,Hassan,2004
+Laterite,Kharif,3522.8,Ginger,Hassan,2005
+Laterite,Kharif,3522.8,Ginger,Hassan,2006
+Laterite,Kharif,3522.8,Ginger,Hassan,2007
+Laterite,Kharif,3729.8,Ginger,Hassan,2008
+Laterite,Kharif,3729.8,Ginger,Hassan,2009
+Laterite,Kharif,3729.8,Ginger,Hassan,2010
+Laterite,Kharif,2746.2,Ginger,Hassan,2011
+Laterite,Kharif,2746.2,Ginger,Hassan,2012
+Laterite,Kharif,2746.2,Ginger,Hassan,2013
+Laterite,Kharif,3360.0,Ginger,Hassan,2014
+Laterite,Kharif,3360.0,Ginger,Hassan,2015
+Laterite,Kharif,3360.0,Ginger,Hassan,2016
+Laterite,Kharif,3605.4,Ginger,Hassan,2017
+Laterite,Kharif,3605.4,Ginger,Hassan,2018
+Laterite,Kharif,2903.1,Coconut,Hassan,2012
+Laterite,Kharif,2903.1,Coconut,Hassan,2013
+Laterite,Kharif,2903.1,Coconut,Hassan,2014
+Laterite,Kharif,2996.6,Coconut,Hassan,2015
+Laterite,Kharif,2996.6,Coconut,Mangalore,2016
+Laterite,Kharif,2996.6,Coconut,Mangalore,2017
+Laterite,Kharif,3522.8,Coconut,Mangalore,2018
+Laterite,Kharif,3522.8,Coconut,Mangalore,2019
+Laterite,Kharif,3522.8,Coconut,Mangalore,2004
+Laterite,Kharif,3729.8,Coconut,Mangalore,2005
+Laterite,Kharif,3729.8,Coconut,Mangalore,2006
+Laterite,Kharif,3729.8,Coconut,Mangalore,2007
+Laterite,Kharif,2746.2,Coconut,Mangalore,2008
+Laterite,Kharif,2746.2,Coconut,Mangalore,2009
+Laterite,Kharif,2746.2,Coconut,Mangalore,2010
+Laterite,Kharif,3360.0,Coconut,Mangalore,2011
+Laterite,Kharif,3360.0,Coconut,Mangalore,2012
+Laterite,Kharif,3360.0,Coconut,Mangalore,2013
+Laterite,Kharif,3605.4,Coconut,Mangalore,2014
+Laterite,Kharif,3605.4,Coconut,Mangalore,2015
+Laterite,Kharif,3605.4,Coconut,Mangalore,2016
+Laterite,Kharif,3512.4,Coconut,Kodagu,2017
+Laterite,Kharif,3512.4,Coconut,Kodagu,2018
+Laterite,Kharif,3512.4,Coconut,Kodagu,2011
+Laterite,Kharif,3296.0,Coconut,Kodagu,2012
+Laterite,Kharif,3550.0,Coconut,Kodagu,2013
+Laterite,Kharif,3550.0,Coconut,Kodagu,2014
+Laterite,Kharif,3550.0,Coconut,Kodagu,2015
+Laterite,Kharif,3654.0,Coconut,Kodagu,2016
+Laterite,Kharif,3654.0,Coconut,Kodagu,2017
+Laterite,Kharif,3654.0,Coconut,Kodagu,2018
+Laterite,Kharif,233.0,Coconut,Kodagu,2004
+Laterite,Kharif,233.0,Coconut,Kodagu,2005
+Laterite,Kharif,233.0,Coconut,Kodagu,2006
+Laterite,Kharif,234.0,Coconut,Kodagu,2007
+Laterite,Kharif,234.0,Coconut,Kodagu,2008
+Laterite,Kharif,234.0,Coconut,Kodagu,2009
+Laterite,Kharif,3105.0,Coconut,Kodagu,2010
+Laterite,Kharif,3105.0,Coconut,Kodagu,2011
+Laterite,Kharif,3105.0,Coconut,Kodagu,2012
+Laterite,Kharif,236.0,Coconut,Kodagu,2013
+Laterite,Kharif,236.0,Coconut,Kodagu,2014
+Laterite,Kharif,2903.1,Coconut,Kodagu,2015
+Laterite,Kharif,2903.1,Coconut,Kodagu,2016
+Laterite,Kharif,2903.1,Coconut,Kodagu,2017
+Laterite,Kharif,2996.6,Coconut,Kodagu,2018
+Laterite,Kharif,2996.6,Coconut,Kodagu,2004
+Laterite,Kharif,2996.6,Coconut,Kodagu,2005
+Alluvial,Kharif,3550.0,Coconut,Kodagu,2015
+Alluvial,Kharif,3654.0,Coconut,Mysuru,2016
+Alluvial,Kharif,3654.0,Coconut,Mysuru,2017
+Alluvial,Kharif,3654.0,Coconut,Mysuru,2018
+Alluvial,Kharif,233.0,Coconut,Mysuru,2004
+Alluvial,Kharif,233.0,Coconut,Mysuru,2005
+Alluvial,Kharif,233.0,Coconut,Mysuru,2006
+Alluvial,Kharif,234.0,Coconut,Mysuru,2007
+Alluvial,Kharif,234.0,Coconut,Mysuru,2008
+Alluvial,Kharif,234.0,Coconut,Mysuru,2009
+Loam,Kharif,3105.0,Coconut,Mysuru,2010
+Loam,Kharif,3105.0,Coconut,Mysuru,2011
+Loam,Kharif,3105.0,Coconut,Mysuru,2012
+Loam,Kharif,236.0,Coconut,Mysuru,2013
+Loam,Kharif,236.0,Coconut,Mysuru,2014
+Loam,Kharif,2903.1,Coconut,Mysuru,2015
+Loam,Kharif,2903.1,Coconut,Mysuru,2016
+Loam,Kharif,2903.1,Coconut,Mysuru,2017
+Loam,Kharif,2996.6,Coconut,Mysuru,2018
+Loam,Kharif,2996.6,Coconut,Mysuru,2019
+Teelah,Kharif,2996.6,Coconut,Mysuru,2004
+Teelah,Kharif,2903.1,Coconut,Mysuru,2013
+Teelah,Kharif,2903.1,Coconut,Mysuru,2014
+Teelah,Kharif,2903.1,Coconut,Mysuru,2015
+Teelah,Kharif,2996.6,Coconut,Mysuru,2016
+Teelah,Kharif,2996.6,Coconut,Mysuru,2017
+Teelah,Kharif,2996.6,Coconut,Mysuru,2018
+Teelah,Kharif,3522.8,Coconut,Mysuru,2004
+Teelah,Kharif,3522.8,Coconut,Mysuru,2005
+Teelah,Kharif,3522.8,Coconut,Mysuru,2006
+Teelah,Kharif,3729.8,Coconut,Mysuru,2007
+Clay,Kharif,3729.8,Cotton,Mysuru,2008
+Clay,Kharif,3729.8,Cotton,Mysuru,2009
+Clay,Kharif,2746.2,Cotton,Mysuru,2010
+Clay,Kharif,2746.2,Cotton,Mysuru,2011
+Clay,Kharif,2746.2,Cotton,Mysuru,2012
+Clay,Kharif,3360.0,Coconut,Mysuru,2013
+Clay,Kharif,3360.0,Coconut,Mysuru,2014
+Clay,Kharif,3360.0,Coconut,Mysuru,2015
+Clay,Kharif,3605.4,Coconut,Mysuru,2016
+Clay,Kharif,3605.4,Coconut,Mysuru,2017
+Clay,Kharif,3605.4,Coconut,Mysuru,2018
+Clay,Kharif,3512.4,Coconut,Mysuru,2013
+Clay,Kharif,3512.4,Coconut,Mysuru,2014
+Clay,Kharif,3512.4,Coconut,Mysuru,2015
+Clay,Kharif,3296.0,Coconut,Mysuru,2016
+Clay,Kharif,3296.0,Coconut,Mysuru,2017
+Clay,Kharif,3296.0,Coconut,Mysuru,2018
+Clay,Kharif,3550.0,Coconut,Mysuru,2004
+Clay,Kharif,3550.0,Coconut,Mysuru,2005
+Clay,Kharif,3550.0,Coconut,Mysuru,2006
+Clay,Kharif,3654.0,Coconut,Mysuru,2007
+Clay,Kharif,3654.0,Coconut,Mysuru,2008
+Clay,Kharif,3654.0,Coconut,Mysuru,2009
+Clay,Kharif,233.0,Coconut,Mysuru,2010
+Clay,Kharif,233.0,Coconut,Mysuru,2011
+Clay,Kharif,233.0,Coconut,Kasaragodu,2012
+Clay,Kharif,234.0,Coconut,Kasaragodu,2013
+Clay,Kharif,234.0,Coconut,Kasaragodu,2014
+Clay,Kharif,234.0,Coconut,Kasaragodu,2015
+Clay,Kharif,3105.0,Coconut,Kasaragodu,2016
+Clay,Kharif,3105.0,Coconut,Kasaragodu,2017
+Clay,Kharif,3105.0,Coconut,Kasaragodu,2018
+Clay,Kharif,236.0,Coconut,Kasaragodu,2015
+Clay,Kharif,236.0,Coconut,Kasaragodu,2016
+Clay loam,Kharif,2903.1,Coconut,Kasaragodu,2017
+Clay loam,Kharif,2903.1,Coconut,Kasaragodu,2018
+Clay loam,Kharif,2903.1,Coconut,Kasaragodu,2013
+Clay loam,Kharif,2996.6,Coconut,Kasaragodu,2014
+Clay loam,Kharif,2996.6,Coconut,Kasaragodu,2015
+Clay loam,Kharif,2996.6,Coconut,Kasaragodu,2016
+Clay loam,Kharif,3522.8,Coconut,Kasaragodu,2017
+Clay loam,Kharif,3522.8,Coconut,Kasaragodu,2018
+Clay loam,Kharif,3522.8,Coconut,Kasaragodu,2004
+Clay loam,Kharif,3729.8,Coconut,Kasaragodu,2005
+Clay loam,Kharif,3729.8,Coconut,Kasaragodu,2006
+Clay loam,Kharif,3729.8,Coconut,Kasaragodu,2007
+Clay loam,Kharif,2746.2,Coconut,Kasaragodu,2008
+Clay loam,Kharif,2746.2,Coconut,Kasaragodu,2009
+Clay loam,Kharif,2746.2,Coconut,Kasaragodu,2010
+Clay loam,Kharif,3360.0,Cocoa,Kasaragodu,2011
+Clay loam,Kharif,3360.0,Cocoa,Kasaragodu,2012
+Clay loam,Kharif,3360.0,Cocoa,Kasaragodu,2013
+Clay loam,Kharif,3605.4,Cocoa,Kasaragodu,2014
+Arid and Desert,Kharif,3605.4,Cocoa,Kasaragodu,2015
+Arid and Desert,Kharif,3605.4,Cocoa,Kasaragodu,2016
+Arid and Desert,Kharif,3512.4,Coffee,Raichur,2017
+Arid and Desert,Kharif,3512.4,Coffee,Raichur,2016
+Arid and Desert,Kharif,3296.0,Coffee,Raichur,2018
+Arid and Desert,Kharif,3296.0,Coffee,Raichur,2013
+Arid and Desert,Kharif,3296.0,Coffee,Raichur,2014
+Arid and Desert,Kharif,3550.0,Coffee,Raichur,2015
+Arid and Desert,Kharif,3550.0,Coffee,Raichur,2016
+Arid and Desert,Kharif,3550.0,Coffee,Raichur,2017
+Loam,Kharif,3654.0,Coffee,Raichur,2018
+Loam,Kharif,3654.0,Coffee,Raichur,2004
+Loam,Kharif,3654.0,Coffee,Raichur,2005
+Loam,Kharif,233.0,Coffee,Raichur,2006
+Loam,Kharif,233.0,Coffee,Raichur,2007
+Loam,Kharif,233.0,Coffee,Raichur,2008
+Loam,Kharif,2903.1,Cardamom,Raichur,2009
+Loam,Kharif,2903.1,Cardamom,Raichur,2010
+Loam,Kharif,2903.1,Cardamom,Raichur,2011
+Loam,Kharif,2996.6,Cardamom,Raichur,2012
+Sandy loam,Kharif,2996.6,Cardamom,Raichur,2013
+Sandy loam,Kharif,2996.6,Cardamom,Raichur,2014
+Sandy loam,Kharif,3522.8,Cardamom,Raichur,2015
+Sandy loam,Kharif,3522.8,Cardamom,Raichur,2016
+Sandy loam,Kharif,3522.8,Cardamom,Raichur,2017
+Sandy loam,Kharif,3729.8,Cardamom,Raichur,2016
+Sandy loam,Kharif,3729.8,Cardamom,Raichur,2017
+Sandy loam,Kharif,2746.2,Cardamom,Raichur,2017
+Sandy loam,Kharif,2746.2,Cardamom,Raichur,2018
+Sandy loam,Kharif,2746.2,Cardamom,Raichur,2013
+Sandy loam,Kharif,3360.0,Cotton,Gulbarga,2014
+Sandy loam,Kharif,3360.0,Cotton,Gulbarga,2015
+Sandy loam,Kharif,3360.0,Cotton,Gulbarga,2016
+Sandy loam,Kharif,3605.4,Cotton,Gulbarga,2017
+Sandy loam,Kharif,3605.4,Pepper,Gulbarga,2018
+Sandy loam,Kharif,3605.4,Pepper,Gulbarga,2004
+Sandy loam,Kharif,3512.4,Pepper,Gulbarga,2005
+Sandy loam,Kharif,3512.4,Pepper,Gulbarga,2006
+Sandy loam,Kharif,3512.4,Pepper,Gulbarga,2007
+Sandy loam,Kharif,3296.0,Pepper,Gulbarga,2008
+Sandy loam,Kharif,3296.0,Pepper,Gulbarga,2009
+Sandy loam,Kharif,3296.0,Pepper,Gulbarga,2010
+Sandy loam,Kharif,3550.0,Pepper,Gulbarga,2011
+Sandy loam,Kharif,3550.0,Pepper,Gulbarga,2012
+Sandy loam,Kharif,3550.0,Pepper,Gulbarga,2013
+Arid and Desert,Kharif,3654.0,Arecanut,Gulbarga,2014
+Arid and Desert,Kharif,3654.0,Arecanut,Gulbarga,2015
+Arid and Desert,Kharif,3654.0,Arecanut,Gulbarga,2016
+Arid and Desert,Kharif,233.0,Arecanut,Gulbarga,2017
+Arid and Desert,Kharif,233.0,Arecanut,Gulbarga,2016
+Arid and Desert,Kharif,234.0,Arecanut,Gulbarga,2017
+Arid and Desert,Kharif,234.0,Arecanut,Gulbarga,2018
+Arid and Desert,Kharif,234.0,Arecanut,Gulbarga,2013
+Arid and Desert,Kharif,3105.0,Arecanut,Gulbarga,2014
+Arid and Desert,Kharif,3105.0,Arecanut,Gulbarga,2015
+Arid and Desert,Kharif,3105.0,Arecanut,Gulbarga,2016
+Arid and Desert,Kharif,236.0,Arecanut,Gulbarga,2017
+Arid and Desert,Kharif,236.0,Arecanut,Gulbarga,2018
+Arid and Desert,Kharif,2903.1,Arecanut,Gulbarga,2004
+Arid and Desert,Kharif,2903.1,Ginger,Gulbarga,2005
+Arid and Desert,Kharif,2903.1,Ginger,Gulbarga,2006
+Arid and Desert,Kharif,2996.6,Ginger,Gulbarga,2007
+Arid and Desert,Kharif,2996.6,Ginger,Gulbarga,2008
+Arid and Desert,Kharif,2996.6,Ginger,Gulbarga,2009
+Arid and Desert,Kharif,3522.8,Ginger,Gulbarga,2010
+Arid and Desert,Kharif,3522.8,Ginger,Gulbarga,2011
+Arid and Desert,Kharif,3522.8,Ginger,Madikeri,2012
+Arid and Desert,Kharif,3729.8,Ginger,Madikeri,2013
+Arid and Desert,Kharif,3729.8,Ginger,Madikeri,2014
+Arid and Desert,Kharif,3729.8,Ginger,Madikeri,2015
+Arid and Desert,Kharif,2746.2,Ginger,Madikeri,2016
+Arid and Desert,Kharif,2746.2,Ginger,Madikeri,2017
+Arid and Desert,Kharif,2746.2,Ginger,Madikeri,2004
+Arid and Desert,Kharif,3360.0,Ginger,Madikeri,2004
+loamy sand,Kharif,3360.0,Tea,Madikeri,2004
+loamy sand,Kharif,3605.4,Tea,Madikeri,2004
+loamy sand,Kharif,3512.4,Tea,Madikeri,2004
+loamy sand,Kharif,3296.0,Tea,Madikeri,2004
+loamy sand,Kharif,3550.0,Tea,Madikeri,2004
+loamy sand,Kharif,3654.0,Tea,Madikeri,2004
+loamy sand,Kharif,3654.0,Rice,Madikeri,2004
+loamy sand,Kharif,233.0,Rice,Madikeri,2004
+loamy sand,Kharif,2903.1,Rice,Madikeri,2004
+loamy sand,Kharif,2903.1,Rice,Chikmangaluru,2004
+loamy sand,Kharif,2996.6,Rice,Chikmangaluru,2004
+loamy sand,Kharif,3522.8,Rice,Chikmangaluru,2004
+Clay loam,Kharif,3729.8,Rice,Chikmangaluru,2004
+Clay loam,Kharif,3729.8,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,2746.2,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,2746.2,Cotton,Chikmangaluru,2004
+Clay loam,Kharif,3360.0,Cotton,Chikmangaluru,2004
+Clay loam,Kharif,3360.0,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,3605.4,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,3512.4,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,3296.0,Groundnut,Chikmangaluru,2004
+Clay loam,Kharif,3296.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,3550.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,3654.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,233.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,234.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,3105.0,Blackgram,Chikmangaluru,2004
+Clay loam,Kharif,3105.0,Cashew,Chikmangaluru,2004
+Clay loam,Kharif,236.0,Cashew,Chikmangaluru,2004
+Clay loam,Rabi,2903.1,Cashew,Chikmangaluru,2004
+Clay loam,Rabi,2996.6,Cotton,Chikmangaluru,2004
+Alluvial,Rabi,3522.8,Cotton,Chikmangaluru,2004
+Alluvial,Rabi,3522.8,Cashew,Chikmangaluru,2004
+Alluvial,Rabi,3729.8,Cashew,Chikmangaluru,2004
+Alluvial,Rabi,3729.8,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,2746.2,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,3360.0,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,3605.4,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,3512.4,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,3296.0,Coconut,Chikmangaluru,2004
+Alluvial,Rabi,3550.0,Ginger,Chikmangaluru,2004
+Alluvial,Rabi,3654.0,Ginger,Chikmangaluru,2004
+Alluvial,Rabi,233.0,Cotton,Chikmangaluru,2004
+Alluvial,Rabi,234.0,Cotton,Hassan,2004
+Alluvial,Rabi,234.0,Ginger,Hassan,2004
+Alluvial,Rabi,3105.0,Ginger,Hassan,2004
+Alluvial,Rabi,236.0,Coconut,Hassan,2004
+Alluvial,Rabi,2903.1,Coconut,Hassan,2004
+Alluvial,Rabi,2996.6,Coconut,Hassan,2004
+Alluvial,Rabi,3522.8,Coconut,Hassan,2004
+Alluvial,Rabi,3729.8,Coconut,Hassan,2004
+Alluvial,Rabi,2746.2,Coconut,Hassan,2004
+Sandy loam,Rabi,2746.2,Coconut,Hassan,2004
+Sandy loam,Rabi,3360.0,Coconut,Hassan,2004
+Sandy loam,Rabi,3605.4,Coconut,Hassan,2004
+Sandy loam,Rabi,3605.4,Coconut,Hassan,2013
+Sandy loam,Rabi,3512.4,Coconut,Hassan,2014
+Sandy loam,Rabi,3512.4,Coconut,Hassan,2015
+Sandy loam,Rabi,3512.4,Coconut,Hassan,2016
+Sandy loam,Rabi,3296.0,Coconut,Hassan,2017
+Sandy loam,Rabi,3296.0,Coconut,Hassan,2018
+Sandy loam,Rabi,3296.0,Coconut,Hassan,2004
+Sandy loam,Rabi,3550.0,Coconut,Hassan,2005
+Sandy loam,Rabi,3550.0,Coconut,Hassan,2006
+Sandy loam,Rabi,3550.0,Coconut,Hassan,2007
+Sandy loam,Rabi,3654.0,Coconut,Hassan,2008
+Sandy loam,Rabi,3654.0,Coconut,Hassan,2009
+Sandy loam,Rabi,3654.0,Coconut,Hassan,2010
+Sandy loam,Rabi,233.0,Coconut,Hassan,2011
+Sandy loam,Rabi,233.0,Coconut,Hassan,2012
+Sandy loam,Rabi,233.0,Coconut,Hassan,2013
+Sandy loam,Rabi,234.0,Coconut,Hassan,2014
+Sandy loam,Rabi,234.0,Coconut,Hassan,2015
+Sandy loam,Rabi,234.0,Coconut,Hassan,2016
+Sandy loam,Rabi,3105.0,Coconut,Hassan,2017
+Sandy loam,Rabi,3105.0,Coconut,Hassan,2018
+Sandy loam,Rabi,3105.0,Coconut,Hassan,2004
+Sandy loam,Rabi,236.0,Coconut,Hassan,2005
+Sandy loam,Rabi,236.0,Coconut,Hassan,2006
+Sandy loam,Rabi,321.0,Coconut,Hassan,2007
+Sandy loam,Rabi,323.0,Coconut,Hassan,2009
+Sandy loam,Rabi,324.0,Coconut,Hassan,2010
+Sandy loam,Rabi,3105.0,Coconut,Hassan,2011
+Sandy loam,Rabi,326.0,Coconut,Hassan,2012
+Sandy loam,Rabi,327.0,Coconut,Hassan,2013
+Sandy loam,Rabi,328.0,Coconut,Hassan,2014
+Sandy loam,Rabi,2903.1,Coconut,Hassan,2015
+Sandy loam,Rabi,2903.1,Coconut,Hassan,2016
+Sandy loam,Rabi,2903.1,Coconut,Hassan,2017
+Sandy loam,Rabi,2996.6,Coconut,Hassan,2018
+Sandy loam,Rabi,2996.6,Coconut,Hassan,2004
+Sandy loam,Rabi,2996.6,Coconut,Hassan,2005
+Sandy loam,Rabi,3522.8,Coconut,Hassan,2006
+Sandy loam,Rabi,3522.8,Coconut,Hassan,2007
+Sandy loam,Rabi,3522.8,Coconut,Hassan,2008
+Sandy loam,Rabi,3729.8,Coconut,Hassan,2009
+Sandy loam,Rabi,3729.8,Coconut,Hassan,2010
+River basins,Rabi,3729.8,Coconut,Hassan,2011
+River basins,Rabi,2746.2,Coconut,Hassan,2012
+River basins,Rabi,2746.2,Coconut,Hassan,2013
+River basins,Rabi,2746.2,Coconut,Hassan,2014
+River basins,Rabi,3360.0,Coconut,Hassan,2015
+River basins,Rabi,3360.0,Coconut,Hassan,2016
+River basins,Rabi,3360.0,Coconut,Hassan,2017
+River basins,Rabi,3605.4,Coconut,Hassan,2018
+River basins,Rabi,3605.4,Coconut,Hassan,2004
+River basins,Rabi,3605.4,Coconut,Hassan,2005
+River basins,Rabi,3512.4,Coconut,Hassan,2006
+River basins,Rabi,3512.4,Coconut,Hassan,2007
+River basins,Rabi,3512.4,Coconut,Hassan,2008
+River basins,Rabi,3296.0,Coconut,Hassan,2009
+River basins,Rabi,3296.0,Coconut,Hassan,2010
+River basins,Rabi,3296.0,Coconut,Hassan,2011
+River basins,Rabi,3550.0,Coconut,Hassan,2012
+River basins,Rabi,3550.0,Coconut,Hassan,2013
+River basins,Rabi,3550.0,Coconut,Hassan,2014
+River basins,Rabi,3654.0,Coconut,Hassan,2015
+River basins,Rabi,3654.0,Coconut,Hassan,2016
+River basins,Rabi,3654.0,Coconut,Hassan,2017
+River basins,Rabi,233.0,Coconut,Hassan,2018
+River basins,Rabi,233.0,Coconut,Hassan,2004
+River basins,Rabi,233.0,Coconut,Hassan,2005
+River basins,Rabi,234.0,Coconut,Hassan,2006
+River basins,Rabi,234.0,Coconut,Hassan,2007
+River basins,Rabi,234.0,Coconut,Hassan,2008
+River basins,Rabi,3105.0,Coconut,Hassan,2009
+River basins,Rabi,3105.0,Coconut,Hassan,2010
+Alluvial,Rabi,3105.0,Coconut,Hassan,2011
+Alluvial,Rabi,236.0,Coconut,Hassan,2012
+Alluvial,Rabi,236.0,Coconut,Hassan,2013
+Alluvial,Rabi,2903.1,Coconut,Hassan,2014
+Alluvial,Rabi,2903.1,Coconut,Hassan,2015
+Alluvial,Rabi,2903.1,Coconut,Mangalore,2016
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2017
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2018
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2004
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2005
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2006
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2007
+Alluvial,Rabi,2903.1,Coconut,Mangalore,2008
+Alluvial,Rabi,2903.1,Coconut,Mangalore,2009
+Alluvial,Rabi,2903.1,Coconut,Mangalore,2010
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2011
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2012
+Alluvial,Rabi,2996.6,Coconut,Mangalore,2013
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2014
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2015
+Alluvial,Rabi,3522.8,Coconut,Mangalore,2016
+Alluvial,Rabi,3729.8,Coconut,Mangalore,2017
+Alluvial,Rabi,3729.8,Coconut,Mangalore,2018
+Alluvial,Rabi,3729.8,Coconut,Mangalore,2004
+Alluvial,Rabi,2746.2,Coconut,Mangalore,2005
+Alluvial,Rabi,2746.2,Coconut,Mangalore,2006
+Alluvial,Rabi,2746.2,Coconut,Mangalore,2007
+Alluvial,Rabi,3360.0,Coconut,Mangalore,2008
+Alluvial,Rabi,3360.0,Coconut,Mangalore,2009
+Alluvial,Rabi,3360.0,Coconut,Mangalore,2010
+Loam,Rabi,3605.4,Coconut,Mangalore,2011
+Loam,Rabi,3605.4,Coconut,Mangalore,2012
+Loam,Rabi,3605.4,Coconut,Mangalore,2013
+Loam,Rabi,3512.4,Coconut,Mangalore,2014
+Loam,Rabi,3512.4,Coconut,Mangalore,2015
+Loam,Rabi,3512.4,Coconut,Mangalore,2016
+Loam,Rabi,3296.0,Coconut,Mangalore,2017
+Loam,Rabi,3296.0,Cocoa,Mangalore,2018
+Loam,Rabi,3296.0,Cocoa,Mangalore,2004
+Loam,Rabi,3550.0,Cocoa,Mangalore,2005
+Loam,Rabi,3550.0,Cocoa,Mangalore,2006
+Loam,Rabi,3550.0,Cocoa,Mangalore,2007
+Loam,Rabi,3654.0,Cocoa,Mangalore,2008
+Loam,Rabi,3654.0,Coffee,Mangalore,2009
+Loam,Rabi,3654.0,Coffee,Mangalore,2010
+Loam,Rabi,233.0,Coffee,Mangalore,2011
+Loam,Rabi,233.0,Coffee,Mangalore,2012
+Loam,Rabi,233.0,Coffee,Mangalore,2013
+Loam,Rabi,234.0,Coffee,Mangalore,2014
+Loam,Rabi,234.0,Coffee,Mangalore,2015
+Loam,Rabi,234.0,Coffee,Mangalore,2016
+Loam,Rabi,3105.0,Coffee,Mangalore,2017
+Loam,Rabi,3105.0,Coffee,Mangalore,2018
+Loam,Rabi,3105.0,Coffee,Mangalore,2004
+Loam,Rabi,236.0,Coffee,Mangalore,2005
+Loam,Rabi,236.0,Coffee,Mangalore,2006
+Loam,Rabi,2903.1,Coffee,Mangalore,2007
+Loam,Rabi,2903.1,Coffee,Mangalore,2008
+Loam,Rabi,2903.1,Cardamom,Mangalore,2009
+Sandy loam,Rabi,2996.6,Cardamom,Mangalore,2010
+Sandy loam,Rabi,2996.6,Cardamom,Mangalore,2011
+Sandy loam,Rabi,2996.6,Cardamom,Mangalore,2012
+Sandy loam,Rabi,3522.8,Cardamom,Mangalore,2013
+Sandy loam,Rabi,3522.8,Cardamom,Mangalore,2014
+Clay loam,Rabi,3522.8,Cardamom,Mangalore,2015
+Clay loam,Rabi,2903.1,Cardamom,Mangalore,2016
+Clay loam,Rabi,2903.1,Cardamom,Mangalore,2017
+Clay loam,Rabi,2903.1,Cardamom,Mangalore,2018
+Clay loam,Rabi,2996.6,Cardamom,Mangalore,2004
+Clay loam,Rabi,2996.6,Cardamom,Mangalore,2005
+Laterite,Rabi,2996.6,Cardamom,Mangalore,2006
+Laterite,Rabi,3522.8,Cardamom,Mangalore,2007
+Laterite,Rabi,3522.8,Cardamom,Mangalore,2008
+Laterite,Rabi,3522.8,Pepper,Mangalore,2009
+Laterite,Rabi,3729.8,Pepper,Mangalore,2010
+Laterite,Rabi,3729.8,Pepper,Mangalore,2011
+Laterite,Rabi,3729.8,Pepper,Mangalore,2012
+Laterite,Rabi,2746.2,Pepper,Mangalore,2013
+Laterite,Rabi,2746.2,Pepper,Mangalore,2014
+Laterite,Rabi,2746.2,Pepper,Mangalore,2015
+Laterite,Rabi,3360.0,Pepper,Mangalore,2016
+Laterite,Rabi,3360.0,Pepper,Mangalore,2017
+Laterite,Rabi,3360.0,Pepper,Mangalore,2018
+Laterite,Rabi,3605.4,Pepper,Mangalore,2004
+Laterite,Rabi,3605.4,Pepper,Mangalore,2005
+Laterite,Rabi,3605.4,Pepper,Mangalore,2006
+Laterite,Rabi,3512.4,Pepper,Mangalore,2007
+Laterite,Rabi,3512.4,Pepper,Mangalore,2008
+Laterite,Rabi,3512.4,Arecanut,Kodagu,2009
+Laterite,Rabi,3296.0,Arecanut,Kodagu,2010
+Laterite,Rabi,3296.0,Arecanut,Kodagu,2011
+Laterite,Rabi,3296.0,Arecanut,Kodagu,2012
+Laterite,Rabi,3550.0,Arecanut,Kodagu,2013
+Laterite,Rabi,3550.0,Arecanut,Kodagu,2014
+Laterite,Rabi,3550.0,Arecanut,Kodagu,2015
+Laterite,Rabi,3654.0,Arecanut,Kodagu,2016
+Laterite,Rabi,3654.0,Arecanut,Kodagu,2017
+Laterite,Rabi,3654.0,Arecanut,Kodagu,2018
+Laterite,Rabi,233.0,Arecanut,Kodagu,2019
+Laterite,Rabi,233.0,Arecanut,Kodagu,2004
+Laterite,Rabi,233.0,Arecanut,Kodagu,2005
+Laterite,Rabi,234.0,Arecanut,Kodagu,2006
+Laterite,Rabi,234.0,Arecanut,Kodagu,2007
+Laterite,Rabi,234.0,Ginger,Kodagu,2008
+Laterite,Rabi,3105.0,Ginger,Kodagu,2009
+Laterite,Rabi,3105.0,Ginger,Kodagu,2010
+Laterite,Rabi,3105.0,Ginger,Kodagu,2011
+Laterite,Rabi,236.0,Ginger,Kodagu,2012
+Laterite,Rabi,236.0,Ginger,Mysuru,2013
+Laterite,Rabi,2903.1,Ginger,Mysuru,2014
+Laterite,Rabi,2903.1,Ginger,Mysuru,2015
+Laterite,Rabi,2903.1,Ginger,Mysuru,2016
+Laterite,Rabi,2996.6,Ginger,Mysuru,2017
+Laterite,Rabi,2996.6,Ginger,Mysuru,2018
+Laterite,Rabi,2996.6,Ginger,Mysuru,2012
+Laterite,Rabi,3522.8,Ginger,Mysuru,2013
+Laterite,Rabi,3522.8,Ginger,Mysuru,2014
+Laterite,Rabi,3522.8,Ginger,Mysuru,2015
+Laterite,Rabi,2903.1,Tea,Mysuru,2016
+Sandy loam,Rabi,2903.1,Tea,Mysuru,2017
+Sandy loam,Rabi,2903.1,Tea,Mysuru,2018
+Sandy loam,Rabi,2996.6,Tea,Mysuru,2019
+Sandy loam,Rabi,2996.6,Tea,Mysuru,2004
+Sandy loam,Rabi,2996.6,Tea,Mysuru,2005
+Sandy loam,Rabi,3522.8,Tea,Mysuru,2006
+Sandy loam,Rabi,3522.8,Tea,Mysuru,2007
+Sandy loam,Rabi,3522.8,Tea,Mysuru,2008
+Sandy loam,Rabi,3729.8,Tea,Kasaragodu,2009
+Sandy loam,Rabi,3729.8,Tea,Kasaragodu,2010
+Sandy loam,Rabi,3729.8,Tea,Kasaragodu,2011
+Sandy loam,Rabi,2746.2,Tea,Kasaragodu,2012
+Sandy loam,Rabi,2746.2,Tea,Kasaragodu,2013
+Sandy loam,Rabi,2746.2,Tea,Kasaragodu,2014
+Sandy loam,Rabi,3360.0,Rice,Kasaragodu,2015
+Sandy loam,Rabi,3360.0,Rice,Kasaragodu,2016
+Sandy loam,Rabi,3360.0,Rice,Kasaragodu,2017
+Sandy loam,Rabi,3605.4,Rice,Kasaragodu,2018
+Sandy loam,Rabi,3605.4,Rice,Kasaragodu,2011
+Sandy loam,Rabi,2903.1,Rice,Kasaragodu,2012
+Sandy loam,Rabi,2903.1,Rice,Kasaragodu,2013
+Sandy loam,Rabi,2903.1,Rice,Kasaragodu,2014
+Sandy loam,Rabi,2996.6,Rice,Kasaragodu,2015
+Sandy loam,Rabi,2996.6,Rice,Kasaragodu,2016
+Sandy loam,Rabi,2996.6,Rice,Kasaragodu,2017
+Sandy loam,Rabi,3522.8,Rice,Kasaragodu,2018
+Sandy loam,Rabi,3522.8,Rice,Kasaragodu,2004
+Sandy loam,Rabi,3522.8,Rice,Kasaragodu,2005
+Sandy loam,Rabi,3729.8,Rice,Kasaragodu,2006
+Sandy loam,Rabi,2903.1,Groundnut,Kasaragodu,2007
+Sandy loam,Rabi,2903.1,Groundnut,Kasaragodu,2008
+Sandy loam,Rabi,2903.1,Groundnut,Kasaragodu,2009
+Sandy loam,Rabi,2996.6,Groundnut,Kasaragodu,2010
+Sandy loam,Rabi,2996.6,Groundnut,Kasaragodu,2011
+Sandy loam,Rabi,2996.6,Groundnut,Kasaragodu,2012
+Sandy loam,Rabi,3522.8,Groundnut,Kasaragodu,2013
+Sandy loam,Rabi,3522.8,Groundnut,Kasaragodu,2014
+Sandy loam,Rabi,3522.8,Groundnut,Kasaragodu,2015
+Sandy loam,Rabi,3729.8,Groundnut,Kasaragodu,2016
+Sandy loam,Rabi,3729.8,Groundnut,Kasaragodu,2017
+Sandy loam,Rabi,3729.8,Groundnut,Raichur,2018
+Sandy loam,Rabi,2746.2,Groundnut,Raichur,2004
+Sandy loam,Rabi,2746.2,Groundnut,Raichur,2005
+Sandy loam,Rabi,2746.2,Groundnut,Raichur,2012
+Sandy loam,Rabi,3360.0,Blackgram,Raichur,2013
+Sandy loam,Rabi,3360.0,Blackgram,Raichur,2014
+Sandy loam,Rabi,3360.0,Blackgram,Raichur,2015
+Sandy loam,Rabi,3605.4,Blackgram,Raichur,2016
+Sandy loam,Rabi,3605.4,Blackgram,Raichur,2017
+Sandy loam,Rabi,3605.4,Blackgram,Raichur,2018
+Sandy loam,Rabi,3512.4,Blackgram,Raichur,2004
+Black,Rabi,3512.4,Blackgram,Raichur,2005
+Black,Rabi,3512.4,Blackgram,Raichur,2006
+Black,Rabi,3296.0,Blackgram,Raichur,2007
+Black,Rabi,3296.0,Blackgram,Raichur,2008
+Black,Rabi,3296.0,Blackgram,Raichur,2009
+Black,Rabi,3550.0,Blackgram,Raichur,2010
+Black,Rabi,3550.0,Blackgram,Raichur,2011
+Black,Rabi,3550.0,Blackgram,Raichur,2012
+Black,Rabi,3654.0,Cashew,Raichur,2013
+Black,Rabi,3654.0,Cashew,Raichur,2014
+Black,Rabi,3654.0,Cashew,Raichur,2015
+Black,Rabi,233.0,Cashew,Raichur,2016
+Black,Rabi,233.0,Cashew,Raichur,2017
+Black,Rabi,233.0,Cashew,Raichur,2018
+Black,Rabi,234.0,Cashew,Raichur,2019
+Black,Rabi,234.0,Cashew,Raichur,2004
+Black,Rabi,234.0,Cashew,Gulbarga,2013
+Black,Rabi,3105.0,Cashew,Gulbarga,2014
+Black,Rabi,3105.0,Cashew,Gulbarga,2015
+Black,Rabi,3105.0,Cashew,Gulbarga,2016
+Black,Rabi,236.0,Cashew,Gulbarga,2017
+Black,Rabi,236.0,Cashew,Gulbarga,2018
+Black,Rabi,2903.1,Cashew,Gulbarga,2004
+Black,Rabi,2903.1,Coconut,Gulbarga,2005
+Black,Rabi,2903.1,Coconut,Gulbarga,2006
+Red,Rabi,2996.6,Coconut,Gulbarga,2007
+Red,Rabi,2996.6,Coconut,Gulbarga,2008
+Red,Rabi,2996.6,Coconut,Gulbarga,2009
+Red,Rabi,3522.8,Coconut,Gulbarga,2010
+Red,Rabi,3522.8,Coconut,Gulbarga,2011
+Red,Rabi,3522.8,Coconut,Gulbarga,2012
+Red,Rabi,3729.8,Coconut,Gulbarga,2013
+Red,Rabi,3729.8,Coconut,Gulbarga,2014
+Red,Rabi,3729.8,Coconut,Gulbarga,2015
+Red,Rabi,2746.2,Coconut,Gulbarga,2016
+Red,Rabi,2746.2,Coconut,Gulbarga,2017
+Red,Rabi,2746.2,Coconut,Gulbarga,2018
+Red,Rabi,3360.0,Coconut,Gulbarga,2013
+Red,Rabi,3360.0,Coconut,Gulbarga,2014
+Red,Rabi,3360.0,Ginger,Gulbarga,2015
+Red,Rabi,3605.4,Ginger,Gulbarga,2016
+Red,Rabi,3605.4,Ginger,Gulbarga,2017
+Red,Rabi,3605.4,Ginger,Gulbarga,2018
+Red,Rabi,3512.4,Ginger,Gulbarga,2004
+Red,Rabi,3512.4,Ginger,Gulbarga,2005
+Red,Rabi,3512.4,Ginger,Gulbarga,2006
+Red,Rabi,3296.0,Ginger,Gulbarga,2007
+Red,Rabi,3296.0,Ginger,Gulbarga,2008
+Red,Rabi,3296.0,Ginger,Gulbarga,2009
+Red,Rabi,3550.0,Ginger,Gulbarga,2010
+Alluvial,Rabi,3550.0,Ginger,Gulbarga,2011
+Alluvial,Rabi,3550.0,Ginger,Gulbarga,2012
+Alluvial,Rabi,3654.0,Ginger,Gulbarga,2013
+Alluvial,Rabi,3654.0,Ginger,Gulbarga,2014
+Alluvial,Rabi,3654.0,Coconut,Gulbarga,2015
+Alluvial,Rabi,233.0,Coconut,Madikeri,2016
+Alluvial,Rabi,233.0,Coconut,Madikeri,2017
+Alluvial,Rabi,233.0,Coconut,Madikeri,2018
+Alluvial,Rabi,234.0,Coconut,Madikeri,2015
+Alluvial,Rabi,234.0,Coconut,Madikeri,2016
+Alluvial,Rabi,234.0,Coconut,Madikeri,2017
+Alluvial,Rabi,3105.0,Coconut,Madikeri,2018
+Alluvial,Rabi,3105.0,Coconut,Madikeri,2013
+Alluvial,Rabi,3105.0,Coconut,Madikeri,2014
+Alluvial,Rabi,236.0,Coconut,Madikeri,2015
+Alluvial,Rabi,2903.1,Coconut,Madikeri,2016
+Alluvial,Rabi,2903.1,Coconut,Madikeri,2017
+Alluvial,Rabi,2903.1,Coconut,Madikeri,2018
+Alluvial,Rabi,2996.6,Coconut,Madikeri,2004
+Alluvial,Rabi,2996.6,Coconut,Madikeri,2005
+Alluvial,Rabi,2996.6,Coconut,Madikeri,2006
+Alluvial,Rabi,3522.8,Coconut,Madikeri,2007
+Alluvial,Rabi,3522.8,Coconut,Madikeri,2008
+Alluvial,Rabi,3522.8,Coconut,Madikeri,2009
+Alluvial,Rabi,3729.8,Coconut,Madikeri,2010
+Arid and Desert,Rabi,3729.8,Coconut,Madikeri,2011
+Arid and Desert,Rabi,3729.8,Coconut,Madikeri,2012
+Arid and Desert,Rabi,2746.2,Coconut,Madikeri,2013
+Arid and Desert,Rabi,2746.2,Coconut,Madikeri,2014
+Arid and Desert,Rabi,2746.2,Coconut,Madikeri,2015
+Arid and Desert,Rabi,3360.0,Coconut,Madikeri,2016
+Arid and Desert,Rabi,3360.0,Coconut,Madikeri,2017
+Arid and Desert,Rabi,3605.4,Coconut,Madikeri,2017
+Arid and Desert,Rabi,3605.4,Coconut,Madikeri,2018
+Arid and Desert,Rabi,3605.4,Coconut,Madikeri,2013
+Arid and Desert,Rabi,3512.4,Coconut,Madikeri,2014
+Arid and Desert,Rabi,3512.4,Coconut,Madikeri,2015
+Arid and Desert,Rabi,3512.4,Coconut,Chikmangaluru,2016
+Arid and Desert,Rabi,3296.0,Coconut,Chikmangaluru,2017
+Arid and Desert,Rabi,3296.0,Coconut,Chikmangaluru,2018
+Arid and Desert,Rabi,3296.0,Coconut,Chikmangaluru,2004
+Arid and Desert,Rabi,3550.0,Coconut,Chikmangaluru,2005
+Arid and Desert,Rabi,3550.0,Coconut,Chikmangaluru,2006
+Arid and Desert,Rabi,3550.0,Coconut,Chikmangaluru,2007
+Arid and Desert,Rabi,3654.0,Coconut,Chikmangaluru,2008
+Arid and Desert,Rabi,3654.0,Coconut,Chikmangaluru,2009
+Arid and Desert,Rabi,3654.0,Coconut,Chikmangaluru,2010
+Arid and Desert,Rabi,233.0,Coconut,Chikmangaluru,2011
+Arid and Desert,Rabi,233.0,Coconut,Chikmangaluru,2012
+Black,Rabi,233.0,Coconut,Chikmangaluru,2013
+Black,Rabi,234.0,Coconut,Chikmangaluru,2014
+Black,Rabi,234.0,Coconut,Chikmangaluru,2015
+Black,Rabi,234.0,Coconut,Chikmangaluru,2016
+Black,Rabi,3105.0,Coconut,Chikmangaluru,2017
+Black,Rabi,3105.0,Coconut,Chikmangaluru,2016
+Black,Rabi,236.0,Coconut,Chikmangaluru,2016
+Black,Rabi,236.0,Coconut,Chikmangaluru,2017
+Black,Rabi,321.0,Coconut,Chikmangaluru,2018
+Black,Rabi,3654.0,Coconut,Chikmangaluru,2013
+Black,Rabi,323.0,Coconut,Chikmangaluru,2014
+Black,Rabi,324.0,Coconut,Chikmangaluru,2015
+Black,Rabi,326.0,Coconut,Chikmangaluru,2017
+Black,Rabi,327.0,Coconut,Chikmangaluru,2018
+Black,Rabi,328.0,Coconut,Chikmangaluru,2004
+Black,Rabi,2903.1,Coconut,Chikmangaluru,2005
+Black,Rabi,2903.1,Coconut,Chikmangaluru,2006
+Black,Rabi,2903.1,Coconut,Chikmangaluru,2007
+Black,Rabi,2996.6,Coconut,Chikmangaluru,2008
+Black,Rabi,2996.6,Coconut,Chikmangaluru,2009
+Black,Rabi,2996.6,Coconut,Chikmangaluru,2010
+Black,Rabi,3522.8,Coconut,Chikmangaluru,2011
+Black,Rabi,3522.8,Coconut,Chikmangaluru,2012
+Red,Rabi,3522.8,Coconut,Chikmangaluru,2013
+Red,Rabi,3729.8,Coconut,Chikmangaluru,2014
+Red,Rabi,3729.8,Coconut,Chikmangaluru,2015
+Red,Rabi,3729.8,Coconut,Chikmangaluru,2016
+Red,Rabi,2746.2,Coconut,Chikmangaluru,2017
+Red,Rabi,2746.2,Coconut,Chikmangaluru,2016
+Red,Rabi,3360.0,Coconut,Chikmangaluru,2017
+Red,Rabi,3360.0,Coconut,Chikmangaluru,2018
+Red,Rabi,3360.0,Coconut,Chikmangaluru,2013
+Red,Rabi,3605.4,Coconut,Chikmangaluru,2014
+Red,Rabi,3605.4,Coconut,Chikmangaluru,2015
+Red,Rabi,3605.4,Coconut,Chikmangaluru,2016
+Red,Rabi,3512.4,Coconut,Chikmangaluru,2017
+Red,Rabi,3512.4,Coconut,Chikmangaluru,2018
+Red,Rabi,3512.4,Coconut,Chikmangaluru,2004
+Red,Rabi,3296.0,Coconut,Hassan,2005
+Red,Rabi,3296.0,Coconut,Hassan,2006
+Red,Rabi,3296.0,Coconut,Hassan,2007
+Red,Rabi,3550.0,Coconut,Hassan,2008
+Red,Rabi,3550.0,Coconut,Hassan,2009
+Red,Rabi,3550.0,Coconut,Hassan,2010
+Red,Rabi,3654.0,Coconut,Hassan,2011
+Red,Rabi,3654.0,Coconut,Hassan,2012
+Red,Rabi,3654.0,Coconut,Hassan,2013
+Alluvial,Rabi,233.0,Coconut,Hassan,2014
+Alluvial,Rabi,233.0,Coconut,Hassan,2015
+Alluvial,Rabi,233.0,Coconut,Hassan,2016
+Alluvial,Rabi,234.0,Coconut,Hassan,2017
+Alluvial,Rabi,234.0,Coconut,Hassan,2004
+Alluvial,Rabi,3105.0,Coconut,Hassan,2004
+Sandy loam,Rabi,3522.8,Coconut,Hassan,2004
+Sandy loam,Rabi,3729.8,Coconut,Hassan,2004
+Sandy loam,Rabi,3360.0,Cocoa,Hassan,2004
+Sandy loam,Rabi,3605.4,Cocoa,Hassan,2004
+Sandy loam,Rabi,3512.4,Coffee,Hassan,2004
+Sandy loam,Rabi,3512.4,Coffee,Mangalore,2004
+Sandy loam,Rabi,3296.0,Coffee,Mangalore,2004
+Sandy loam,Zaid,3296.0,Coffee,Mangalore,2004
+Sandy loam,Zaid,3550.0,Coffee,Mangalore,2004
+Clay,Zaid,3654.0,Coffee,Mangalore,2004
+Clay,Zaid,233.0,Coffee,Mangalore,2004
+Clay,Zaid,234.0,Cardamom,Kodagu,2004
+Clay,Zaid,3105.0,Cardamom,Kodagu,2004
+Clay,Zaid,236.0,Cardamom,Kodagu,2004
+Clay,Zaid,2903.1,Cardamom,Kodagu,2004
+Clay,Zaid,2996.6,Cardamom,Kodagu,2004
+Clay,Zaid,2996.6,Cardamom,Kasaragodu,2004
+Clay,Zaid,3522.8,Cardamom,Kasaragodu,2004
+Clay,Zaid,3522.8,Pepper,Kasaragodu,2004
+Clay,Zaid,2903.1,Pepper,Kasaragodu,2004
+Clay,Zaid,2996.6,Pepper,Kasaragodu,2004
+Sandy loam,Zaid,3522.8,Pepper,Kasaragodu,2004
+Sandy loam,Zaid,3729.8,Pepper,Kasaragodu,2004
+Sandy loam,Zaid,3729.8,Pepper,Raichur,2004
+Sandy loam,Zaid,2746.2,Pepper,Raichur,2004
+Sandy loam,Zaid,2746.2,Arecanut,Raichur,2004
+Sandy loam,Zaid,3360.0,Arecanut,Raichur,2004
+Sandy loam,Zaid,3605.4,Arecanut,Raichur,2004
+Sandy loam,Zaid,3512.4,Arecanut,Raichur,2004
+Sandy loam,Zaid,3296.0,Arecanut,Raichur,2004
+Sandy loam,Zaid,3550.0,Arecanut,Raichur,2004
+Sandy loam,Zaid,3550.0,Ginger,Raichur,2004
+Sandy loam,Zaid,3654.0,Ginger,Raichur,2004
+Sandy loam,Zaid,3654.0,Ginger,Gulbarga,2004
+Sandy loam,Zaid,233.0,Ginger,Gulbarga,2004
+Sandy loam,Zaid,234.0,Ginger,Gulbarga,2004
+Sandy loam,Zaid,3105.0,Ginger,Gulbarga,2004
+Loam,Zaid,3105.0,Ginger,Gulbarga,2004
+Loam,Zaid,236.0,Ginger,Gulbarga,2004
+Loam,Zaid,236.0,Tea,Gulbarga,2004
+Loam,Zaid,2903.1,Tea,Gulbarga,2004
+Loam,Zaid,2996.6,Tea,Gulbarga,2004
+Loam,Zaid,3522.8,Tea,Gulbarga,2004
+Loam,Rabi,2996.6,Tea,Gulbarga,2004
+Loam,Rabi,2996.6,Rice,Gulbarga,2004
+Loam,Rabi,3522.8,Rice,Gulbarga,2004
+Loam,Rabi,3522.8,Rice,Gulbarga,2013
+Loam,Rabi,3522.8,Rice,Gulbarga,2014
+Loam,Rabi,3729.8,Rice,Gulbarga,2015
+Loam,Rabi,3729.8,Rice,Gulbarga,2016
+Loam,Rabi,3729.8,Rice,Gulbarga,2017
+Loam,Rabi,2746.2,Rice,Gulbarga,2018
+Loam,Rabi,2746.2,Rice,Gulbarga,2004
+Loam,Rabi,2746.2,Rice,Gulbarga,2005
+Loam,Rabi,3360.0,Rice,Gulbarga,2006
+Loam,Rabi,3360.0,Rice,Gulbarga,2007
+Loam,Rabi,3360.0,Rice,Gulbarga,2008
+Loam,Rabi,3605.4,Rice,Gulbarga,2009
+Loam,Rabi,3605.4,Rice,Gulbarga,2010
+Loam,Rabi,2903.1,Groundnut,Gulbarga,2011
+Loam,Rabi,2903.1,Groundnut,Gulbarga,2012
+Loam,Rabi,2903.1,Groundnut,Gulbarga,2013
+Loam,Rabi,2996.6,Groundnut,Gulbarga,2014
+Laterite,Rabi,2996.6,Groundnut,Gulbarga,2015
+Laterite,Rabi,2996.6,Groundnut,Gulbarga,2016
+Laterite,Rabi,3522.8,Groundnut,Gulbarga,2017
+Laterite,Rabi,3522.8,Groundnut,Gulbarga,2018
+Laterite,Rabi,3522.8,Groundnut,Gulbarga,2004
+Laterite,Rabi,3729.8,Groundnut,Gulbarga,2005
+Laterite,Rabi,2903.1,Groundnut,Gulbarga,2006
+Laterite,Rabi,2903.1,Groundnut,Gulbarga,2007
+Laterite,Rabi,2903.1,Groundnut,Gulbarga,2008
+Laterite,Rabi,2996.6,Groundnut,Gulbarga,2009
+Laterite,Rabi,2996.6,Groundnut,Gulbarga,2010
+Laterite,Rabi,2996.6,Blackgram,Gulbarga,2011
+Laterite,Rabi,3522.8,Blackgram,Gulbarga,2012
+Laterite,Rabi,3522.8,Blackgram,Gulbarga,2013
+Laterite,Rabi,3522.8,Blackgram,Gulbarga,2014
+Laterite,Rabi,3729.8,Blackgram,Gulbarga,2015
+Laterite,Rabi,3729.8,Blackgram,Gulbarga,2016
+Laterite,Rabi,3729.8,Blackgram,Gulbarga,2017
+Laterite,Rabi,2746.2,Blackgram,Gulbarga,2018
+Laterite,Rabi,2746.2,Blackgram,Gulbarga,2004
+Laterite,Rabi,2746.2,Blackgram,Gulbarga,2005
+Laterite,Rabi,3360.0,Blackgram,Gulbarga,2006
+Laterite,Rabi,3360.0,Blackgram,Gulbarga,2007
+Laterite,Rabi,3360.0,Blackgram,Gulbarga,2008
+Laterite,Rabi,3605.4,Blackgram,Gulbarga,2009
+Laterite,Rabi,3605.4,Blackgram,Gulbarga,2010
+Laterite,Rabi,3605.4,Cashew,Gulbarga,2011
+Laterite,Rabi,3512.4,Cashew,Gulbarga,2012
+Laterite,Rabi,3512.4,Cashew,Gulbarga,2013
+Laterite,Rabi,3512.4,Cashew,Gulbarga,2014
+Laterite,Rabi,3296.0,Cashew,Gulbarga,2015
+Laterite,Rabi,3296.0,Cashew,Gulbarga,2016
+Laterite,Rabi,3296.0,Cashew,Gulbarga,2017
+Laterite,Rabi,3550.0,Cashew,Gulbarga,2018
+Laterite,Rabi,3550.0,Cashew,Gulbarga,2004
+Laterite,Rabi,3550.0,Cashew,Gulbarga,2005
+Laterite,Rabi,3654.0,Cashew,Gulbarga,2006
+Laterite,Rabi,3654.0,Cashew,Gulbarga,2007
+Laterite,Rabi,3654.0,Cashew,Gulbarga,2008
+Laterite,Rabi,233.0,Cashew,Gulbarga,2009
+Laterite,Rabi,233.0,Cashew,Gulbarga,2010
+Laterite,Rabi,233.0,Coconut,Gulbarga,2011
+Laterite,Rabi,234.0,Coconut,Gulbarga,2012
+Laterite,Rabi,234.0,Coconut,Gulbarga,2013
+Laterite,Rabi,234.0,Coconut,Gulbarga,2014
+Laterite,Rabi,3105.0,Coconut,Gulbarga,2015
+Laterite,Rabi,3105.0,Coconut,Gulbarga,2016
+Laterite,Rabi,3105.0,Coconut,Gulbarga,2017
+Laterite,Rabi,236.0,Coconut,Gulbarga,2018
+Laterite,Rabi,236.0,Coconut,Gulbarga,2004
+Clay,Rabi,2903.1,Coconut,Gulbarga,2005
+Clay,Rabi,2903.1,Coconut,Gulbarga,2006
+Clay,Rabi,2903.1,Coconut,Gulbarga,2007
+Clay,Rabi,2996.6,Coconut,Gulbarga,2008
+Clay,Rabi,2996.6,Coconut,Gulbarga,2009
+Clay,Rabi,2996.6,Coconut,Gulbarga,2010
+Clay,Rabi,3522.8,Coconut,Gulbarga,2011
+Clay,Rabi,3522.8,Ginger,Gulbarga,2012
+Clay,Rabi,3522.8,Ginger,Gulbarga,2013
+Clay,Rabi,3729.8,Ginger,Madikeri,2014
+Clay,Rabi,3729.8,Ginger,Madikeri,2015
+Sandy,Rabi,3729.8,Ginger,Madikeri,2016
+Sandy,Rabi,2746.2,Ginger,Madikeri,2017
+Sandy,Rabi,2746.2,Ginger,Madikeri,2018
+Sandy,Rabi,2746.2,Ginger,Madikeri,2004
+Sandy,Rabi,3360.0,Ginger,Madikeri,2005
+Sandy,Rabi,3360.0,Ginger,Madikeri,2006
+Sandy,Rabi,3360.0,Ginger,Madikeri,2007
+Sandy,Rabi,3605.4,Ginger,Madikeri,2008
+Sandy,Rabi,3605.4,Ginger,Madikeri,2009
+Sandy,Rabi,3605.4,Ginger,Madikeri,2010
+Sandy,Rabi,3512.4,Ginger,Madikeri,2011
+Loam,Rabi,3512.4,Coconut,Madikeri,2012
+Loam,Rabi,3512.4,Coconut,Madikeri,2013
+Loam,Rabi,3296.0,Coconut,Madikeri,2014
+Loam,Rabi,3296.0,Coconut,Madikeri,2015
+Loam,Rabi,3296.0,Coconut,Madikeri,2016
+Loam,Rabi,3550.0,Coconut,Madikeri,2017
+Loam,Rabi,3550.0,Coconut,Madikeri,2018
+Loam,Rabi,3550.0,Coconut,Madikeri,2004
+Loam,Rabi,3654.0,Coconut,Madikeri,2005
+Loam,Rabi,3654.0,Coconut,Madikeri,2006
+Loam,Rabi,3654.0,Coconut,Madikeri,2007
+Loam,Rabi,233.0,Coconut,Madikeri,2008
+Loam,Rabi,233.0,Coconut,Madikeri,2009
+Loam,Rabi,233.0,Coconut,Madikeri,2010
+Loam,Rabi,234.0,Coconut,Madikeri,2011
+Loam,Rabi,234.0,Coconut,Hassan,2012
+Loam,Rabi,234.0,Coconut,Hassan,2013
+Loam,Rabi,3105.0,Coconut,Hassan,2014
+Loam,Rabi,3105.0,Coconut,Hassan,2015
+Loam,Rabi,3105.0,Coconut,Hassan,2016
+Loam,Rabi,236.0,Coconut,Hassan,2017
+Loam,Rabi,2903.1,Coconut,Hassan,2018
+Loam,Rabi,2903.1,Coconut,Hassan,2004
+Loam,Rabi,2903.1,Coconut,Hassan,2005
+Loam,Rabi,2996.6,Coconut,Hassan,2006
+Loam,Rabi,2996.6,Coconut,Hassan,2007
+Loam,Rabi,2996.6,Coconut,Hassan,2008
+Loam,Rabi,3522.8,Coconut,Hassan,2009
+Alluvial,Rabi,3522.8,Coconut,Hassan,2010
+Alluvial,Rabi,3522.8,Coconut,Hassan,2011
+Alluvial,Rabi,3729.8,Coconut,Hassan,2012
+Alluvial,Rabi,3729.8,Coconut,Hassan,2013
+Alluvial,Rabi,3729.8,Coconut,Hassan,2014
+Alluvial,Rabi,2746.2,Coconut,Hassan,2015
+Alluvial,Rabi,2746.2,Coconut,Hassan,2016
+Alluvial,Rabi,2746.2,Coconut,Hassan,2017
+Alluvial,Rabi,3360.0,Coconut,Hassan,2018
+Alluvial,Rabi,3360.0,Coconut,Hassan,2004
+Alluvial,Rabi,3360.0,Coconut,Hassan,2005
+Alluvial,Rabi,3605.4,Coconut,Hassan,2006
+Alluvial,Rabi,3605.4,Coconut,Hassan,2007
+Alluvial,Rabi,3605.4,Coconut,Hassan,2008
+Alluvial,Rabi,3512.4,Coconut,Hassan,2009
+Alluvial,Rabi,3512.4,Coconut,Hassan,2010
+Alluvial,Rabi,3512.4,Coconut,Hassan,2011
+Alluvial,Rabi,3296.0,Coconut,Hassan,2012
+Alluvial,Rabi,3296.0,Coconut,Hassan,2013
+Alluvial,Rabi,3296.0,Coconut,Hassan,2014
+Alluvial,Rabi,3550.0,Coconut,Hassan,2015
+Alluvial,Rabi,3550.0,Coconut,Hassan,2016
+Alluvial,Rabi,3550.0,Coconut,Hassan,2017
+Alluvial,Rabi,3654.0,Coconut,Hassan,2018
+Alluvial,Rabi,3654.0,Coconut,Hassan,2004
+Alluvial,Rabi,3654.0,Coconut,Hassan,2005
+Alluvial,Rabi,233.0,Coconut,Hassan,2006
+Alluvial,Rabi,233.0,Coconut,Hassan,2007
+Alluvial,Rabi,233.0,Coconut,Hassan,2008
+Alluvial,Rabi,234.0,Coconut,Hassan,2009
+Alluvial,Rabi,234.0,Coconut,Hassan,2010
+Alluvial,Rabi,234.0,Coconut,Hassan,2011
+Alluvial,Rabi,3105.0,Coconut,Hassan,2012
+Alluvial,Rabi,3105.0,Coconut,Hassan,2013
+Alluvial,Rabi,3105.0,Coconut,Hassan,2014
+Alluvial,Rabi,236.0,Coconut,Hassan,2015
+Red,Rabi,236.0,Coconut,Hassan,2016
+Red,Rabi,321.0,Coconut,Hassan,2017
+Red,Rabi,3654.0,Coconut,Hassan,2018
+Red,Rabi,323.0,Coconut,Hassan,2004
+Red,Rabi,324.0,Coconut,Hassan,2005
+Red,Rabi,3105.0,Coconut,Hassan,2006
+Red,Rabi,326.0,Coconut,Hassan,2007
+Red,Rabi,327.0,Coconut,Hassan,2008
+Red,Rabi,328.0,Coconut,Hassan,2009
+Red,Rabi,2903.1,Coconut,Hassan,2010
+Red,Rabi,2903.1,Coconut,Hassan,2011
+Red,Rabi,2903.1,Coconut,Hassan,2012
+Red,Rabi,2996.6,Coconut,Hassan,2013
+Red,Rabi,2996.6,Coconut,Hassan,2014
+Red,Rabi,2996.6,Coconut,Hassan,2015
+Red,Rabi,3522.8,Coconut,Hassan,2016
+Red,Rabi,3522.8,Coconut,Hassan,2017
+Red,Rabi,3522.8,Coconut,Hassan,2018
+Red,Rabi,3729.8,Coconut,Hassan,2019
+Red,Rabi,3729.8,Coconut,Hassan,2004
+Red,Rabi,3729.8,Coconut,Hassan,2005
+Red,Rabi,2746.2,Coconut,Hassan,2006
+Red,Rabi,2746.2,Coconut,Hassan,2007
+Red,Rabi,2746.2,Coconut,Hassan,2008
+Red,Rabi,3360.0,Coconut,Hassan,2009
+Red,Rabi,3360.0,Coconut,Hassan,2010
+Red,Rabi,3360.0,Coconut,Hassan,2011
+Red,Rabi,3605.4,Coconut,Hassan,2012
+Red,Rabi,3605.4,Coconut,Hassan,2013
+Black,Rabi,3605.4,Coconut,Hassan,2014
+Black,Rabi,3512.4,Coconut,Hassan,2015
+Black,Rabi,3512.4,Coconut,Hassan,2016
+Black,Rabi,3512.4,Coconut,Hassan,2017
+Black,Rabi,3296.0,Coconut,Hassan,2018
+Black,Rabi,3296.0,Coconut,Hassan,2012
+Black,Rabi,3296.0,Coconut,Hassan,2013
+Black,Rabi,3550.0,Coconut,Hassan,2014
+Black,Rabi,3550.0,Coconut,Hassan,2015
+Black,Rabi,3550.0,Coconut,Hassan,2016
+Black,Rabi,3654.0,Coconut,Hassan,2017
+Black,Rabi,3654.0,Coconut,Hassan,2018
+Black,Rabi,3654.0,Coconut,Hassan,2019
+Black,Rabi,233.0,Coconut,Hassan,2004
+Black,Rabi,233.0,Coconut,Hassan,2005
+Black,Rabi,233.0,Coconut,Hassan,2006
+Black,Rabi,234.0,Coconut,Hassan,2007
+Black,Rabi,234.0,Coconut,Hassan,2008
+Black,Rabi,234.0,Coconut,Hassan,2009
+Black,Rabi,3105.0,Coconut,Hassan,2010
+Black,Rabi,3105.0,Coconut,Hassan,2011
+Black,Rabi,3105.0,Coconut,Hassan,2012
+Black,Rabi,236.0,Coconut,Hassan,2013
+Black,Rabi,236.0,Coconut,Hassan,2014
+Black,Rabi,2903.1,Coconut,Hassan,2015
+Black,Rabi,2903.1,Coconut,Hassan,2016
+Black,Rabi,2903.1,Coconut,Hassan,2017
+Black,Rabi,2996.6,Coconut,Hassan,2018
+Black,Rabi,2996.6,Coconut,Hassan,2011
+Black,Rabi,2996.6,Coconut,Hassan,2012
+Black,Rabi,3522.8,Coconut,Hassan,2013
+Black,Rabi,3522.8,Coconut,Hassan,2014
+Black,Rabi,3522.8,Coconut,Hassan,2015
+Alluvial,Rabi,2903.1,Coconut,Hassan,2018
+Alluvial,Rabi,2996.6,Coconut,Hassan,2005
+Alluvial,Rabi,2996.6,Cocoa,Hassan,2006
+Alluvial,Rabi,3522.8,Cocoa,Hassan,2007
+Alluvial,Rabi,3522.8,Cocoa,Hassan,2008
+Alluvial,Rabi,3522.8,Cocoa,Hassan,2009
+Alluvial,Rabi,3729.8,Cocoa,Hassan,2010
+Alluvial,Rabi,3729.8,Cocoa,Hassan,2011
+Alluvial,Rabi,3729.8,Coffee,Hassan,2012
+Alluvial,Rabi,2746.2,Coffee,Hassan,2013
+Alluvial,Rabi,2746.2,Coffee,Hassan,2014
+Alluvial,Rabi,2746.2,Coffee,Hassan,2015
+Alluvial,Rabi,3360.0,Coffee,Hassan,2016
+Alluvial,Rabi,3360.0,Coffee,Mangalore,2017
+Alluvial,Rabi,3360.0,Coffee,Mangalore,2018
+Alluvial,Rabi,3605.4,Coffee,Mangalore,2004
+Alluvial,Rabi,3605.4,Coffee,Mangalore,2005
+Alluvial,Rabi,3605.4,Coffee,Mangalore,2012
+Alluvial,Rabi,3512.4,Coffee,Mangalore,2013
+Alluvial,Rabi,3512.4,Coffee,Mangalore,2014
+Alluvial,Rabi,3512.4,Coffee,Mangalore,2015
+Alluvial,Rabi,3296.0,Coffee,Mangalore,2016
+Alluvial,Rabi,3296.0,Coffee,Mangalore,2017
+Alluvial,Rabi,3296.0,Cardamom,Mangalore,2018
+Alluvial,Rabi,3550.0,Cardamom,Mangalore,2004
+Alluvial,Rabi,3550.0,Cardamom,Mangalore,2005
+Alluvial,Rabi,3550.0,Cardamom,Mangalore,2006
+Alluvial,Rabi,3654.0,Cardamom,Mangalore,2007
+Black,Rabi,3654.0,Cardamom,Mangalore,2008
+Black,Rabi,3654.0,Cardamom,Mangalore,2009
+Black,Rabi,233.0,Cardamom,Kodagu,2010
+Black,Rabi,233.0,Cardamom,Kodagu,2011
+Black,Rabi,233.0,Cardamom,Kodagu,2012
+Black,Rabi,234.0,Cardamom,Kodagu,2013
+Black,Rabi,234.0,Cardamom,Kodagu,2014
+Black,Rabi,234.0,Cardamom,Kodagu,2015
+Black,Rabi,3105.0,Cardamom,Kodagu,2016
+Black,Rabi,3105.0,Cardamom,Kodagu,2017
+Black,Rabi,3105.0,Pepper,Kodagu,2018
+Black,Rabi,236.0,Pepper,Kodagu,2019
+Black,Rabi,236.0,Pepper,Kodagu,2004
+Black,Rabi,2903.1,Pepper,Kodagu,2013
+Black,Rabi,2903.1,Pepper,Kodagu,2014
+Black,Rabi,2903.1,Pepper,Kodagu,2015
+Black,Rabi,2996.6,Pepper,Kodagu,2016
+Black,Rabi,2996.6,Pepper,Kodagu,2017
+Black,Rabi,2996.6,Pepper,Kodagu,2018
+Black,Rabi,3522.8,Pepper,Kodagu,2004
+Black,Rabi,3522.8,Pepper,Kodagu,2005
+Black,Rabi,3522.8,Pepper,Kodagu,2006
+Black,Rabi,2903.1,Pepper,Kodagu,2007
+Black,Rabi,2903.1,Pepper,Kodagu,2008
+Black,Rabi,2903.1,Pepper,Kodagu,2009
+Black,Rabi,2996.6,Arecanut,Kodagu,2010
+Black,Rabi,2996.6,Arecanut,Kodagu,2011
+Black,Rabi,2996.6,Arecanut,Kodagu,2012
+Black,Rabi,3522.8,Arecanut,Kodagu,2013
+Black,Rabi,3522.8,Arecanut,Kodagu,2014
+Black,Rabi,3522.8,Arecanut,Kodagu,2015
+Black,Rabi,3729.8,Arecanut,Kodagu,2016
+Black,Rabi,3729.8,Arecanut,Kodagu,2017
+Black,Rabi,3729.8,Arecanut,Mysuru,2018
+Black,Rabi,2746.2,Arecanut,Mysuru,2013
+Black,Rabi,2746.2,Arecanut,Mysuru,2014
+Black,Rabi,2746.2,Arecanut,Mysuru,2015
+Black,Rabi,3360.0,Arecanut,Mysuru,2016
+Black,Rabi,3360.0,Arecanut,Mysuru,2017
+Black,Rabi,3360.0,Arecanut,Mysuru,2018
+Black,Rabi,3605.4,Ginger,Mysuru,2004
+Black,Rabi,3605.4,Ginger,Mysuru,2005
+Loam,Rabi,3605.4,Ginger,Mysuru,2006
+Loam,Rabi,3512.4,Ginger,Mysuru,2007
+Loam,Rabi,3512.4,Ginger,Mysuru,2008
+Loam,Rabi,3512.4,Ginger,Mysuru,2009
+Loam,Rabi,3296.0,Ginger,Mysuru,2010
+Loam,Rabi,3296.0,Ginger,Mysuru,2011
+Loam,Rabi,3296.0,Ginger,Mysuru,2012
+Loam,Rabi,3550.0,Ginger,Mysuru,2013
+Loam,Rabi,3550.0,Ginger,Mysuru,2014
+Loam,Rabi,3550.0,Ginger,Mysuru,2015
+Loam,Rabi,3654.0,Ginger,Mysuru,2016
+Loam,Rabi,3654.0,Ginger,Mysuru,2017
+Loam,Rabi,3654.0,Ginger,Mysuru,2018
+Loam,Rabi,233.0,Tea,Mysuru,2015
+Loam,Rabi,233.0,Tea,Mysuru,2016
+Loam,Rabi,233.0,Tea,Mysuru,2017
+Loam,Rabi,234.0,Tea,Mysuru,2018
+Loam,Rabi,234.0,Tea,Mysuru,2013
+Loam,Rabi,234.0,Tea,Mysuru,2014
+Loam,Rabi,3105.0,Tea,Mysuru,2015
+Loam,Rabi,3105.0,Tea,Mysuru,2016
+Loam,Rabi,3105.0,Tea,Mysuru,2017
+Loam,Rabi,236.0,Tea,Mysuru,2018
+Loam,Rabi,236.0,Tea,Mysuru,2004
+Loam,Rabi,2903.1,Tea,Mysuru,2005
+Loam,Rabi,2903.1,Tea,Mysuru,2006
+Loam,Rabi,2903.1,Tea,Mysuru,2007
+Loam,Rabi,2996.6,Tea,Mysuru,2008
+Loam,Rabi,2996.6,Rice,Mysuru,2009
+Light sandy,Rabi,2996.6,Rice,Mysuru,2010
+Light sandy,Zaid,3522.8,Rice,Mysuru,2011
+Light sandy,Zaid,3522.8,Rice,Mysuru,2012
+Light sandy,Zaid,3522.8,Rice,Mysuru,2013
+Light sandy,Zaid,2903.1,Rice,Mysuru,2014
+Light sandy,Zaid,2903.1,Rice,Mysuru,2015
+Light sandy,Zaid,2903.1,Rice,Mysuru,2016
+Light sandy,Zaid,2996.6,Rice,Mysuru,2017
+Light sandy,Zaid,2996.6,Rice,Mysuru,2016
+Light sandy,Zaid,3522.8,Rice,Mysuru,2018
+Light sandy,Zaid,3522.8,Rice,Mysuru,2014
+Light sandy,Zaid,3729.8,Rice,Mysuru,2015
+Light sandy,Zaid,3729.8,Groundnut,Mysuru,2016
+Light sandy,Zaid,3729.8,Groundnut,Mysuru,2017
+Light sandy,Zaid,2746.2,Groundnut,Mysuru,2018
+Light sandy,Zaid,2746.2,Groundnut,Kasaragodu,2004
+Light sandy,Zaid,2746.2,Groundnut,Kasaragodu,2005
+Light sandy,Zaid,3360.0,Groundnut,Kasaragodu,2006
+Light sandy,Zaid,3360.0,Groundnut,Kasaragodu,2007
+Light sandy,Zaid,3360.0,Groundnut,Kasaragodu,2008
+Light sandy,Zaid,3605.4,Groundnut,Kasaragodu,2009
+Light sandy,Zaid,3605.4,Groundnut,Kasaragodu,2010
+Light sandy,Zaid,2903.1,Groundnut,Kasaragodu,2011
+Light sandy,Zaid,2903.1,Groundnut,Kasaragodu,2012
+Light sandy,Zaid,2903.1,Groundnut,Kasaragodu,2013
+Light sandy,Zaid,2996.6,Groundnut,Kasaragodu,2014
+Light sandy,Zaid,2996.6,Groundnut,Kasaragodu,2015
+Heavy clay,Zaid,2996.6,Blackgram,Kasaragodu,2016
+Heavy clay,Zaid,3522.8,Blackgram,Kasaragodu,2017
+Heavy clay,Zaid,3522.8,Blackgram,Kasaragodu,2016
+Heavy clay,Zaid,3729.8,Blackgram,Kasaragodu,2016
+Heavy clay,Zaid,3729.8,Blackgram,Kasaragodu,2017
+Heavy clay,Zaid,3729.8,Blackgram,Kasaragodu,2018
+Heavy clay,Zaid,2746.2,Blackgram,Kasaragodu,2013
+Heavy clay,Zaid,2746.2,Blackgram,Kasaragodu,2014
+Heavy clay,Zaid,2746.2,Blackgram,Kasaragodu,2015
+Heavy clay,Zaid,3360.0,Blackgram,Kasaragodu,2016
+Heavy clay,Zaid,3360.0,Blackgram,Kasaragodu,2017
+Heavy clay,Zaid,3360.0,Blackgram,Kasaragodu,2018
+Heavy clay,Zaid,3605.4,Blackgram,Kasaragodu,2004
+Heavy clay,Zaid,3605.4,Blackgram,Kasaragodu,2005
+Heavy clay,Zaid,3605.4,Cashew,Kasaragodu,2006
+Heavy clay,Zaid,3512.4,Cashew,Kasaragodu,2007
+Heavy clay,Zaid,3512.4,Cashew,Kasaragodu,2008
+Heavy clay,Zaid,3512.4,Cashew,Raichur,2009
+Heavy clay,Zaid,3296.0,Cashew,Raichur,2010
+Heavy clay,Zaid,3550.0,Cashew,Raichur,2011
+Heavy clay,Zaid,3550.0,Cashew,Raichur,2012
+Heavy clay,Zaid,3550.0,Cashew,Raichur,2013
+Heavy clay,Zaid,3654.0,Cashew,Raichur,2014
+Heavy clay,Zaid,3654.0,Cashew,Raichur,2015
+Heavy clay,Zaid,3654.0,Cashew,Raichur,2016
+Heavy clay,Zaid,233.0,Cashew,Raichur,2017
+Heavy clay,Zaid,233.0,Cashew,Raichur,2016
+Heavy clay,Zaid,234.0,Cashew,Raichur,2017
+Heavy clay,Zaid,234.0,Coconut,Raichur,2018
+Heavy clay,Zaid,234.0,Coconut,Raichur,2013
+Heavy clay,Zaid,3105.0,Coconut,Raichur,2014
+Heavy clay,Zaid,3105.0,Coconut,Raichur,2015
+Heavy clay,Zaid,3105.0,Coconut,Raichur,2016
+Heavy clay,Zaid,236.0,Coconut,Raichur,2017
+Heavy clay,Zaid,236.0,Coconut,Raichur,2018
+Heavy clay,Zaid,2903.1,Coconut,Raichur,2004
+Heavy clay,Zaid,2903.1,Coconut,Raichur,2005
+Heavy clay,Zaid,2903.1,Coconut,Raichur,2006
+Loam,Zaid,2996.6,Coconut,Raichur,2007
+Loam,Zaid,2996.6,Coconut,Raichur,2008
+Loam,Zaid,2996.6,Coconut,Raichur,2009
+Loam,Zaid,3296.0,Coconut,Raichur,2010
+Loam,Zaid,3550.0,Coconut,Raichur,2011
+Loam,Zaid,3550.0,Coconut,Raichur,2012
+Loam,Zaid,3550.0,Ginger,Raichur,2013
+Loam,Zaid,3654.0,Ginger,Raichur,2014
+Loam,Zaid,3654.0,Ginger,Gulbarga,2015
+Loam,Zaid,3654.0,Ginger,Gulbarga,2016
+Loam,Zaid,233.0,Ginger,Gulbarga,2017
+Loam,Zaid,233.0,Ginger,Gulbarga,2004
+Loam,Zaid,234.0,Ginger,Gulbarga,2004
+Loam,Zaid,2903.1,Coconut,Gulbarga,2004
+Loam,Zaid,2996.6,Coconut,Gulbarga,2004
+Dry sandy,Zaid,2996.6,Coconut,Gulbarga,2004
+Dry sandy,Zaid,3522.8,Coconut,Gulbarga,2004
+Dry sandy,Zaid,3729.8,Coconut,Gulbarga,2004
+Dry sandy,Zaid,2746.2,Coconut,Gulbarga,2004
+Dry sandy,Zaid,3360.0,Coconut,Gulbarga,2004
+Dry sandy,Zaid,3605.4,Coconut,Madikeri,2004
+Dry sandy,Zaid,3512.4,Coconut,Madikeri,2004
+Dry sandy,Zaid,3296.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,3550.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,3654.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,233.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,234.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,3105.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,236.0,Coconut,Madikeri,2004
+Dry sandy,Zaid,2903.1,Coconut,Madikeri,2004
+Dry sandy,Zaid,2996.6,Coconut,Madikeri,2004
+Dry sandy,Zaid,2996.6,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3522.8,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3729.8,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,2746.2,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3360.0,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3605.4,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3512.4,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3296.0,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3550.0,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,3654.0,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,233.0,Coconut,Chikmangaluru,2004
+Dry sandy,Zaid,2903.1,Coconut,Chikmangaluru,2004
+Laterite,Zaid,3296.0,Coconut,Chikmangaluru,2004
+Laterite,Zaid,3550.0,Coconut,Chikmangaluru,2004
+Laterite,Zaid,3654.0,Coconut,Chikmangaluru,2004
+Laterite,Zaid,233.0,Coconut,Chikmangaluru,2013
+Laterite,Zaid,233.0,Coconut,Chikmangaluru,2014
+Laterite,Zaid,233.0,Coconut,Chikmangaluru,2015
+Laterite,Zaid,234.0,Coconut,Chikmangaluru,2016
+Laterite,Zaid,234.0,Coconut,Chikmangaluru,2017
+Laterite,Zaid,234.0,Coconut,Chikmangaluru,2018
+Laterite,Zaid,3105.0,Coconut,Chikmangaluru,2004
+Laterite,Zaid,3105.0,Coconut,Chikmangaluru,2005
+Laterite,Zaid,3105.0,Coconut,Chikmangaluru,2006
+Laterite,Zaid,236.0,Coconut,Chikmangaluru,2007
+Laterite,Zaid,236.0,Coconut,Chikmangaluru,2008
+Laterite,Zaid,2903.1,Coconut,Chikmangaluru,2009
+Laterite,Zaid,2903.1,Cocoa,Chikmangaluru,2010
+Laterite,Zaid,2903.1,Cocoa,Hassan,2011
+Laterite,Zaid,2996.6,Cocoa,Hassan,2012
+Laterite,Zaid,2996.6,Cocoa,Hassan,2013
+Laterite,Zaid,2996.6,Cocoa,Hassan,2014
+Laterite,Zaid,3522.8,Cocoa,Hassan,2015
+Laterite,Zaid,3522.8,Coffee,Hassan,2016
+Laterite,Zaid,3522.8,Coffee,Hassan,2017
+Laterite,Zaid,3729.8,Coffee,Hassan,2018
+Laterite,Zaid,3729.8,Coffee,Hassan,2004
+Laterite,Zaid,3729.8,Coffee,Hassan,2005
+Laterite,Zaid,2746.2,Coffee,Hassan,2006
+Laterite,Zaid,2746.2,Coffee,Hassan,2007
+Alluvial,Zaid,2746.2,Coffee,Hassan,2008
+Alluvial,Zaid,3360.0,Coffee,Hassan,2009
+Alluvial,Zaid,3360.0,Coffee,Hassan,2010
+Alluvial,Zaid,3360.0,Coffee,Hassan,2011
+Alluvial,Zaid,3605.4,Coffee,Hassan,2012
+Alluvial,Zaid,3605.4,Coffee,Hassan,2013
+Alluvial,Zaid,3605.4,Coffee,Hassan,2014
+Alluvial,Zaid,3512.4,Coffee,Hassan,2015
+Alluvial,Zaid,3512.4,Cardamom,Hassan,2016
+Alluvial,Zaid,3512.4,Cardamom,Hassan,2017
+Alluvial,Zaid,3296.0,Cardamom,Hassan,2018
+Alluvial,Zaid,3296.0,Cardamom,Hassan,2004
+Alluvial,Zaid,3296.0,Cardamom,Hassan,2005
+Alluvial,Zaid,3550.0,Cardamom,Hassan,2006
+Alluvial,Zaid,3550.0,Cardamom,Hassan,2007
+Alluvial,Zaid,3550.0,Cardamom,Hassan,2008
+Alluvial,Zaid,3654.0,Cardamom,Hassan,2009
+Alluvial,Zaid,3654.0,Cardamom,Hassan,2010
+Alluvial,Zaid,3654.0,Cardamom,Hassan,2011
+Alluvial,Zaid,233.0,Cardamom,Hassan,2012
+Alluvial,Zaid,233.0,Cardamom,Hassan,2013
+Alluvial,Zaid,233.0,Cardamom,Hassan,2014
+Alluvial,Zaid,2903.1,Cardamom,Hassan,2015
+Alluvial,Zaid,2903.1,Pepper,Hassan,2016
+Alluvial,Kharif,2903.1,Pepper,Hassan,2017
+Alluvial,Kharif,2996.6,Pepper,Hassan,2018
+Alluvial,Kharif,2996.6,Pepper,Hassan,2004
+Alluvial,Kharif,2996.6,Pepper,Hassan,2005
+Alluvial,Kharif,3522.8,Pepper,Hassan,2006
+Alluvial,Kharif,3522.8,Pepper,Hassan,2007
+Red,Kharif,3522.8,Pepper,Hassan,2008
+Red,Kharif,3729.8,Pepper,Hassan,2009
+Red,Kharif,3729.8,Pepper,Hassan,2010
+Red,Kharif,3729.8,Pepper,Hassan,2011
+Red,Kharif,2746.2,Pepper,Hassan,2012
+Red,Kharif,2746.2,Pepper,Hassan,2013
+Red,Kharif,2746.2,Pepper,Hassan,2014
+Red,Kharif,3360.0,Pepper,Hassan,2015
+Red,Kharif,3360.0,Arecanut,Hassan,2016
+Red,Kharif,3360.0,Arecanut,Hassan,2017
+Red,Kharif,3605.4,Arecanut,Hassan,2018
+Red,Kharif,3605.4,Arecanut,Hassan,2004
+Red,Kharif,3605.4,Arecanut,Hassan,2005
+Red,Kharif,3512.4,Arecanut,Hassan,2006
+Red,Kharif,3512.4,Arecanut,Hassan,2007
+Red,Kharif,3512.4,Arecanut,Hassan,2008
+Red,Kharif,3296.0,Arecanut,Hassan,2009
+Red,Kharif,3296.0,Arecanut,Hassan,2010
+Red,Kharif,3296.0,Arecanut,Hassan,2011
+Red,Kharif,3550.0,Arecanut,Hassan,2012
+Red,Kharif,3550.0,Arecanut,Hassan,2013
+Red,Kharif,3550.0,Arecanut,Hassan,2014
+Red,Kharif,3654.0,Arecanut,Hassan,2015
+Red,Kharif,3654.0,Ginger,Hassan,2016
+Red,Kharif,3654.0,Ginger,Hassan,2017
+Red,Kharif,233.0,Ginger,Hassan,2018
+Red,Kharif,233.0,Ginger,Hassan,2004
+Red,Kharif,233.0,Ginger,Hassan,2005
+Red,Kharif,234.0,Ginger,Hassan,2006
+Red,Kharif,234.0,Ginger,Hassan,2007
+Red,Kharif,234.0,Ginger,Hassan,2008
+Red,Kharif,3105.0,Ginger,Hassan,2009
+Red,Kharif,3105.0,Ginger,Hassan,2010
+Red,Kharif,3105.0,Ginger,Hassan,2011
+Red,Kharif,236.0,Ginger,Hassan,2012
+Red,Kharif,236.0,Ginger,Hassan,2013
+Sandy,Kharif,2903.1,Ginger,Hassan,2014
+Sandy,Kharif,2903.1,Ginger,Hassan,2015
+Sandy,Kharif,2903.1,Tea,Hassan,2016
+Sandy,Kharif,2996.6,Tea,Hassan,2017
+Sandy,Kharif,2996.6,Tea,Hassan,2018
+Sandy,Kharif,2996.6,Tea,Hassan,2004
+Sandy,Kharif,3522.8,Tea,Hassan,2005
+Sandy,Kharif,3522.8,Tea,Hassan,2006
+Sandy,Kharif,3522.8,Tea,Hassan,2007
+Sandy,Kharif,3729.8,Tea,Hassan,2008
+Sandy,Kharif,3729.8,Tea,Hassan,2009
+Sandy,Kharif,3729.8,Tea,Hassan,2010
+Sandy,Kharif,2746.2,Tea,Hassan,2011
+Sandy,Kharif,2746.2,Tea,Hassan,2012
+Sandy,Kharif,2746.2,Tea,Hassan,2013
+Sandy,Kharif,3360.0,Tea,Hassan,2014
+Sandy,Kharif,3360.0,Tea,Hassan,2015
+Sandy,Kharif,3360.0,Rice,Hassan,2016
+Sandy,Kharif,3605.4,Rice,Hassan,2017
+Sandy,Kharif,3605.4,Rice,Hassan,2018
+Sandy,Kharif,3605.4,Rice,Hassan,2004
+Sandy,Kharif,3512.4,Rice,Hassan,2005
+Sandy,Kharif,3512.4,Rice,Hassan,2006
+Sandy,Kharif,3512.4,Rice,Hassan,2007
+Sandy,Kharif,3296.0,Rice,Hassan,2008
+Sandy,Kharif,3296.0,Rice,Hassan,2009
+Sandy,Kharif,3296.0,Rice,Hassan,2010
+Sandy,Kharif,3550.0,Rice,Mangalore,2011
+Sandy,Kharif,3550.0,Rice,Mangalore,2012
+Sandy,Kharif,3550.0,Rice,Mangalore,2013
+Sandy,Kharif,3654.0,Rice,Mangalore,2014
+Sandy,Kharif,3654.0,Rice,Mangalore,2015
+Sandy,Kharif,3654.0,Groundnut,Mangalore,2016
+Sandy,Kharif,233.0,Groundnut,Mangalore,2017
+Sandy,Kharif,233.0,Groundnut,Mangalore,2018
+Sandy,Kharif,233.0,Groundnut,Mangalore,2004
+Sandy,Kharif,234.0,Groundnut,Mangalore,2005
+Sandy,Kharif,234.0,Groundnut,Mangalore,2006
+Sandy,Kharif,234.0,Groundnut,Mangalore,2007
+Sandy,Kharif,3105.0,Groundnut,Mangalore,2008
+Sandy,Kharif,3105.0,Groundnut,Mangalore,2009
+Sandy,Kharif,3105.0,Groundnut,Mangalore,2010
+Sandy,Kharif,236.0,Groundnut,Mangalore,2011
+Sandy,Kharif,2903.1,Groundnut,Mangalore,2012
+Sandy,Kharif,2903.1,Groundnut,Mangalore,2013
+Sandy,Kharif,2903.1,Groundnut,Mangalore,2014
+Sandy,Kharif,2996.6,Groundnut,Mangalore,2015
+Sandy,Kharif,2996.6,Blackgram,Mangalore,2016
+Sandy,Kharif,2996.6,Blackgram,Mangalore,2017
+Heavy cotton,Kharif,3522.8,Blackgram,Mangalore,2018
+Heavy cotton,Kharif,3522.8,Blackgram,Mangalore,2004
+Heavy cotton,Kharif,3522.8,Blackgram,Mangalore,2005
+Heavy cotton,Kharif,3729.8,Blackgram,Mangalore,2006
+Heavy cotton,Kharif,3729.8,Blackgram,Mangalore,2007
+Heavy cotton,Kharif,3729.8,Blackgram,Mangalore,2008
+Heavy cotton,Kharif,2746.2,Blackgram,Mangalore,2009
+Heavy cotton,Kharif,2746.2,Blackgram,Mangalore,2010
+Heavy cotton,Kharif,2746.2,Blackgram,Mangalore,2011
+Heavy cotton,Kharif,3360.0,Blackgram,Mangalore,2012
+Heavy cotton,Kharif,3360.0,Blackgram,Mangalore,2013
+Heavy cotton,Kharif,3360.0,Blackgram,Mangalore,2014
+Heavy cotton,Kharif,3605.4,Blackgram,Mangalore,2015
+Heavy cotton,Kharif,3605.4,Cashew,Mangalore,2016
+Heavy cotton,Kharif,3605.4,Cashew,Mangalore,2017
+Heavy cotton,Kharif,3512.4,Cashew,Mangalore,2018
+Heavy cotton,Kharif,3512.4,Cashew,Mangalore,2004
+Heavy cotton,Kharif,3512.4,Cashew,Mangalore,2005
+Heavy cotton,Kharif,3296.0,Cashew,Mangalore,2006
+Heavy cotton,Kharif,3296.0,Cashew,Mangalore,2007
+Heavy cotton,Kharif,3296.0,Cashew,Mangalore,2008
+Heavy cotton,Kharif,3550.0,Cashew,Mangalore,2009
+Heavy cotton,Kharif,3550.0,Cashew,Mangalore,2010
+Heavy cotton,Kharif,3550.0,Cashew,Mangalore,2011
+Heavy cotton,Kharif,3654.0,Cashew,Mangalore,2012
+Heavy cotton,Kharif,3654.0,Cashew,Mangalore,2013
+Heavy cotton,Kharif,3654.0,Cashew,Mangalore,2014
+Heavy cotton,Kharif,233.0,Cashew,Mangalore,2015
+Heavy cotton,Kharif,233.0,Coconut,Mangalore,2016
+Heavy cotton,Kharif,233.0,Coconut,Mangalore,2017
+Loam,Kharif,234.0,Coconut,Mangalore,2018
+Loam,Kharif,234.0,Coconut,Mangalore,2019
+Loam,Kharif,234.0,Coconut,Mangalore,2004
+Loam,Kharif,3105.0,Coconut,Mangalore,2005
+Loam,Rabi,3105.0,Coconut,Mangalore,2006
+Loam,Rabi,3105.0,Coconut,Mangalore,2007
+Loam,Rabi,236.0,Coconut,Mangalore,2008
+Loam,Rabi,236.0,Coconut,Mangalore,2009
+Loam,Rabi,321.0,Coconut,Mangalore,2010
+Loam,Rabi,3654.0,Coconut,Mangalore,2011
+Loam,Rabi,323.0,Coconut,Mangalore,2012
+Loam,Rabi,324.0,Coconut,Mangalore,2013
+Loam,Rabi,3105.0,Coconut,Mangalore,2014
+Loam,Rabi,326.0,Coconut,Mangalore,2015
+Loam,Rabi,327.0,Ginger,Mangalore,2016
+Loam,Rabi,328.0,Ginger,Mangalore,2017
+Loam,Rabi,2903.1,Ginger,Mangalore,2018
+Loam,Rabi,2903.1,Ginger,Mangalore,2012
+Loam,Rabi,2903.1,Ginger,Mangalore,2013
+Loam,Rabi,2996.6,Ginger,Mangalore,2014
+Loam,Rabi,2996.6,Ginger,Mangalore,2015
+Sandy loam,Rabi,2996.6,Ginger,Mangalore,2016
+Sandy loam,Rabi,3522.8,Ginger,Mangalore,2017
+Sandy loam,Rabi,3522.8,Ginger,Mangalore,2018
+Sandy loam,Rabi,3522.8,Ginger,Mangalore,2019
+Sandy loam,Rabi,3729.8,Ginger,Mangalore,2004
+Sandy loam,Rabi,3729.8,Ginger,Mangalore,2005
+Sandy loam,Rabi,3729.8,Ginger,Mangalore,2006
+Sandy loam,Rabi,2746.2,Ginger,Mangalore,2007
+Sandy loam,Rabi,2746.2,Coconut,Mangalore,2008
+Sandy loam,Rabi,2746.2,Coconut,Mangalore,2009
+Sandy loam,Rabi,3360.0,Coconut,Kodagu,2010
+Sandy loam,Rabi,3360.0,Coconut,Kodagu,2011
+Sandy loam,Rabi,3360.0,Coconut,Kodagu,2012
+Sandy loam,Rabi,3605.4,Coconut,Kodagu,2013
+Sandy loam,Rabi,3605.4,Coconut,Kodagu,2014
+Sandy loam,Rabi,3605.4,Coconut,Kodagu,2015
+Sandy loam,Rabi,3512.4,Coconut,Kodagu,2016
+Sandy loam,Rabi,3512.4,Coconut,Kodagu,2017
+Sandy loam,Rabi,3512.4,Coconut,Kodagu,2018
+Sandy loam,Rabi,3296.0,Coconut,Kodagu,2011
+Sandy loam,Rabi,3296.0,Coconut,Kodagu,2012
+Sandy loam,Rabi,3296.0,Coconut,Kodagu,2013
+Sandy loam,Rabi,3550.0,Coconut,Kodagu,2014
+Sandy loam,Rabi,3550.0,Coconut,Kodagu,2015
+Sandy loam,Rabi,3550.0,Coconut,Kodagu,2016
+Sandy loam,Rabi,3654.0,Coconut,Kodagu,2017
+Sandy clay loam,Rabi,3654.0,Coconut,Kodagu,2018
+Sandy clay loam,Rabi,3654.0,Coconut,Kodagu,2004
+Sandy clay loam,Rabi,233.0,Coconut,Kodagu,2005
+Sandy clay loam,Rabi,233.0,Coconut,Kodagu,2006
+Sandy clay loam,Rabi,233.0,Coconut,Mysuru,2007
+Sandy clay loam,Rabi,234.0,Coconut,Mysuru,2008
+Sandy clay loam,Rabi,234.0,Coconut,Mysuru,2009
+Sandy clay loam,Rabi,234.0,Coconut,Mysuru,2010
+Sandy clay loam,Rabi,3105.0,Coconut,Mysuru,2011
+Sandy clay loam,Rabi,3105.0,Coconut,Mysuru,2012
+Sandy clay loam,Rabi,3105.0,Coconut,Mysuru,2013
+Sandy clay loam,Rabi,236.0,Coconut,Mysuru,2014
+Sandy clay loam,Rabi,236.0,Coconut,Mysuru,2015
+Sandy clay loam,Rabi,2903.1,Coconut,Mysuru,2016
+Sandy clay loam,Rabi,2903.1,Coconut,Mysuru,2017
+Sandy clay loam,Rabi,2903.1,Coconut,Mysuru,2018
+Sandy clay loam,Rabi,2996.6,Coconut,Mysuru,2004
+Sandy clay loam,Rabi,2996.6,Coconut,Mysuru,2005
+Sandy clay loam,Rabi,2996.6,Coconut,Mysuru,2012
+Sandy clay loam,Rabi,3522.8,Coconut,Mysuru,2013
+Sandy clay loam,Rabi,3522.8,Coconut,Mysuru,2014
+Sandy clay loam,Rabi,3522.8,Coconut,Mysuru,2015
+Sandy clay loam,Rabi,2903.1,Coconut,Kasaragodu,2017
+Sandy clay loam,Rabi,2903.1,Coconut,Kasaragodu,2018
+Clay loam,Rabi,2996.6,Coconut,Kasaragodu,2004
+Clay loam,Rabi,2996.6,Coconut,Kasaragodu,2005
+Clay loam,Rabi,2996.6,Coconut,Kasaragodu,2006
+Clay loam,Rabi,3522.8,Coconut,Kasaragodu,2007
+Clay loam,Rabi,3522.8,Coconut,Kasaragodu,2008
+Clay loam,Rabi,3522.8,Coconut,Kasaragodu,2009
+Clay loam,Rabi,3729.8,Coconut,Kasaragodu,2010
+Clay loam,Rabi,3729.8,Coconut,Kasaragodu,2011
+Clay loam,Rabi,3729.8,Coconut,Kasaragodu,2012
+Clay loam,Rabi,2746.2,Coconut,Kasaragodu,2013
+Clay loam,Rabi,2746.2,Coconut,Kasaragodu,2014
+Clay loam,Rabi,2746.2,Coconut,Kasaragodu,2015
+Clay loam,Rabi,3360.0,Coconut,Kasaragodu,2016
+Clay loam,Rabi,3360.0,Coconut,Kasaragodu,2017
+Clay loam,Rabi,3360.0,Coconut,Kasaragodu,2018
+Clay loam,Rabi,3605.4,Coconut,Kasaragodu,2019
+Clay loam,Rabi,3605.4,Coconut,Kasaragodu,2004
+Clay loam,Rabi,3605.4,Coconut,Kasaragodu,2013
+Clay loam,Rabi,3512.4,Coconut,Kasaragodu,2014
+Clay loam,Rabi,3512.4,Coconut,Kasaragodu,2015
+Clay loam,Rabi,3512.4,Coconut,Kasaragodu,2016
+Clay loam,Rabi,3296.0,Coconut,Kasaragodu,2017
+Clay loam,Rabi,3296.0,Coconut,Kasaragodu,2018
+Clay loam,Rabi,3296.0,Coconut,Kasaragodu,2004
+Clay loam,Rabi,3550.0,Coconut,Kasaragodu,2005
+Clay loam,Rabi,3550.0,Coconut,Kasaragodu,2006
+Well drained,Rabi,3550.0,Coconut,Kasaragodu,2007
+Well drained,Rabi,3654.0,Coconut,Kasaragodu,2008
+Well drained,Rabi,3654.0,Coconut,Kasaragodu,2009
+Well drained,Rabi,3654.0,Coconut,Kasaragodu,2010
+Well drained,Rabi,233.0,Coconut,Raichur,2011
+Well drained,Rabi,233.0,Coconut,Raichur,2012
+Well drained,Rabi,233.0,Coconut,Raichur,2013
+Well drained,Rabi,234.0,Coconut,Raichur,2014
+Well drained,Rabi,234.0,Coconut,Raichur,2015
+Well drained,Rabi,234.0,Coconut,Raichur,2016
+Well drained,Rabi,3105.0,Coconut,Raichur,2017
+Well drained,Rabi,3105.0,Coconut,Raichur,2018
+Well drained,Rabi,3105.0,Coconut,Raichur,2013
+Well drained,Rabi,236.0,Coconut,Raichur,2014
+Well drained,Rabi,236.0,Coconut,Raichur,2015
+Well drained,Rabi,2903.1,Coconut,Raichur,2016
+Well drained,Rabi,2903.1,Coconut,Raichur,2017
+Well drained,Rabi,2903.1,Coconut,Raichur,2018
+Well drained,Rabi,2996.6,Coconut,Raichur,2004
+Well drained,Rabi,2996.6,Coconut,Raichur,2005
+Well drained,Rabi,2996.6,Coconut,Raichur,2006
+Well drained,Rabi,3522.8,Coconut,Raichur,2007
+Well drained,Rabi,3522.8,Coconut,Raichur,2008
+Sandy loam,Rabi,3522.8,Coconut,Raichur,2009
+Sandy loam,Rabi,2903.1,Coconut,Raichur,2010
+Sandy loam,Rabi,2903.1,Coconut,Raichur,2011
+Sandy loam,Rabi,2903.1,Coconut,Raichur,2012
+Sandy loam,Rabi,2996.6,Coconut,Raichur,2013
+Sandy loam,Rabi,2996.6,Coconut,Raichur,2014
+Sandy loam,Rabi,2996.6,Coconut,Raichur,2015
+Sandy loam,Rabi,3522.8,Coconut,Raichur,2016
+Sandy loam,Rabi,3522.8,Coconut,Gulbarga,2017
+Sandy loam,Rabi,3522.8,Coconut,Gulbarga,2018
+Sandy loam,Rabi,3729.8,Coconut,Gulbarga,2015
+Sandy loam,Rabi,3729.8,Coconut,Gulbarga,2016
+Sandy loam,Rabi,3729.8,Coconut,Gulbarga,2017
+Sandy loam,Rabi,2746.2,Coconut,Gulbarga,2018
+Sandy loam,Rabi,2746.2,Coconut,Gulbarga,2013
+Sandy loam,Rabi,2746.2,Coconut,Gulbarga,2014
+Sandy loam,Rabi,3360.0,Coconut,Gulbarga,2015
+Sandy loam,Rabi,3360.0,Coconut,Gulbarga,2016
+Sandy loam,Rabi,3360.0,Coconut,Gulbarga,2017
+Sandy loam,Rabi,3605.4,Coconut,Gulbarga,2018
+Sandy loam,Rabi,3605.4,Coconut,Gulbarga,2004
+Sandy loam,Rabi,3605.4,Coconut,Gulbarga,2005
+Sandy loam,Rabi,3512.4,Coconut,Gulbarga,2006
+Sandy loam,Rabi,3512.4,Coconut,Gulbarga,2007
+Sandy loam,Rabi,3512.4,Coconut,Gulbarga,2008
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2009
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2010
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2011
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2012
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2013
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2014
+Sandy loam,Rabi,3654.0,Coconut,Gulbarga,2015
+Clay loam,Rabi,3654.0,Coconut,Gulbarga,2016
+Clay loam,Rabi,3654.0,Coconut,Gulbarga,2017
+Clay loam,Rabi,233.0,Coconut,Gulbarga,2016
+Clay loam,Rabi,233.0,Coconut,Gulbarga,2017
+Clay loam,Rabi,233.0,Coconut,Gulbarga,2018
+Clay loam,Rabi,234.0,Coconut,Gulbarga,2013
+Clay loam,Rabi,234.0,Coconut,Gulbarga,2014
+Clay loam,Rabi,234.0,Cocoa,Gulbarga,2015
+Clay loam,Rabi,3105.0,Cocoa,Gulbarga,2016
+Clay loam,Rabi,3105.0,Cocoa,Gulbarga,2017
+Clay loam,Rabi,3105.0,Cocoa,Gulbarga,2018
+Clay loam,Rabi,236.0,Cocoa,Gulbarga,2004
+Clay loam,Rabi,236.0,Cocoa,Gulbarga,2005
+Clay loam,Rabi,2903.1,Coffee,Gulbarga,2006
+Clay loam,Rabi,2903.1,Coffee,Gulbarga,2007
+Clay loam,Rabi,2903.1,Coffee,Madikeri,2008
+Clay loam,Rabi,2996.6,Coffee,Madikeri,2009
+Clay loam,Rabi,2996.6,Coffee,Madikeri,2010
+Clay loam,Rabi,2996.6,Coffee,Madikeri,2011
+Clay loam,Rabi,3522.8,Coffee,Madikeri,2012
+Clay loam,Rabi,3522.8,Coffee,Madikeri,2013
+Clay loam,Rabi,3522.8,Coffee,Madikeri,2014
+Clay loam,Rabi,2903.1,Coffee,Madikeri,2015
+Clay loam,Rabi,2903.1,Coffee,Madikeri,2016
+Clay loam,Rabi,2903.1,Coffee,Madikeri,2017
+Clay loam,Rabi,2996.6,Coffee,Madikeri,2016
+Clay loam,Rabi,2996.6,Coffee,Madikeri,2017
+Clay loam,Rabi,3522.8,Cardamom,Madikeri,2017
+Clay loam,Rabi,3522.8,Cardamom,Madikeri,2018
+Clay loam,Rabi,3522.8,Cardamom,Madikeri,2013
+Clay loam,Rabi,3729.8,Cardamom,Madikeri,2014
+Clay loam,Rabi,3729.8,Cardamom,Madikeri,2015
+Drained loam,Rabi,3729.8,Cardamom,Madikeri,2016
+Drained loam,Rabi,2746.2,Cardamom,Madikeri,2017
+Drained loam,Rabi,2746.2,Cardamom,Madikeri,2018
+Drained loam,Rabi,2746.2,Cardamom,Madikeri,2004
+Drained loam,Rabi,3360.0,Cardamom,Madikeri,2005
+Drained loam,Rabi,3360.0,Cardamom,Madikeri,2006
+Drained loam,Rabi,3360.0,Cardamom,Madikeri,2007
+Drained loam,Rabi,3605.4,Cardamom,Madikeri,2008
+Drained loam,Rabi,3605.4,Cardamom,Madikeri,2009
+Drained loam,Rabi,2903.1,Cardamom,Madikeri,2010
+Drained loam,Rabi,2903.1,Pepper,Madikeri,2011
+Drained loam,Rabi,2903.1,Pepper,Madikeri,2012
+Drained loam,Rabi,2996.6,Pepper,Madikeri,2013
+Drained loam,Rabi,2996.6,Pepper,Madikeri,2014
+Drained loam,Rabi,2996.6,Pepper,Madikeri,2015
+Drained loam,Rabi,3522.8,Pepper,Chikmangaluru,2016
+Drained loam,Rabi,3522.8,Pepper,Chikmangaluru,2017
+Drained loam,Rabi,3729.8,Pepper,Chikmangaluru,2016
+Drained loam,Rabi,2903.1,Pepper,Chikmangaluru,2017
+Drained loam,Rabi,2903.1,Pepper,Chikmangaluru,2018
+Drained loam,Rabi,2903.1,Pepper,Chikmangaluru,2013
+Drained loam,Rabi,2996.6,Pepper,Chikmangaluru,2014
+Drained loam,Rabi,2996.6,Pepper,Chikmangaluru,2015
+Drained loam,Rabi,2996.6,Pepper,Chikmangaluru,2016
+Drained loam,Rabi,3522.8,Arecanut,Chikmangaluru,2017
+Drained loam,Rabi,3522.8,Arecanut,Chikmangaluru,2018
+Drained loam,Rabi,3522.8,Arecanut,Chikmangaluru,2004
+Drained loam,Rabi,3729.8,Arecanut,Chikmangaluru,2005
+Drained loam,Rabi,3729.8,Arecanut,Chikmangaluru,2006
+Drained loam,Rabi,3729.8,Arecanut,Chikmangaluru,2007
+Drained loam,Rabi,2746.2,Arecanut,Chikmangaluru,2008
+Drained loam,Rabi,2746.2,Arecanut,Chikmangaluru,2009
+Drained loam,Rabi,2746.2,Arecanut,Chikmangaluru,2010
+Drained loam,Rabi,3360.0,Arecanut,Chikmangaluru,2011
+Clay loam,Rabi,3360.0,Arecanut,Chikmangaluru,2012
+Clay loam,Rabi,3360.0,Arecanut,Chikmangaluru,2013
+Clay loam,Rabi,3605.4,Arecanut,Chikmangaluru,2014
+Clay loam,Rabi,3605.4,Arecanut,Chikmangaluru,2015
+Clay loam,Rabi,3605.4,Arecanut,Chikmangaluru,2016
+Clay loam,Rabi,3512.4,Ginger,Chikmangaluru,2017
+Clay loam,Rabi,3512.4,Ginger,Chikmangaluru,2004
+Clay loam,Rabi,3296.0,Ginger,Chikmangaluru,2004
+Clay loam,Rabi,3550.0,Ginger,Chikmangaluru,2004
+Clay loam,Rabi,3654.0,Ginger,Chikmangaluru,2004
+Clay loam,Rabi,233.0,Ginger,Chikmangaluru,2004
+Clay loam,Rabi,234.0,Tea,Chikmangaluru,2004
+Clay loam,Rabi,3105.0,Tea,Chikmangaluru,2004
+Clay loam,Rabi,236.0,Tea,Chikmangaluru,2004
+Clay loam,Rabi,2903.1,Tea,Chikmangaluru,2004
+Clay loam,Rabi,2996.6,Tea,Chikmangaluru,2004
+Clay loam,Rabi,2996.6,Tea,Hassan,2004
+Clay loam,Rabi,3522.8,Tea,Hassan,2004
+Clay loam,Rabi,3522.8,Rice,Hassan,2004
+Clay loam,Rabi,3729.8,Rice,Hassan,2004
+Clay loam,Rabi,2746.2,Rice,Hassan,2004
+Clay loam,Rabi,3360.0,Rice,Hassan,2004
+Clay loam,Rabi,3605.4,Rice,Hassan,2004
+Clay loam,Rabi,3512.4,Rice,Hassan,2004
+Drained loam,Rabi,3512.4,Groundnut,Hassan,2004
+Drained loam,Rabi,3296.0,Groundnut,Hassan,2004
+Drained loam,Rabi,3550.0,Groundnut,Hassan,2004
+Drained loam,Rabi,3654.0,Groundnut,Hassan,2004
+Drained loam,Rabi,233.0,Groundnut,Hassan,2004
+Drained loam,Rabi,234.0,Groundnut,Hassan,2004
+Drained loam,Rabi,234.0,Blackgram,Hassan,2004
+Drained loam,Rabi,3105.0,Blackgram,Hassan,2004
+Drained loam,Rabi,236.0,Blackgram,Hassan,2004
+Drained loam,Rabi,2903.1,Blackgram,Hassan,2004
+Drained loam,Rabi,2996.6,Blackgram,Hassan,2004
+Drained loam,Rabi,3522.8,Blackgram,Hassan,2004
+Drained loam,Rabi,3729.8,Cashew,Hassan,2004
+Drained loam,Rabi,2746.2,Cashew,Hassan,2004
+Drained loam,Rabi,2746.2,Cashew,Mangalore,2004
+Drained loam,Rabi,3360.0,Cashew,Mangalore,2004
+Drained loam,Rabi,3605.4,Cashew,Mangalore,2004
+Drained loam,Rabi,3512.4,Cashew,Mangalore,2004
+Drained loam,Rabi,3296.0,Coconut,Mangalore,2004
+Drained loam,Rabi,3550.0,Coconut,Kodagu,2004
+Red,Rabi,3550.0,Coconut,Kodagu,2004
+Red,Rabi,3654.0,Coconut,Kodagu,2004
+Red,Rabi,233.0,Coconut,Kodagu,2004
+Red,Rabi,234.0,Coconut,Kodagu,2004
+Red,Rabi,3105.0,Coconut,Kodagu,2004
+Red,Rabi,3105.0,Ginger,Kasaragodu,2004
+Red,Rabi,236.0,Ginger,Kasaragodu,2004
+Red,Rabi,321.0,Ginger,Kasaragodu,2004
+Red,Rabi,3654.0,Ginger,Kasaragodu,2004
+Red,Rabi,323.0,Ginger,Kasaragodu,2004
+Red,Rabi,324.0,Ginger,Kasaragodu,2004
+Red,Rabi,326.0,Ginger,Kasaragodu,2004
+Red,Rabi,327.0,Ginger,Kasaragodu,2004
+Red,Rabi,328.0,Ginger,Kasaragodu,2004
+Red,Rabi,2903.1,Ginger,Kasaragodu,2004
+Alluvial,Rabi,3522.8,Coconut,Raichur,2004
+Alluvial,Rabi,3729.8,Coconut,Raichur,2004
+Alluvial,Rabi,2746.2,Coconut,Raichur,2013
+Alluvial,Rabi,2746.2,Coconut,Raichur,2014
+Alluvial,Rabi,2746.2,Coconut,Raichur,2015
+Alluvial,Rabi,3360.0,Coconut,Raichur,2016
+Alluvial,Rabi,3360.0,Coconut,Raichur,2017
+Alluvial,Rabi,3360.0,Coconut,Raichur,2018
+Alluvial,Rabi,3605.4,Coconut,Raichur,2004
+Alluvial,Rabi,3605.4,Coconut,Raichur,2005
+Alluvial,Rabi,3605.4,Coconut,Raichur,2006
+Alluvial,Rabi,3512.4,Coconut,Raichur,2007
+Alluvial,Rabi,3512.4,Coconut,Raichur,2008
+Alluvial,Rabi,3512.4,Coconut,Gulbarga,2009
+Alluvial,Rabi,3296.0,Coconut,Gulbarga,2010
+Alluvial,Rabi,3296.0,Coconut,Gulbarga,2011
+Alluvial,Rabi,3296.0,Coconut,Gulbarga,2012
+Alluvial,Rabi,3550.0,Coconut,Gulbarga,2013
+Alluvial,Rabi,3550.0,Coconut,Gulbarga,2014
+Alluvial,Rabi,3550.0,Coconut,Gulbarga,2015
+Alluvial,Rabi,3654.0,Coconut,Gulbarga,2016
+Alluvial,Rabi,3654.0,Coconut,Gulbarga,2017
+Alluvial,Rabi,3654.0,Coconut,Gulbarga,2018
+Alluvial,Rabi,233.0,Coconut,Gulbarga,2004
+Alluvial,Rabi,233.0,Coconut,Gulbarga,2005
+Alluvial,Rabi,233.0,Coconut,Gulbarga,2006
+Alluvial,Rabi,234.0,Coconut,Gulbarga,2007
+Alluvial,Rabi,234.0,Coconut,Gulbarga,2008
+Alluvial,Rabi,234.0,Coconut,Gulbarga,2009
+Alluvial,Rabi,3105.0,Coconut,Gulbarga,2010
+Alluvial,Rabi,3105.0,Coconut,Gulbarga,2011
+Laterite,Rabi,3105.0,Coconut,Gulbarga,2012
+Laterite,Rabi,236.0,Coconut,Gulbarga,2013
+Laterite,Rabi,236.0,Coconut,Gulbarga,2014
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2015
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2016
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2017
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2018
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2004
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2005
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2006
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2007
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2008
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2009
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2010
+Laterite,Rabi,2903.1,Coconut,Gulbarga,2011
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2012
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2013
+Laterite,Rabi,2996.6,Coconut,Gulbarga,2014
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2015
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2016
+Laterite,Rabi,3522.8,Coconut,Gulbarga,2017
+Laterite,Rabi,3729.8,Coconut,Gulbarga,2018
+Laterite,Rabi,3729.8,Coconut,Gulbarga,2004
+Laterite,Rabi,3729.8,Coconut,Gulbarga,2005
+Laterite,Rabi,2746.2,Coconut,Gulbarga,2006
+Laterite,Rabi,2746.2,Coconut,Gulbarga,2007
+Laterite,Rabi,2746.2,Coconut,Gulbarga,2008
+Laterite,Rabi,3360.0,Coconut,Gulbarga,2009
+Laterite,Rabi,3360.0,Coconut,Gulbarga,2010
+Laterite,Rabi,3360.0,Coconut,Gulbarga,2011
+Black,Rabi,3605.4,Coconut,Gulbarga,2012
+Black,Rabi,3605.4,Coconut,Gulbarga,2013
+Black,Rabi,3605.4,Coconut,Gulbarga,2014
+Black,Rabi,3512.4,Coconut,Gulbarga,2015
+Black,Rabi,3512.4,Coconut,Gulbarga,2016
+Black,Rabi,3512.4,Coconut,Gulbarga,2017
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2018
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2004
+Sandy loam,Rabi,3296.0,Coconut,Gulbarga,2005
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2006
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2007
+Sandy loam,Rabi,3550.0,Coconut,Gulbarga,2008
+Sandy loam,Rabi,3654.0,Coconut,Gulbarga,2009
+Sandy loam,Rabi,3654.0,Coconut,Gulbarga,2010
+Sandy loam,Rabi,3654.0,Coconut,Gulbarga,2011
+Sandy loam,Rabi,233.0,Coconut,Gulbarga,2012
+Sandy loam,Rabi,233.0,Coconut,Gulbarga,2013
+Sandy loam,Rabi,233.0,Coconut,Gulbarga,2014
+Sandy loam,Rabi,234.0,Coconut,Gulbarga,2015
+Sandy loam,Rabi,234.0,Coconut,Gulbarga,2016
+Sandy loam,Rabi,234.0,Coconut,Gulbarga,2017
+Sandy loam,Rabi,3105.0,Coconut,Gulbarga,2018
+Sandy loam,Rabi,3105.0,Coconut,Gulbarga,2004
+Sandy loam,Rabi,3105.0,Coconut,Gulbarga,2005
+Sandy loam,Rabi,236.0,Coconut,Gulbarga,2006
+Sandy loam,Rabi,236.0,Coconut,Gulbarga,2007
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2008
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2009
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2010
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2011
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2012
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2013
+Sandy loam,Rabi,3522.8,Coconut,Gulbarga,2014
+Sandy loam,Rabi,3522.8,Coconut,Gulbarga,2015
+Sandy loam,Rabi,3522.8,Coconut,Gulbarga,2016
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2017
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2018
+Sandy loam,Rabi,2903.1,Coconut,Gulbarga,2004
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2005
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2006
+Sandy loam,Rabi,2996.6,Coconut,Gulbarga,2007
+Clay loam,Rabi,3522.8,Coconut,Gulbarga,2008
+Red,Rabi,3522.8,Coconut,Gulbarga,2009
+Red,Rabi,3729.8,Coconut,Gulbarga,2011
+Red,Rabi,3729.8,Coconut,Gulbarga,2012
+Red,Rabi,2746.2,Coconut,Gulbarga,2014
+Red,Rabi,2746.2,Coconut,Gulbarga,2015
+Red,Rabi,3360.0,Coconut,Gulbarga,2017
+Red,Rabi,3360.0,Coconut,Gulbarga,2018
+Red,Rabi,3360.0,Coconut,Gulbarga,2004
+Red,Rabi,3605.4,Coconut,Gulbarga,2005
+Red,Rabi,3605.4,Coconut,Gulbarga,2006
+Red,Rabi,3605.4,Coconut,Gulbarga,2007
+Red,Rabi,3512.4,Coconut,Gulbarga,2008
+Red,Rabi,3512.4,Coconut,Madikeri,2009
+Red,Rabi,3512.4,Coconut,Madikeri,2010
+Red,Rabi,3296.0,Coconut,Madikeri,2011
+Red,Rabi,3296.0,Coconut,Madikeri,2012
+Red,Rabi,3296.0,Coconut,Madikeri,2013
+Red,Rabi,3550.0,Coconut,Madikeri,2014
+Red,Rabi,3550.0,Cocoa,Madikeri,2015
+Red,Rabi,3550.0,Cocoa,Madikeri,2016
+Red,Rabi,3654.0,Cocoa,Madikeri,2017
+Red,Rabi,3654.0,Cocoa,Madikeri,2018
+Red,Rabi,3654.0,Cocoa,Madikeri,2004
+Red,Rabi,233.0,Cocoa,Madikeri,2005
+Red,Rabi,233.0,Coffee,Madikeri,2006
+Red,Rabi,233.0,Coffee,Madikeri,2007
+Red,Rabi,234.0,Coffee,Madikeri,2008
+Red,Rabi,234.0,Coffee,Madikeri,2009
+Red,Rabi,234.0,Coffee,Madikeri,2010
+Red,Rabi,3105.0,Coffee,Madikeri,2011
+Black,Rabi,3105.0,Coffee,Madikeri,2012
+Black,Rabi,3105.0,Coffee,Madikeri,2013
+Black,Rabi,236.0,Coffee,Madikeri,2014
+Black,Rabi,236.0,Coffee,Madikeri,2015
+Black,Rabi,2903.1,Coffee,Madikeri,2016
+Black,Rabi,2903.1,Coffee,Madikeri,2017
+Black,Rabi,2903.1,Coffee,Madikeri,2018
+Black,Rabi,2996.6,Coffee,Madikeri,2004
+Black,Rabi,2996.6,Coffee,Madikeri,2005
+Black,Rabi,2996.6,Cardamom,Madikeri,2006
+Black,Rabi,3522.8,Cardamom,Hassan,2007
+Black,Rabi,3522.8,Cardamom,Hassan,2008
+Black,Rabi,3522.8,Cardamom,Hassan,2009
+Black,Rabi,2903.1,Cardamom,Hassan,2010
+Black,Rabi,2903.1,Cardamom,Hassan,2011
+Black,Rabi,2903.1,Cardamom,Hassan,2012
+Black,Rabi,2996.6,Cardamom,Hassan,2013
+Black,Rabi,2996.6,Cardamom,Hassan,2014
+Black,Rabi,2996.6,Cardamom,Hassan,2015
+Black,Rabi,3522.8,Cardamom,Hassan,2016
+Black,Rabi,3522.8,Cardamom,Hassan,2017
+Black,Rabi,3522.8,Cardamom,Hassan,2018
+Black,Rabi,3729.8,Cardamom,Hassan,2004
+Black,Rabi,3729.8,Cardamom,Hassan,2005
+Black,Rabi,3729.8,Pepper,Hassan,2006
+Black,Rabi,2746.2,Pepper,Hassan,2007
+Black,Rabi,2746.2,Pepper,Hassan,2008
+Black,Rabi,2746.2,Pepper,Hassan,2009
+Black,Rabi,3360.0,Pepper,Hassan,2010
+Black,Rabi,3360.0,Pepper,Hassan,2011
+Black,Rabi,3360.0,Pepper,Hassan,2012
+Gravelly sand,Rabi,3605.4,Pepper,Hassan,2013
+Gravelly sand,Rabi,3605.4,Pepper,Hassan,2014
+Gravelly sand,Rabi,2903.1,Pepper,Hassan,2015
+Gravelly sand,Rabi,2903.1,Pepper,Hassan,2016
+Gravelly sand,Rabi,2903.1,Pepper,Hassan,2017
+Gravelly sand,Rabi,2996.6,Pepper,Hassan,2018
+Gravelly sand,Rabi,2996.6,Pepper,Hassan,2019
+Gravelly sand,Rabi,2996.6,Pepper,Hassan,2004
+Gravelly sand,Rabi,3522.8,Arecanut,Hassan,2005
+Gravelly sand,Rabi,3522.8,Arecanut,Hassan,2006
+Gravelly sand,Rabi,3522.8,Arecanut,Hassan,2007
+Gravelly sand,Rabi,2746.2,Arecanut,Hassan,2008
+Gravelly sand,Rabi,2746.2,Arecanut,Hassan,2009
+Gravelly sand,Rabi,3360.0,Arecanut,Hassan,2010
+Gravelly sand,Rabi,3360.0,Arecanut,Hassan,2011
+Gravelly sand,Rabi,3360.0,Arecanut,Hassan,2012
+Gravelly sand,Rabi,3605.4,Arecanut,Hassan,2013
+Gravelly sand,Rabi,3605.4,Arecanut,Hassan,2014
+Gravelly sand,Rabi,3605.4,Arecanut,Hassan,2015
+Gravelly sand,Rabi,3512.4,Arecanut,Hassan,2016
+Gravelly sand,Rabi,3512.4,Arecanut,Hassan,2017
+Gravelly sand,Rabi,3512.4,Arecanut,Hassan,2018
+Gravelly sand,Rabi,3296.0,Arecanut,Hassan,2012
+Gravelly sand,Rabi,3296.0,Ginger,Hassan,2013
+Gravelly sand,Rabi,3296.0,Ginger,Hassan,2014
+Gravelly sand,Rabi,3550.0,Ginger,Hassan,2015
+Gravelly sand,Rabi,3550.0,Ginger,Hassan,2016
+Gravelly sand,Rabi,3550.0,Ginger,Hassan,2017
+Gravelly sand,Rabi,3654.0,Ginger,Hassan,2018
+Gravelly sand,Rabi,3654.0,Ginger,Hassan,2019
+Gravelly sand,Rabi,3654.0,Ginger,Hassan,2004
+Gravelly sand,Rabi,233.0,Ginger,Hassan,2005
+Gravelly sand,Rabi,233.0,Ginger,Hassan,2006
+Gravelly sand,Rabi,233.0,Ginger,Hassan,2007
+Gravelly sand,Rabi,234.0,Ginger,Hassan,2008
+Gravelly sand,Rabi,234.0,Ginger,Hassan,2009
+Gravelly sand,Rabi,234.0,Ginger,Hassan,2010
+Gravelly sand,Rabi,3105.0,Ginger,Hassan,2011
+Gravelly sand,Rabi,3105.0,Tea,Hassan,2012
+Gravelly sand,Rabi,3105.0,Tea,Hassan,2013
+Loam,Rabi,236.0,Tea,Hassan,2014
+Loam,Rabi,236.0,Tea,Hassan,2015
+Loam,Rabi,2903.1,Tea,Hassan,2016
+Loam,Rabi,2903.1,Tea,Hassan,2017
+Loam,Rabi,2903.1,Tea,Hassan,2018
+Loam,Rabi,2996.6,Tea,Hassan,2011
+Loam,Rabi,2996.6,Tea,Hassan,2012
+Loam,Rabi,2996.6,Tea,Hassan,2013
+Loam,Rabi,3522.8,Tea,Hassan,2014
+Loam,Rabi,3522.8,Tea,Hassan,2015
+Loam,Rabi,3522.8,Tea,Hassan,2016
+Loam,Rabi,2903.1,Rice,Hassan,2004
+Loam,Rabi,2996.6,Rice,Hassan,2005
+Loam,Rabi,2996.6,Rice,Hassan,2006
+Loam,Rabi,2996.6,Rice,Hassan,2007
+Loam,Rabi,3522.8,Rice,Hassan,2008
+Loam,Rabi,3522.8,Rice,Hassan,2009
+Loam,Rabi,3522.8,Rice,Hassan,2010
+Loam,Rabi,3729.8,Rice,Hassan,2011
+Loam,Rabi,3729.8,Rice,Hassan,2012
+Loam,Rabi,3729.8,Rice,Hassan,2013
+Loam,Rabi,2746.2,Rice,Hassan,2014
+Well drained,Rabi,2746.2,Rice,Hassan,2015
+Well drained,Rabi,2746.2,Rice,Hassan,2016
+Well drained,Rabi,3360.0,Rice,Hassan,2017
+Well drained,Rabi,3360.0,Rice,Hassan,2018
+Well drained,Rabi,3360.0,Groundnut,Hassan,2004
+Well drained,Rabi,3605.4,Groundnut,Hassan,2005
+Well drained,Rabi,3605.4,Groundnut,Hassan,2012
+Well drained,Rabi,3605.4,Groundnut,Hassan,2013
+Well drained,Rabi,3512.4,Groundnut,Hassan,2014
+Well drained,Rabi,3512.4,Groundnut,Hassan,2015
+Well drained,Rabi,3512.4,Groundnut,Hassan,2016
+Well drained,Rabi,3296.0,Groundnut,Hassan,2017
+Well drained,Rabi,3296.0,Groundnut,Hassan,2018
+Well drained,Rabi,3296.0,Groundnut,Hassan,2004
+Well drained,Rabi,3550.0,Groundnut,Hassan,2005
+Well drained,Rabi,3550.0,Groundnut,Hassan,2006
+Medium textured clay,Rabi,3550.0,Groundnut,Hassan,2007
+Medium textured clay,Rabi,3654.0,Groundnut,Hassan,2008
+Medium textured clay,Rabi,3654.0,Groundnut,Hassan,2009
+Medium textured clay,Rabi,3654.0,Blackgram,Hassan,2010
+Medium textured clay,Rabi,233.0,Blackgram,Hassan,2011
+Medium textured clay,Rabi,233.0,Blackgram,Hassan,2012
+Medium textured clay,Rabi,233.0,Blackgram,Hassan,2013
+Medium textured clay,Rabi,234.0,Blackgram,Hassan,2014
+Medium textured clay,Rabi,234.0,Blackgram,Hassan,2015
+Medium textured clay,Rabi,234.0,Blackgram,Hassan,2016
+Medium textured clay,Rabi,3105.0,Blackgram,Hassan,2017
+Medium textured clay,Rabi,3105.0,Blackgram,Hassan,2018
+Medium textured clay,Rabi,3105.0,Blackgram,Hassan,2019
+Medium textured clay,Rabi,236.0,Blackgram,Hassan,2004
+Medium textured clay,Rabi,236.0,Blackgram,Hassan,2013
+Medium textured clay,Rabi,2903.1,Blackgram,Hassan,2014
+Medium textured clay,Rabi,2903.1,Blackgram,Hassan,2015
+Medium textured clay,Rabi,2903.1,Blackgram,Hassan,2016
+Medium textured clay,Rabi,2996.6,Cashew,Hassan,2017
+Medium textured clay,Rabi,2996.6,Cashew,Hassan,2018
+Laterite,Rabi,2996.6,Cashew,Hassan,2004
+Laterite,Rabi,3522.8,Cashew,Hassan,2005
+Laterite,Rabi,3522.8,Cashew,Hassan,2006
+Laterite,Rabi,3522.8,Cashew,Hassan,2007
+Laterite,Rabi,2903.1,Cashew,Hassan,2008
+Laterite,Rabi,2903.1,Cashew,Hassan,2009
+Laterite,Rabi,2903.1,Cashew,Mangalore,2010
+Laterite,Rabi,2996.6,Cashew,Mangalore,2011
+Laterite,Rabi,2996.6,Cashew,Mangalore,2012
+Laterite,Rabi,2996.6,Cashew,Mangalore,2013
+Laterite,Rabi,3522.8,Cashew,Mangalore,2014
+Laterite,Rabi,3522.8,Cashew,Mangalore,2015
+Laterite,Rabi,3522.8,Cashew,Mangalore,2016
+Laterite,Rabi,3729.8,Coconut,Mangalore,2017
+Laterite,Rabi,3729.8,Coconut,Mangalore,2018
+Laterite,Rabi,3729.8,Coconut,Mangalore,2013
+Laterite,Rabi,2746.2,Coconut,Mangalore,2014
+Laterite,Rabi,2746.2,Coconut,Mangalore,2015
+Laterite,Rabi,2746.2,Coconut,Mangalore,2016
+Laterite,Rabi,3360.0,Coconut,Mangalore,2017
+Laterite,Rabi,3360.0,Coconut,Mangalore,2018
+Laterite,Rabi,3360.0,Coconut,Mangalore,2004
+Laterite,Rabi,3605.4,Coconut,Mangalore,2005
+Laterite,Rabi,3605.4,Coconut,Kodagu,2006
+Laterite,Rabi,2903.1,Coconut,Kodagu,2007
+Laterite,Rabi,2903.1,Coconut,Kodagu,2008
+Laterite,Rabi,2903.1,Coconut,Kodagu,2009
+Laterite,Rabi,2996.6,Coconut,Kodagu,2010
+Laterite,Rabi,2996.6,Coconut,Kodagu,2011
+Alluvial,Rabi,2996.6,Ginger,Kodagu,2012
+Alluvial,Rabi,3522.8,Ginger,Kodagu,2013
+Alluvial,Rabi,3522.8,Ginger,Kodagu,2014
+Alluvial,Rabi,3522.8,Ginger,Kodagu,2015
+Alluvial,Rabi,3729.8,Ginger,Kodagu,2016
+Alluvial,Rabi,3729.8,Ginger,Kodagu,2017
+Alluvial,Rabi,3729.8,Ginger,Kodagu,2018
+Alluvial,Rabi,2746.2,Ginger,Kodagu,2015
+Alluvial,Rabi,2746.2,Ginger,Kodagu,2016
+Alluvial,Rabi,2746.2,Ginger,Kodagu,2017
+Alluvial,Rabi,3360.0,Ginger,Kodagu,2018
+Alluvial,Rabi,3360.0,Ginger,Kodagu,2013
+Alluvial,Rabi,3360.0,Ginger,Kodagu,2014
+Alluvial,Rabi,3605.4,Ginger,Kodagu,2015
+Alluvial,Rabi,3605.4,Ginger,Kodagu,2016
+Alluvial,Rabi,3605.4,Coconut,Kodagu,2017
+Alluvial,Rabi,3512.4,Coconut,Kodagu,2018
+Alluvial,Rabi,3512.4,Coconut,Kodagu,2004
+Alluvial,Rabi,3512.4,Coconut,Kodagu,2005
+Alluvial,Rabi,3296.0,Coconut,Kodagu,2006
+Alluvial,Rabi,3550.0,Coconut,Kodagu,2007
+Alluvial,Rabi,3550.0,Coconut,Kodagu,2008
+Alluvial,Rabi,3550.0,Coconut,Kodagu,2009
+Alluvial,Rabi,3654.0,Coconut,Kodagu,2010
+Alluvial,Rabi,3654.0,Coconut,Kodagu,2011
+Sandy loam,Rabi,3654.0,Coconut,Mysuru,2012
+Sandy loam,Rabi,233.0,Coconut,Mysuru,2013
+Sandy loam,Rabi,233.0,Coconut,Mysuru,2014
+Sandy loam,Rabi,233.0,Coconut,Mysuru,2015
+Sandy loam,Rabi,234.0,Coconut,Mysuru,2016
+Sandy loam,Rabi,234.0,Coconut,Mysuru,2017
+Sandy loam,Rabi,3105.0,Coconut,Mysuru,2017
+Sandy loam,Rabi,3105.0,Coconut,Mysuru,2018
+Sandy loam,Rabi,3105.0,Coconut,Mysuru,2013
+Sandy loam,Rabi,236.0,Coconut,Mysuru,2014
+Sandy loam,Rabi,236.0,Coconut,Mysuru,2015
+Sandy loam,Rabi,2903.1,Coconut,Mysuru,2016
+Sandy loam,Rabi,2903.1,Coconut,Mysuru,2017
+Sandy loam,Rabi,2903.1,Coconut,Mysuru,2018
+Sandy loam,Rabi,2996.6,Coconut,Mysuru,2004
+Sandy loam,Rabi,2996.6,Coconut,Mysuru,2005
+Sandy loam,Rabi,2996.6,Coconut,Mysuru,2006
+Sandy loam,Rabi,3296.0,Coconut,Mysuru,2007
+Sandy loam,Rabi,3550.0,Coconut,Mysuru,2008
+Sandy loam,Rabi,3550.0,Coconut,Mysuru,2009
+Sandy loam,Rabi,3550.0,Coconut,Mysuru,2010
+Sandy loam,Rabi,3654.0,Coconut,Mysuru,2011
+Sandy loam,Rabi,3654.0,Coconut,Mysuru,2013
+Sandy,Rabi,233.0,Coconut,Mysuru,2014
+Sandy,Rabi,233.0,Coconut,Mysuru,2015
+Sandy,Rabi,233.0,Coconut,Mysuru,2016
+Sandy,Rabi,234.0,Coconut,Mysuru,2017
+Sandy,Rabi,234.0,Coconut,Mysuru,2016
+Sandy,Rabi,3105.0,Coconut,Mysuru,2016
+Sandy,Rabi,3105.0,Coconut,Mysuru,2017
+Sandy,Rabi,3105.0,Coconut,Mysuru,2018
+Sandy,Rabi,236.0,Coconut,Mysuru,2013
+Sandy,Rabi,236.0,Coconut,Mysuru,2014
+Sandy,Rabi,2903.1,Coconut,Mysuru,2015
+Sandy,Rabi,2903.1,Coconut,Mysuru,2016
+Sandy,Rabi,2903.1,Coconut,Mysuru,2017
+Sandy,Rabi,2996.6,Coconut,Mysuru,2018
+Sandy,Rabi,2996.6,Coconut,Mysuru,2004
+Sandy,Rabi,2996.6,Coconut,Mysuru,2005
+Sandy,Rabi,2903.1,Coconut,Mysuru,2006
+Sandy,Rabi,2903.1,Coconut,Mysuru,2007
+Sandy,Rabi,2903.1,Coconut,Mysuru,2008
+Sandy,Rabi,2996.6,Coconut,Mysuru,2009
+Sandy loam,Rabi,2996.6,Coconut,Mysuru,2010
+Sandy loam,Rabi,2996.6,Coconut,Mysuru,2011
+Sandy loam,Rabi,3522.8,Coconut,Mysuru,2012
+Sandy loam,Rabi,3522.8,Coconut,Mysuru,2013
+Sandy loam,Rabi,3522.8,Coconut,Mysuru,2014
+Sandy loam,Rabi,3729.8,Coconut,Mysuru,2015
+Sandy loam,Rabi,3729.8,Coconut,Mysuru,2016
+Sandy loam,Rabi,3729.8,Coconut,Mysuru,2017
+Sandy loam,Rabi,2746.2,Coconut,Mysuru,2017
+Sandy loam,Rabi,2746.2,Coconut,Kasaragodu,2016
+Sandy loam,Rabi,2746.2,Coconut,Kasaragodu,2017
+Sandy loam,Rabi,3360.0,Coconut,Kasaragodu,2018
+Sandy loam,Rabi,3360.0,Coconut,Kasaragodu,2013
+Sandy loam,Rabi,3360.0,Coconut,Kasaragodu,2014
+Sandy loam,Rabi,3605.4,Coconut,Kasaragodu,2015
+Sandy loam,Rabi,3605.4,Coconut,Kasaragodu,2016
+Sandy loam,Rabi,3605.4,Coconut,Kasaragodu,2017
+Sandy loam,Rabi,3512.4,Coconut,Kasaragodu,2018
+Sandy loam,Rabi,3512.4,Coconut,Kasaragodu,2004
+Sandy loam,Rabi,3512.4,Coconut,Kasaragodu,2005
+Sandy loam,Rabi,3296.0,Coconut,Kasaragodu,2006
+Sandy loam,Rabi,3296.0,Coconut,Kasaragodu,2007
+Sandy loam,Rabi,3296.0,Coconut,Kasaragodu,2008
+Sandy loam,Rabi,3550.0,Coconut,Kasaragodu,2009
+Sandy loam,Rabi,3550.0,Coconut,Kasaragodu,2010
+Sandy loam,Rabi,3550.0,Coconut,Kasaragodu,2011
+Sandy loam,Rabi,3654.0,Coconut,Kasaragodu,2012
+Sandy loam,Rabi,3654.0,Coconut,Kasaragodu,2013
+Sandy loam,Rabi,3654.0,Coconut,Kasaragodu,2014
+Sandy loam,Rabi,233.0,Coconut,Kasaragodu,2015
+Sandy loam,Rabi,233.0,Coconut,Kasaragodu,2016
+Sandy loam,Rabi,233.0,Coconut,Kasaragodu,2017
+Sandy loam,Rabi,234.0,Coconut,Kasaragodu,2004
+Sandy loam,Rabi,3105.0,Coconut,Kasaragodu,2004
+Sandy loam,Rabi,236.0,Coconut,Kasaragodu,2004
+Sandy loam,Rabi,236.0,Coconut,Raichur,2004
+Sandy loam,Rabi,2903.1,Coconut,Raichur,2004
+Sandy loam,Rabi,2996.6,Coconut,Raichur,2004
+Sandy loam,Rabi,3522.8,Coconut,Raichur,2004
+Sandy,Rabi,3729.8,Coconut,Raichur,2004
+Sandy,Rabi,2746.2,Coconut,Raichur,2004
+Sandy,Rabi,3360.0,Coconut,Raichur,2004
+Sandy,Rabi,3605.4,Coconut,Raichur,2004
+Sandy,Rabi,3512.4,Coconut,Raichur,2004
+Sandy,Rabi,3296.0,Coconut,Raichur,2004
+Sandy,Rabi,3550.0,Coconut,Raichur,2004
+Sandy,Rabi,3550.0,Coconut,Gulbarga,2004
+Sandy,Rabi,3654.0,Coconut,Gulbarga,2004
+Sandy,Rabi,233.0,Coconut,Gulbarga,2004
+Sandy,Rabi,233.0,Cocoa,Gulbarga,2004
+Sandy,Rabi,2903.1,Cocoa,Gulbarga,2004
+Sandy,Rabi,2996.6,Cocoa,Gulbarga,2004
+Sandy,Rabi,2996.6,Coffee,Gulbarga,2004
+Sandy,Rabi,3522.8,Coffee,Gulbarga,2004
+Sandy,Rabi,3729.8,Coffee,Gulbarga,2004
+Sandy,Rabi,2746.2,Coffee,Gulbarga,2004
+Sandy,Rabi,3360.0,Coffee,Gulbarga,2004
+Sandy,Rabi,3605.4,Coffee,Gulbarga,2004
+Sandy,Rabi,3605.4,Cardamom,Gulbarga,2004
+Sandy,Rabi,3512.4,Cardamom,Gulbarga,2004
+Alluvial,Rabi,3296.0,Cardamom,Gulbarga,2004
+Alluvial,Rabi,3550.0,Cardamom,Gulbarga,2004
+Alluvial,Rabi,3654.0,Cardamom,Madikeri,2004
+Alluvial,Rabi,233.0,Cardamom,Madikeri,2004
+Alluvial,Rabi,233.0,Pepper,Madikeri,2004
+Alluvial,Rabi,234.0,Pepper,Madikeri,2004
+Alluvial,Rabi,3105.0,Pepper,Madikeri,2004
+Alluvial,Rabi,236.0,Pepper,Madikeri,2004
+Alluvial,Rabi,2903.1,Pepper,Madikeri,2004
+Sandy loam,Rabi,2903.1,Pepper,Madikeri,2004
+Sandy loam,Rabi,2996.6,Pepper,Madikeri,2004
+Sandy loam,Rabi,3522.8,Arecanut,Madikeri,2004
+Sandy loam,Rabi,3729.8,Arecanut,Madikeri,2004
+Sandy loam,Rabi,2746.2,Arecanut,Madikeri,2004
+Sandy loam,Rabi,3360.0,Arecanut,Madikeri,2004
+Sandy loam,Rabi,3360.0,Arecanut,Chikmangaluru,2004
+Sandy loam,Rabi,3605.4,Arecanut,Chikmangaluru,2004
+Laterite,Rabi,3605.4,Arecanut,Chikmangaluru,2004
+Laterite,Rabi,3512.4,Ginger,Chikmangaluru,2004
+Laterite,Rabi,3296.0,Ginger,Chikmangaluru,2004
+Laterite,Rabi,3550.0,Ginger,Chikmangaluru,2004
+Laterite,Rabi,3654.0,Ginger,Chikmangaluru,2004
+Laterite,Rabi,233.0,Ginger,Chikmangaluru,2004
+Laterite,Rabi,2903.1,Tea,Chikmangaluru,2004
+Clay loam,Rabi,2996.6,Tea,Chikmangaluru,2013
+Clay loam,Rabi,3522.8,Tea,Chikmangaluru,2014
+Clay loam,Zaid,3522.8,Tea,Chikmangaluru,2015
+Clay loam,Zaid,3522.8,Tea,Chikmangaluru,2016
+Clay loam,Zaid,3729.8,Tea,Chikmangaluru,2017
+Clay loam,Zaid,3729.8,Tea,Chikmangaluru,2018
+Clay loam,Zaid,3729.8,Tea,Chikmangaluru,2004
+Clay loam,Zaid,2746.2,Tea,Chikmangaluru,2005
+Clay loam,Zaid,2746.2,Tea,Chikmangaluru,2006
+Clay loam,Zaid,2746.2,Tea,Chikmangaluru,2007
+Clay loam,Zaid,3360.0,Rice,Chikmangaluru,2008
+Clay loam,Zaid,3360.0,Rice,Chikmangaluru,2009
+Clay loam,Zaid,3360.0,Rice,Chikmangaluru,2010
+Clay loam,Zaid,3605.4,Rice,Chikmangaluru,2011
+Clay loam,Zaid,3605.4,Rice,Chikmangaluru,2012
+Clay loam,Zaid,3605.4,Rice,Chikmangaluru,2013
+Clay loam,Zaid,3512.4,Rice,Chikmangaluru,2014
+Clay loam,Zaid,3512.4,Rice,Chikmangaluru,2015
+Medium textured,Zaid,3512.4,Rice,Chikmangaluru,2016
+Medium textured,Zaid,3296.0,Rice,Chikmangaluru,2017
+Medium textured,Zaid,3296.0,Rice,Chikmangaluru,2018
+Medium textured,Zaid,3296.0,Rice,Chikmangaluru,2004
+Medium textured,Zaid,3550.0,Rice,Chikmangaluru,2005
+Medium textured,Zaid,3550.0,Rice,Chikmangaluru,2006
+Medium textured,Zaid,3550.0,Rice,Chikmangaluru,2007
+Medium textured,Zaid,3654.0,Groundnut,Chikmangaluru,2008
+Medium textured,Zaid,3654.0,Groundnut,Chikmangaluru,2009
+Medium textured,Zaid,3654.0,Groundnut,Chikmangaluru,2010
+Medium textured,Zaid,233.0,Groundnut,Chikmangaluru,2011
+Medium textured,Zaid,233.0,Groundnut,Chikmangaluru,2012
+Medium textured,Zaid,233.0,Groundnut,Chikmangaluru,2013
+Medium textured,Zaid,234.0,Groundnut,Chikmangaluru,2014
+Medium textured,Zaid,234.0,Groundnut,Chikmangaluru,2015
+Medium textured,Zaid,234.0,Groundnut,Chikmangaluru,2016
+Medium textured,Zaid,3105.0,Groundnut,Chikmangaluru,2017
+Medium textured,Zaid,3105.0,Groundnut,Chikmangaluru,2018
+Medium textured,Zaid,3105.0,Groundnut,Chikmangaluru,2004
+Medium textured,Zaid,236.0,Groundnut,Chikmangaluru,2005
+Medium textured,Zaid,236.0,Groundnut,Chikmangaluru,2006
+Alluvial,Zaid,2903.1,Groundnut,Chikmangaluru,2007
+Alluvial,Zaid,2903.1,Blackgram,Chikmangaluru,2008
+Alluvial,Zaid,2903.1,Blackgram,Chikmangaluru,2009
+Alluvial,Zaid,2996.6,Blackgram,Chikmangaluru,2010
+Alluvial,Zaid,2996.6,Blackgram,Chikmangaluru,2011
+Alluvial,Zaid,2996.6,Blackgram,Chikmangaluru,2012
+Alluvial,Zaid,3522.8,Blackgram,Chikmangaluru,2013
+Alluvial,Zaid,3522.8,Blackgram,Chikmangaluru,2014
+Alluvial,Zaid,3522.8,Blackgram,Chikmangaluru,2015
+Alluvial,Zaid,3729.8,Blackgram,Chikmangaluru,2016
+Alluvial,Zaid,3729.8,Blackgram,Chikmangaluru,2017
+Alluvial,Zaid,3729.8,Blackgram,Chikmangaluru,2018
+Alluvial,Zaid,2746.2,Blackgram,Chikmangaluru,2004
+Alluvial,Zaid,2746.2,Blackgram,Chikmangaluru,2005
+Alluvial,Zaid,2746.2,Blackgram,Hassan,2006
+Alluvial,Zaid,3360.0,Blackgram,Hassan,2007
+Alluvial,Zaid,3360.0,Cashew,Hassan,2008
+Alluvial,Zaid,3360.0,Cashew,Hassan,2009
+Alluvial,Zaid,3605.4,Cashew,Hassan,2010
+Alluvial,Zaid,3605.4,Cashew,Hassan,2011
+Alluvial,Zaid,3605.4,Cashew,Hassan,2012
+Alluvial,Zaid,3512.4,Cashew,Hassan,2013
+Alluvial,Zaid,3512.4,Cashew,Hassan,2014
+Alluvial,Zaid,3512.4,Cashew,Hassan,2015
+Alluvial,Zaid,3296.0,Cashew,Hassan,2016
+Alluvial,Zaid,3296.0,Cashew,Hassan,2017
+Alluvial,Zaid,3296.0,Cashew,Hassan,2018
+Alluvial,Zaid,3550.0,Cashew,Hassan,2004
+Alluvial,Zaid,3550.0,Cashew,Hassan,2005
+Alluvial,Zaid,3550.0,Cashew,Hassan,2006
+Alluvial,Zaid,3654.0,Cashew,Hassan,2007
+Alluvial,Zaid,3654.0,Coconut,Hassan,2008
+Alluvial,Zaid,3654.0,Coconut,Hassan,2009
+Alluvial,Zaid,233.0,Coconut,Hassan,2010
+Alluvial,Zaid,233.0,Coconut,Hassan,2011
+Alluvial,Zaid,233.0,Coconut,Hassan,2012
+Alluvial,Zaid,234.0,Coconut,Hassan,2013
+Alluvial,Zaid,234.0,Coconut,Hassan,2014
+Alluvial,Zaid,234.0,Coconut,Hassan,2015
+Alluvial,Zaid,3105.0,Coconut,Hassan,2016
+Alluvial,Zaid,3105.0,Coconut,Hassan,2017
+Alluvial,Zaid,3105.0,Coconut,Hassan,2018
+Alluvial,Zaid,236.0,Coconut,Hassan,2004
+Alluvial,Zaid,2903.1,Coconut,Hassan,2005
+Alluvial,Zaid,2903.1,Coconut,Hassan,2006
+Alluvial,Zaid,2903.1,Coconut,Hassan,2007
+Alluvial,Zaid,2996.6,Coconut,Hassan,2008
+Alluvial,Zaid,2996.6,Ginger,Hassan,2009
+Alluvial,Zaid,2996.6,Ginger,Hassan,2010
+Alluvial,Zaid,3522.8,Ginger,Hassan,2011
+Sandy loam,Zaid,3522.8,Ginger,Hassan,2012
+Sandy loam,Zaid,3522.8,Ginger,Hassan,2013
+Sandy loam,Zaid,3729.8,Ginger,Hassan,2014
+Sandy loam,Zaid,3729.8,Ginger,Hassan,2015
+Sandy loam,Zaid,3729.8,Ginger,Hassan,2016
+Sandy loam,Zaid,2746.2,Ginger,Hassan,2017
+Sandy loam,Zaid,2746.2,Ginger,Hassan,2018
+Sandy loam,Zaid,2746.2,Ginger,Hassan,2004
+Sandy loam,Zaid,3360.0,Ginger,Hassan,2005
+Sandy loam,Zaid,3360.0,Ginger,Hassan,2006
+Sandy loam,Zaid,3360.0,Ginger,Hassan,2007
+Sandy loam,Zaid,3605.4,Ginger,Hassan,2008
+Sandy loam,Zaid,3605.4,Coconut,Hassan,2009
+Sandy loam,Zaid,3605.4,Coconut,Hassan,2010
+Sandy loam,Zaid,3512.4,Coconut,Hassan,2011
+Sandy loam,Zaid,3512.4,Coconut,Hassan,2012
+Sandy loam,Zaid,3512.4,Coconut,Hassan,2013
+Sandy loam,Zaid,3296.0,Coconut,Hassan,2014
+Sandy loam,Zaid,3296.0,Coconut,Hassan,2015
+Sandy loam,Zaid,3296.0,Coconut,Hassan,2016
+Sandy loam,Zaid,3550.0,Coconut,Hassan,2017
+Sandy loam,Zaid,3550.0,Coconut,Hassan,2018
+Sandy loam,Zaid,3550.0,Coconut,Hassan,2004
+Sandy loam,Zaid,3654.0,Coconut,Hassan,2005
+Sandy loam,Zaid,3654.0,Coconut,Hassan,2006
+Sandy loam,Zaid,3654.0,Coconut,Hassan,2007
+Sandy loam,Zaid,233.0,Coconut,Hassan,2008
+Sandy loam,Zaid,233.0,Coconut,Hassan,2009
+Sandy loam,Zaid,233.0,Coconut,Hassan,2010
+Sandy loam,Zaid,234.0,Coconut,Hassan,2011
+Sandy loam,Zaid,234.0,Coconut,Hassan,2012
+Sandy loam,Zaid,234.0,Coconut,Hassan,2013
+Sandy loam,Zaid,3105.0,Coconut,Hassan,2014
+Sandy loam,Zaid,3105.0,Coconut,Hassan,2015
+Sandy loam,Zaid,3105.0,Coconut,Hassan,2016
+Sandy loam,Zaid,236.0,Coconut,Hassan,2017
+Sandy loam,Zaid,236.0,Coconut,Hassan,2018
+Sandy loam,Zaid,321.0,Coconut,Hassan,2004
+Sandy loam,Zaid,323.0,Coconut,Hassan,2006
+Sandy loam,Zaid,324.0,Coconut,Hassan,2007
+Sandy loam,Zaid,3105.0,Coconut,Hassan,2008
+Sandy loam,Zaid,326.0,Coconut,Hassan,2009
+Sandy loam,Zaid,327.0,Coconut,Hassan,2010
+Sandy loam,Zaid,328.0,Coconut,Hassan,2011
+Sandy loam,Zaid,2903.1,Coconut,Hassan,2012
+Sandy loam,Zaid,2903.1,Coconut,Hassan,2013
+Sandy loam,Zaid,2903.1,Coconut,Hassan,2014
+Sandy loam,Zaid,2996.6,Coconut,Hassan,2015
+Sandy loam,Zaid,2996.6,Coconut,Hassan,2016
+Sandy,Zaid,2996.6,Coconut,Hassan,2017
+Sandy,Zaid,3522.8,Coconut,Hassan,2018
+Sandy,Zaid,3522.8,Coconut,Hassan,2004
+Sandy,Zaid,3522.8,Coconut,Hassan,2005
+Sandy,Zaid,3729.8,Coconut,Hassan,2006
+Sandy,Zaid,3729.8,Coconut,Hassan,2007
+Sandy,Zaid,3729.8,Coconut,Hassan,2008
+Sandy,Zaid,2746.2,Coconut,Hassan,2009
+Sandy,Zaid,2746.2,Coconut,Hassan,2010
+Sandy,Zaid,2746.2,Coconut,Hassan,2011
+Sandy,Zaid,3360.0,Coconut,Hassan,2012
+Sandy,Zaid,3360.0,Coconut,Hassan,2013
+Sandy,Zaid,3360.0,Coconut,Hassan,2014
+Sandy,Zaid,3605.4,Coconut,Hassan,2015
+Sandy,Zaid,3605.4,Coconut,Hassan,2016
+Sandy,Zaid,3605.4,Coconut,Hassan,2017
+Sandy,Zaid,3512.4,Coconut,Hassan,2018
+Sandy,Zaid,3512.4,Coconut,Hassan,2004
+Sandy,Zaid,3512.4,Coconut,Hassan,2005
+Sandy,Zaid,3296.0,Coconut,Mangalore,2006
+Sandy,Zaid,3296.0,Coconut,Mangalore,2007
+Sandy,Zaid,3296.0,Coconut,Mangalore,2008
+Sandy,Zaid,3550.0,Coconut,Mangalore,2009
+Sandy,Zaid,3550.0,Coconut,Mangalore,2010
+Sandy,Zaid,3550.0,Coconut,Mangalore,2011
+Sandy,Zaid,3654.0,Coconut,Mangalore,2012
+Sandy,Zaid,3654.0,Coconut,Mangalore,2013
+Sandy,Zaid,3654.0,Coconut,Mangalore,2014
+Sandy,Zaid,233.0,Coconut,Mangalore,2015
+Sandy,Zaid,233.0,Coconut,Mangalore,2016
+Sandy,Zaid,233.0,Coconut,Mangalore,2017
+Sandy,Zaid,234.0,Coconut,Mangalore,2018
+Clay,Zaid,234.0,Coconut,Mangalore,2019
+Clay,Zaid,234.0,Coconut,Mangalore,2004
+Clay,Zaid,3105.0,Coconut,Mangalore,2005
+Clay,Zaid,3105.0,Coconut,Mangalore,2006
+Clay,Zaid,3105.0,Coconut,Mangalore,2007
+Clay,Zaid,236.0,Coconut,Mangalore,2008
+Clay,Zaid,236.0,Coconut,Mangalore,2009
+Clay,Zaid,2903.1,Coconut,Mangalore,2010
+Clay,Zaid,2903.1,Coconut,Mangalore,2011
+Clay,Zaid,2903.1,Coconut,Mangalore,2012
+Clay,Zaid,2996.6,Coconut,Mangalore,2013
+Clay,Zaid,2996.6,Coconut,Mangalore,2014
+Clay,Zaid,2996.6,Coconut,Mangalore,2015
+Clay,Zaid,3522.8,Coconut,Mangalore,2016
+Clay,Zaid,3522.8,Coconut,Mangalore,2017
+Clay,Zaid,3522.8,Coconut,Mangalore,2018
+Clay,Zaid,2903.1,Coconut,Mangalore,2013
+Clay,Zaid,2903.1,Coconut,Mangalore,2014
+Clay,Zaid,2996.6,Coconut,Mangalore,2016
+Clay,Zaid,2996.6,Coconut,Mangalore,2017
+Clay,Zaid,3522.8,Coconut,Mangalore,2019
+Clay,Zaid,3522.8,Coconut,Mangalore,2004
+Clay,Zaid,3729.8,Coconut,Mangalore,2005
+Clay,Zaid,3729.8,Coconut,Mangalore,2006
+Clay,Zaid,3729.8,Coconut,Mangalore,2007
+Clay,Zaid,2746.2,Coconut,Mangalore,2008
+Clay,Zaid,2746.2,Coconut,Mangalore,2009
+Loam,Zaid,2746.2,Coconut,Mangalore,2010
+Loam,Zaid,3360.0,Coconut,Mangalore,2011
+Loam,Zaid,3360.0,Coconut,Mangalore,2012
+Loam,Zaid,3360.0,Coconut,Mangalore,2013
+Loam,Zaid,3605.4,Coconut,Mangalore,2014
+Loam,Zaid,3605.4,Coconut,Mangalore,2015
+Loam,Zaid,3605.4,Coconut,Mangalore,2016
+Loam,Zaid,3512.4,Coconut,Mangalore,2017
+Loam,Zaid,3512.4,Coconut,Mangalore,2018
+Loam,Zaid,3512.4,Coconut,Mangalore,2011
+Loam,Zaid,3296.0,Coconut,Mangalore,2012
+Loam,Zaid,3296.0,Coconut,Mangalore,2013
+Loam,Zaid,3296.0,Coconut,Mangalore,2014
+Loam,Zaid,3550.0,Coconut,Mangalore,2015
+Loam,Zaid,3550.0,Coconut,Mangalore,2016
+Loam,Zaid,3550.0,Coconut,Mangalore,2017
+Loam,Zaid,3654.0,Coconut,Mangalore,2018
+Loam,Zaid,3654.0,Coconut,Mangalore,2004
+Loam,Zaid,3654.0,Coconut,Mangalore,2005
+Loam,Zaid,233.0,Coconut,Mangalore,2006
+Loam,Zaid,233.0,Coconut,Mangalore,2007
+Loam,Zaid,233.0,Coconut,Mangalore,2008
+Loam,Zaid,234.0,Coconut,Mangalore,2009
+Loam,Zaid,234.0,Coconut,Mangalore,2010
+Loam,Zaid,234.0,Coconut,Mangalore,2011
+Loam,Zaid,3105.0,Coconut,Mangalore,2012
+Loam,Zaid,3105.0,Coconut,Mangalore,2013
+Loam,Zaid,3105.0,Coconut,Mangalore,2014
+Loam,Zaid,236.0,Coconut,Mangalore,2015
+Loam,Zaid,236.0,Coconut,Mangalore,2016
+Loam,Zaid,2903.1,Coconut,Mangalore,2017
+Loam,Zaid,2903.1,Cocoa,Mangalore,2018
+Loam,Zaid,2903.1,Cocoa,Mangalore,2004
+Loam,Zaid,2996.6,Cocoa,Mangalore,2005
+Loam,Zaid,2996.6,Cocoa,Mangalore,2012
+Loam,Zaid,2996.6,Cocoa,Mangalore,2013
+Loam,Zaid,3522.8,Cocoa,Mangalore,2014
+Loam,Zaid,3522.8,Coffee,Mangalore,2015
+Sandy loam,Zaid,3522.8,Coffee,Mangalore,2016
+Sandy loam,Zaid,2903.1,Coffee,Mangalore,2017
+Sandy loam,Zaid,2903.1,Coffee,Kodagu,2018
+Sandy loam,Zaid,2903.1,Coffee,Kodagu,2004
+Sandy loam,Zaid,2996.6,Coffee,Kodagu,2005
+Sandy loam,Zaid,2996.6,Coffee,Kodagu,2006
+Sandy loam,Zaid,2996.6,Coffee,Kodagu,2007
+Sandy loam,Zaid,3522.8,Coffee,Kodagu,2008
+Sandy loam,Zaid,3522.8,Coffee,Kodagu,2009
+Sandy loam,Zaid,3522.8,Coffee,Kodagu,2010
+Sandy loam,Zaid,3729.8,Coffee,Kodagu,2011
+Sandy loam,Zaid,3729.8,Coffee,Kodagu,2012
+Sandy loam,Zaid,3729.8,Coffee,Kodagu,2013
+Sandy loam,Zaid,2746.2,Coffee,Kodagu,2014
+Sandy loam,Zaid,2746.2,Cardamom,Kodagu,2015
+Sandy loam,Zaid,2746.2,Cardamom,Kodagu,2016
+Sandy loam,Zaid,3360.0,Cardamom,Kodagu,2017
+Sandy loam,Zaid,3360.0,Cardamom,Kodagu,2018
+Sandy loam,Zaid,3360.0,Cardamom,Kodagu,2019
+Sandy loam,Zaid,3605.4,Cardamom,Kodagu,2004
+Sandy loam,Zaid,3605.4,Cardamom,Kodagu,2013
+Sandy loam,Zaid,3605.4,Cardamom,Kodagu,2014
+Sandy loam,Zaid,3512.4,Cardamom,Mysuru,2015
+Sandy loam,Zaid,3512.4,Cardamom,Mysuru,2016
+Sandy loam,Zaid,3512.4,Cardamom,Mysuru,2017
+Sandy loam,Zaid,3296.0,Cardamom,Mysuru,2018
+Sandy loam,Zaid,3296.0,Cardamom,Mysuru,2004
+Sandy loam,Zaid,3296.0,Cardamom,Mysuru,2005
+Sandy loam,Zaid,3550.0,Cardamom,Mysuru,2006
+Sandy loam,Zaid,3550.0,Pepper,Mysuru,2007
+Sandy loam,Zaid,3550.0,Pepper,Mysuru,2008
+Alluvial,Zaid,3654.0,Pepper,Mysuru,2009
+Alluvial,Zaid,3654.0,Pepper,Mysuru,2010
+Alluvial,Zaid,3654.0,Pepper,Mysuru,2011
+Alluvial,Zaid,233.0,Pepper,Mysuru,2012
+Alluvial,Zaid,233.0,Pepper,Mysuru,2013
+Alluvial,Zaid,233.0,Pepper,Mysuru,2014
+Alluvial,Zaid,234.0,Pepper,Mysuru,2015
+Alluvial,Zaid,234.0,Pepper,Mysuru,2016
+Alluvial,Zaid,234.0,Pepper,Mysuru,2017
+Alluvial,Zaid,3105.0,Pepper,Mysuru,2018
+Alluvial,Zaid,3105.0,Pepper,Kasaragodu,2013
+Alluvial,Zaid,3105.0,Pepper,Kasaragodu,2014
+Alluvial,Zaid,236.0,Pepper,Kasaragodu,2015
+Alluvial,Zaid,236.0,Arecanut,Kasaragodu,2016
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2017
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2018
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2004
+Alluvial,Zaid,2996.6,Arecanut,Kasaragodu,2005
+Alluvial,Zaid,2996.6,Arecanut,Kasaragodu,2006
+Alluvial,Zaid,2996.6,Arecanut,Kasaragodu,2007
+Alluvial,Zaid,3522.8,Arecanut,Kasaragodu,2008
+Alluvial,Zaid,3522.8,Arecanut,Kasaragodu,2009
+Alluvial,Zaid,3522.8,Arecanut,Kasaragodu,2010
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2011
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2012
+Alluvial,Zaid,2903.1,Arecanut,Kasaragodu,2013
+Alluvial,Zaid,2996.6,Arecanut,Kasaragodu,2014
+Alluvial,Zaid,2996.6,Arecanut,Kasaragodu,2015
+Alluvial,Zaid,2996.6,Ginger,Kasaragodu,2016
+Alluvial,Zaid,3522.8,Ginger,Kasaragodu,2017
+Black,Zaid,3522.8,Ginger,Kasaragodu,2018
+Black,Zaid,3522.8,Ginger,Kasaragodu,2015
+Black,Zaid,3729.8,Ginger,Kasaragodu,2016
+Black,Zaid,3729.8,Ginger,Kasaragodu,2017
+Black,Zaid,3729.8,Ginger,Kasaragodu,2018
+Black,Zaid,2746.2,Ginger,Kasaragodu,2013
+Black,Zaid,2746.2,Ginger,Kasaragodu,2014
+Black,Zaid,2746.2,Ginger,Kasaragodu,2015
+Black,Zaid,3360.0,Ginger,Kasaragodu,2016
+Black,Zaid,3360.0,Ginger,Kasaragodu,2017
+Black,Zaid,3360.0,Ginger,Kasaragodu,2018
+Black,Zaid,3605.4,Ginger,Kasaragodu,2004
+Black,Zaid,3605.4,Ginger,Raichur,2005
+Black,Zaid,2903.1,Tea,Raichur,2006
+Black,Zaid,2903.1,Tea,Raichur,2007
+Black,Zaid,2903.1,Tea,Raichur,2008
+Black,Zaid,2996.6,Tea,Raichur,2009
+Black,Zaid,2996.6,Tea,Raichur,2010
+Black,Zaid,2996.6,Tea,Raichur,2011
+Black,Zaid,3522.8,Tea,Raichur,2012
+Black,Zaid,3522.8,Tea,Raichur,2013
+Black,Zaid,3522.8,Tea,Raichur,2014
+Black,Zaid,3729.8,Tea,Raichur,2015
+Black,Zaid,2903.1,Tea,Raichur,2016
+Black,Zaid,2903.1,Tea,Raichur,2017
+Black,Zaid,2996.6,Tea,Raichur,2017
+Black,Zaid,2996.6,Tea,Raichur,2018
+Black,Zaid,2996.6,Rice,Raichur,2013
+Black,Zaid,3522.8,Rice,Raichur,2014
+Black,Zaid,3522.8,Rice,Raichur,2015
+Black,Zaid,3522.8,Rice,Raichur,2016
+Black,Zaid,3729.8,Rice,Raichur,2017
+Black,Zaid,3729.8,Rice,Raichur,2018
+Black,Zaid,3729.8,Rice,Raichur,2004
+Black,Zaid,2746.2,Rice,Raichur,2005
+Black,Zaid,2746.2,Rice,Raichur,2006
+Black,Zaid,2746.2,Rice,Raichur,2007
+Black,Zaid,3360.0,Rice,Raichur,2008

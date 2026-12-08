@@ -1,0 +1,41 @@
+TABPFN REPEATED-PREDICTION SPEED UPDATE
+======================================
+
+Why predictions were slow
+--------------------------
+The previous saved TabPFN fit used the default low_memory mode. In this mode,
+training data can be preprocessed again during each predict/predict_proba call.
+
+What changed
+------------
+The final model builder now uses fit_mode="fit_preprocessors". TabPFN prepares
+and caches the training-data preprocessing once during model fitting, then
+reuses it when the website predicts new field inputs. This is a compromise for
+a CPU laptop: it uses more memory than low_memory, but avoids the larger
+transformer KV cache required by fit_with_cache.
+
+One-time action required
+------------------------
+After extracting this update over the current project folder, with .venv active,
+run:
+
+  py build_tabpfn_app_model.py
+
+This rebuilds and overwrites tabpfn_app_model.tabpfn_fit with the cached
+preprocessing configuration. The one-time rebuild can take a while. It uses
+the same training data, features, target labels and TabPFN model, and does not
+change the earlier holdout comparison metrics. It is intended to improve
+repeated inference latency, not to improve accuracy.
+
+Then restart the site:
+
+  py -m streamlit run app.py
+
+The app already caches exact repeat input predictions, so submitting identical
+soil, season and rainfall values again should reuse the cached scores. Changing
+only water availability does not need another model prediction.
+
+If first-time predictions for completely new soil/season/rainfall combinations
+remain slow, CPU inference is still a hardware limitation. A fast Random Forest
+option could be added for live demonstrations, while TabPFN remains available
+as the higher-scoring research model.

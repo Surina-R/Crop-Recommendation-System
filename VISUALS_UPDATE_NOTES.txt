@@ -1,0 +1,47 @@
+VISUAL UPDATE: FARM AND CROP PHOTOGRAPHY
+========================================
+
+This update uses the actual Streamlit layout as its starting point. It is not a
+static mockup.
+
+WHAT CHANGED
+------------
+1. Replaced the narrow crop-strip hero image with a wide local farm photograph
+   sized to sit beside the project introduction. This removes the large empty
+   area visible in the earlier screenshot.
+2. Added a compact row of four crop-photo tiles (Rice, Coconut, Coffee and Tea)
+   beneath the hero section.
+3. The recommended crop and alternative crop results continue to display local
+   crop photographs when available. Crops without a matching photo use a neutral
+   representative field image.
+4. Kept the four-input form and existing prediction/result logic unchanged.
+5. Added a Streamlit light-theme configuration and light form-control styling so
+   select boxes and number inputs appear white instead of near-black.
+6. All photographs are stored locally in assets/crops. No image needs to be
+   downloaded from the internet when a user opens the application.
+
+INSTALLATION
+------------
+1. Stop Streamlit with Ctrl+C.
+2. Extract this ZIP over the existing project folder and replace project files.
+3. Keep the local .venv folder and the locally generated
+   tabpfn_app_model.tabpfn_fit and tabpfn_app_model_status.json files.
+4. Do NOT run build_tabpfn_app_model.py again for this visual update.
+5. Start the app with: py -m streamlit run app.py
+
+PERFORMANCE
+-----------
+The local photos are loaded from disk and do not call TabPFN. Model loading is
+cached as a Streamlit resource, and the prediction scores are cached by the
+soil, season, rainfall and saved-model signature. Changing only water
+availability reuses the model scores and updates only the separate reference
+screen. A first prediction for a new set of soil/season/rainfall inputs may
+still take longer on CPU.
+
+RESEARCH LIMITATIONS
+--------------------
+TabPFN's reported holdout accuracy is 64.09%, with Macro F1 of 0.506 and
+Weighted F1 of 0.618, compared with Random Forest accuracy of 40.54%. These are
+results on one held-out split for historical crop-label prediction from soil,
+season and rainfall. Water availability is screened separately because the
+training observations do not contain a validated water-availability feature.

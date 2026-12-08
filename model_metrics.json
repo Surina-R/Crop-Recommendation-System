@@ -1,0 +1,21 @@
+{
+  "model": "Random Forest",
+  "features": [
+    "Soil_Type",
+    "Season",
+    "Rainfall_mm"
+  ],
+  "target": "Crop",
+  "rows_total": 2587,
+  "train_rows": 2069,
+  "test_rows": 518,
+  "accuracy": 0.40540540540540543,
+  "macro_precision": 0.3230048610453676,
+  "macro_recall": 0.4044094140742543,
+  "balanced_accuracy": 0.4044094140742543,
+  "macro_f1": 0.3389495072654888,
+  "weighted_f1": 0.43344662056795613,
+  "random_state": 42,
+  "test_size": 0.2,
+  "important_caveat": "These are holdout metrics for historical crop-label prediction using soil, season and rainfall only. They are not validated four-input crop suitability or real-world yield metrics."
+}

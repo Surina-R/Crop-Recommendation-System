@@ -1,0 +1,13 @@
+{
+  "model": "TabPFNClassifier",
+  "trained_rows": 2587,
+  "class_count": 13,
+  "features": [
+    "Soil_Type",
+    "Season",
+    "Rainfall_mm"
+  ],
+  "training_target": "historical Crop label",
+  "sample_reload_check_prediction": "Arecanut",
+  "caveat": "The model predicts historical crop labels from soil, season, and rainfall. It is not an independently validated four-input crop-suitability model."
+}

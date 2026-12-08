@@ -1,0 +1,17 @@
+TABPFN STREAMLIT INTEGRATION
+============================
+
+Code is prepared to load a saved TabPFN fit. The fit itself is not bundled
+because it must be created on the user's computer after local TabPFN setup.
+
+Next commands from the project folder (with .venv active):
+  py -m pip install -r requirements-tabpfn.txt
+  py build_tabpfn_app_model.py
+  py -m streamlit run app.py
+
+The app prefers tabpfn_app_model.tabpfn_fit when present. Otherwise it uses
+the existing Random Forest model as a fallback.
+
+The classifier is trained on Soil_Type, Season and Rainfall_mm only. Water
+availability remains a separate heuristic screen due to the absence of
+validated water-availability labels in the observations dataset.

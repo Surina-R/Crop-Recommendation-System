@@ -1,0 +1,27 @@
+PROJECT VERIFICATION STATUS — UPDATED
+======================================
+Completed and checked in the preparation environment:
+- Random Forest model retrained from train_model.py; metrics reproduced.
+- Offline recommendation-logic tests passed for Low/Medium/High water inputs.
+- Recommendation logic returns 13 crop labels and applies water screening only
+  to four exact crop-reference matches.
+- Streamlit application was reported by the user as launching and displaying
+  recommendations on their Windows laptop.
+- DOCX research paper updated with the user-reported TabPFN metrics and rendered
+  to five pages for visual inspection.
+- Project ZIP archive integrity will be checked after packaging.
+
+Completed on the user's Windows laptop (based on supplied console output):
+- TabPFN v3.5 weights downloaded after licence acceptance.
+- TabPFN + ManyClassClassifier comparison completed on the same 2,069/518 split.
+- TabPFN metrics: accuracy 64.09%, macro F1 0.505634, weighted F1 0.617869.
+- The user's console output reported successful saves of tabpfn_metrics.json,
+  tabpfn_classification_report.txt and model_comparison.csv.
+
+Not yet completed:
+- Persisting the fitted TabPFN estimator to a deployable model file.
+- Connecting TabPFN to the Streamlit app (the app currently uses Random Forest).
+- Independent spatial/temporal validation and agronomic validation of suitability.
+
+Caveat: the supplied training observations do not provide a validated water-
+availability target. Neither classifier is trained on water availability.

@@ -1,0 +1,20 @@
+CROP RECOMMENDATION DATASET CLEANING AUDIT
+==========================================
+
+Original data_season.csv rows: 3158
+Rows with missing soil type removed: 58
+Rows after removing missing soil and exact duplicates: 2587
+Unique crop labels before mapping: 13
+Crop labels after standardization: 13
+Unique soil labels after trimming: 25
+Season labels: ['Kharif', 'Rabi', 'Zaid']
+
+Important limitations:
+- The source dataset has no direct water-availability feature.
+- Irrigation contains methods (e.g., drip/basin/spray), not water quantity/availability.
+- Temperature includes implausible values up to 222; it is excluded from this project feature set.
+- Rainfall ranges from 233 to 3729.8 mm; confirm its time period and units before interpreting it.
+- Crop labels are historical crop observations, not independently verified suitability labels for every possible input combination.
+- The cleaned observations support exploratory modelling with soil, season and rainfall only; they do not yet support a validated four-input model.
+- cleaned_crop_reference.csv contains 105 crop profiles, including water requirement ranges and water-source type, but not a row-wise water-availability label or a direct season/rainfall label for each observation.
+- Do not report model accuracy as real-world recommendation accuracy without independent, validated labels.

@@ -1,0 +1,10 @@
+Frontend polish update
+
+- Added crop-specific images for all 13 crop classes. Arecanut uses a close-up of arecanut bunches.
+- Combined each crop photo and its text in a single HTML card to avoid separated/interrupted image blocks.
+- Removed the View complete crop ranking expander.
+- Removed the requested About this prototype footer.
+- Strengthened the Crop Recommendation System title weight.
+- Model features remain Soil_Type, Season, Rainfall_mm. The soil input is intentionally retained because the saved TabPFN model was trained with it.
+
+No model retraining is required for these frontend-only changes.

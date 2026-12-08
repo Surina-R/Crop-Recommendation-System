@@ -1,0 +1,34 @@
+FRONTEND GUIDE
+==============
+
+The Streamlit interface uses a restrained sage and forest-green palette with:
+- A compact crop recommendation heading and short description
+- A grouped four-input form
+- A highlighted top predicted crop
+- Three compact alternative-crop cards
+- Expanders for the full ranking, water-reference check and model metrics
+
+The page does not display course, semester, or PBL labels.
+
+To run from Windows PowerShell in this project folder:
+  .\.venv\Scripts\Activate.ps1
+  py -m streamlit run app.py
+
+Keep the existing .venv folder and the locally generated file:
+  tabpfn_app_model.tabpfn_fit
+
+Do not run build_tabpfn_app_model.py again for a frontend-only update.
+
+Performance:
+- The saved TabPFN model is loaded once by Streamlit's resource cache.
+- Prediction results are cached on disk by model version and field inputs.
+- Changing only water availability reuses the cached model scores and updates
+  the separate reference-table screen without repeating TabPFN inference.
+- The first prediction for a new soil/season/rainfall combination can still take
+  longer on a CPU. The app now uses device='auto' so a supported GPU can be used.
+
+Scientific note:
+TabPFN/Random Forest predicts historical crop labels using soil type, season and
+rainfall. Water availability is screened separately using matching entries in
+the crop-reference file. It is not a supervised model input; the water screen is
+heuristic and has not been agronomically validated.

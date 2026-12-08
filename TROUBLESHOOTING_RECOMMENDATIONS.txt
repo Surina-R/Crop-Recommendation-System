@@ -1,0 +1,24 @@
+Version 7 recommendation-inference fix
+======================================
+
+This update fixes a categorical-schema mismatch during TabPFN app inference.
+The TabPFN training data uses the complete category vocabularies from the
+cleaned dataset. The app now supplies those same vocabularies for the user's
+one-row prediction input instead of creating one-value categorical vocabularies.
+
+The app also shows a spinner during prediction and expands the full technical
+exception if recommendation calculation fails.
+
+No model retraining is required for this code update.
+
+IMPORTANT WHEN UPDATING:
+- Replace app.py and recommendation_logic.py with the Version 7 copies.
+- Keep your .venv folder.
+- Keep your locally generated tabpfn_app_model.tabpfn_fit file.
+- Keep tabpfn_app_model_status.json if the builder created it.
+
+Then restart Streamlit:
+  py -m streamlit run app.py
+
+Click Recommend crops. If it still fails, expand "Technical details for
+troubleshooting" and share the displayed error text (never share an API key).

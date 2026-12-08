@@ -1,0 +1,21 @@
+{
+  "model": "TabPFN + ManyClassClassifier",
+  "features": [
+    "Soil_Type",
+    "Season",
+    "Rainfall_mm"
+  ],
+  "target": "Crop",
+  "rows_total": 2587,
+  "train_rows": 2069,
+  "test_rows": 518,
+  "class_count": 13,
+  "accuracy": 0.640927,
+  "macro_f1": 0.505634,
+  "weighted_f1": 0.617869,
+  "random_state": 42,
+  "test_size": 0.2,
+  "execution_environment": "User's Windows laptop; CPU inference",
+  "status": "Successfully completed; values transcribed from the user's console output.",
+  "caveat": "Holdout metrics measure historical crop-label prediction from soil, season, and rainfall only. They are not validated four-input crop-suitability metrics and do not establish generalization to new farms, districts, or years."
+}

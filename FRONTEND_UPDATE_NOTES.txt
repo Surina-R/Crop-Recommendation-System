@@ -1,0 +1,18 @@
+FRONTEND UPDATE
+===============
+
+The interface now follows the actual app structure rather than a static mockup:
+- A balanced two-column introduction with a full farm photograph.
+- A compact four-photo crop strip beneath the hero.
+- A centered field-details form with two input columns.
+- A highlighted top recommendation and three alternative crop options.
+- Expandable sections for complete ranking, water-reference screening and
+  model metrics.
+
+The page title is simply “Crop Recommendation System”. It does not mention a
+semester, course or PBL. The colour palette is warm off-white, sage and forest
+green. The Streamlit light theme configuration keeps form controls readable.
+
+This update does not alter model weights, trained features, holdout metrics,
+water-screening logic or prediction caching. Local photographs are decorative
+and are read from assets/crops.

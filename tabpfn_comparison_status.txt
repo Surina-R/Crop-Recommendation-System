@@ -1,0 +1,38 @@
+TABPFN COMPARISON STATUS — COMPLETED
+====================================
+Status: Successfully executed on the user's Windows laptop.
+
+Dataset and split:
+- Cleaned records: 2,587
+- Training rows: 2,069
+- Test rows: 518
+- Crop classes: 13
+- Features: Soil_Type, Season, Rainfall_mm
+- Target: Crop
+- Split: stratified 80:20, random_state=42
+- The Random Forest and TabPFN runs used the same holdout partition.
+
+TabPFN + ManyClassClassifier results (console-reported):
+- Accuracy: 0.640927 (64.09%)
+- Macro F1: 0.505634
+- Weighted F1: 0.617869
+
+Random Forest baseline:
+- Accuracy: 0.405405 (40.54%)
+- Macro F1: 0.338950
+- Weighted F1: 0.433447
+
+TabPFN outperformed Random Forest on all three reported metrics on this single
+holdout split. The run displayed a CPU performance warning, but completed and
+produced metrics. The pretrained TabPFN v3.5 checkpoint was downloaded once.
+
+Important interpretation:
+- These metrics evaluate historical crop-label prediction from soil, season,
+  and rainfall only.
+- Water availability is not a validated supervised feature in the observations.
+- Metrics do not establish real-world crop suitability, yield, or generalization
+  to new farms, districts, or years.
+- The Streamlit application in this package still loads the Random Forest
+  pipeline. Integrating and persisting the TabPFN estimator is the next coding
+  milestone; the comparison script currently writes metrics and reports, not a
+  deployable TabPFN model file.

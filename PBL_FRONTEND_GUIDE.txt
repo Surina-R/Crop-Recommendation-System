@@ -1,0 +1,25 @@
+BALANCED FRONTEND - PBL PRESENTATION VERSION
+
+This version is designed to sit between a plain form and a feature-heavy dashboard:
+- Soft sage and forest-green colour palette
+- A compact project heading with a short explanation
+- A clearly grouped four-input form
+- A single highlighted top crop recommendation
+- Three compact alternative-crop cards
+- Full ranking, water-reference check and model performance in optional expanders
+- No large decorative imagery, dashboards full of metrics, or unnecessary navigation tabs
+
+To run from Windows PowerShell in this project folder:
+  .\.venv\Scripts\Activate.ps1
+  py -m streamlit run app.py
+
+Keep the existing .venv folder and the locally generated file:
+  tabpfn_app_model.tabpfn_fit
+
+Do not run build_tabpfn_app_model.py again just for this frontend update.
+
+Scientific note:
+TabPFN/Random Forest predicts historical crop labels using soil type, season and rainfall.
+Water availability is evaluated separately against matching entries in the supplied crop-reference
+file. It is not a supervised model input; the water screen is heuristic rather than agronomically
+validated. The UI preserves this distinction.

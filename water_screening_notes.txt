@@ -1,0 +1,27 @@
+WATER SCREENING — METHOD AND LIMITATIONS
+========================================
+
+The observation dataset has no water-availability field. The irrigation column
+records irrigation methods and is not treated as a measure of water quantity or
+availability.
+
+The separate crop-reference table provides minimum and maximum numeric water
+requirement values and a water-source-type label for 105 crop profiles. The
+provided file does not establish the unit for the numeric requirement values.
+
+The prototype calculates each profile's midpoint as (minimum + maximum) / 2.
+It then creates three relative demand groups using the 33rd and 67th percentile
+cut-offs across the 105 reference profiles. In this dataset those cut-offs are
+800 and 1,050 in the source's unspecified units. The user's Low / Medium / High
+water availability selection is mapped to the same ordinal categories. The app
+reports closest, partial, or largest relative match based on the distance
+between the two categories.
+
+This is a transparent prototype heuristic, not a scientifically validated
+threshold system. It must not be reported as a validated water-suitability model.
+Only four of the 13 historical model labels have exact matching reference crop
+profiles (Rice, Blackgram, Groundnut, Cotton). The remaining model labels are
+shown as not assessed rather than assigned assumed water requirements.
+
+Future improvement requires a verified water-requirement source with units,
+local season / crop-duration definitions, and expert validation of thresholds.
